@@ -297,6 +297,51 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
 .plan.ent{grid-template-rows:auto auto auto 1fr}
 .plan.ent h3{margin:6px 0}.plan.ent .for{margin:0 0 20px}
 .plan pilot-offer ul{margin:0;flex:none}.plan pilot-offer li{padding:7px 0}.plan pilot-offer li:before,details pilot-offer li:before{content:none}
+.vz-note{text-align:center;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:8px 0 0}
+.vz{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.vzc{margin:0;border-radius:20px;padding:22px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow);display:flex;flex-direction:column}
+.vzc figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:16px}.vzc figcaption b{font-size:16px}.vzc figcaption span{font-size:12px;color:var(--mute);white-space:nowrap}
+.vzc svg{width:100%;height:auto;display:block;flex:1}
+.vz-foot{margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--mute)}.vz-foot b{color:var(--ink)}
+.hb{display:flex;flex-direction:column;gap:14px;flex:1;justify-content:center}
+.hb div{display:grid;grid-template-columns:1fr 46px;gap:4px 10px;align-items:center}.hb span{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.hb i{height:16px;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--orange))}.hb b{font-size:14px;text-align:right}
+.vb{display:flex;align-items:flex-end;gap:14px;height:150px;flex:1}
+.vb div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
+.vb i{width:100%;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--gold2),var(--orange))}.vb .low i{background:linear-gradient(180deg,#E8897C,#D9473A)}
+.vb span{font-size:12px;color:var(--mute);white-space:nowrap}
+.tl{margin-top:16px;border-radius:20px;padding:22px 24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
+.tl-h{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}.tl-h span{color:var(--mute)}
+.tl-bar{display:flex;gap:3px;align-items:center;min-height:34px}
+.tl-bar span{height:34px;border-radius:8px;display:grid;place-items:center;font-size:12px;font-weight:600;color:#3A3026;white-space:nowrap;overflow:hidden;padding:0 6px}
+.tl-bar .m{background:linear-gradient(180deg,var(--gold),var(--orange));padding:0;border-radius:6px}.tl-bar em{font-style:normal;font-size:13.5px;color:var(--mute);margin-left:10px}
+@media(max-width:900px){.vz{grid-template-columns:1fr}}
+@media(max-width:620px){.tl-bar span{font-size:10.5px;padding:0 3px}}
+[hidden]{display:none!important}
+/* ===== cinematic hero + visuals pass ===== */
+.hero.dark{background:#14110E;color:#F4EDE2;padding:96px 0 80px}
+.hero.dark:before{display:none}
+#heroFx{position:absolute;left:0;top:0;width:100%;height:min(100%,820px);z-index:0}
+.hero.dark:after{content:"";position:absolute;left:0;top:0;width:100%;height:820px;background:radial-gradient(46% 30% at 50% 38%,rgba(20,17,14,.62),rgba(20,17,14,.25) 60%,transparent 80%),linear-gradient(transparent 70%,#14110E);pointer-events:none;z-index:0}
+.hero.dark .wrap{position:relative;z-index:1}
+.hero.dark h1{color:#fff;margin:26px auto 22px;text-shadow:0 2px 30px rgba(20,17,14,.9)}
+.hero.dark .sub{color:#DDD3C4;margin-bottom:34px}.hero.dark .sub em{color:var(--gold2)}
+.hero.dark .pill{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#E9E0D2;box-shadow:none}
+.hero.dark .btn-dark{background:linear-gradient(90deg,var(--gold2),var(--orange));color:#1C1915;box-shadow:0 14px 40px -14px rgba(224,122,16,.8)}
+.hero.dark .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24);color:#fff;box-shadow:none}
+.hero.dark .tcwrap{margin:34px 0 70px}
+.hero.dark time-compare{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff;box-shadow:none}
+.hero.dark time-compare .tc-k{color:#B9AE9E}.hero.dark time-compare .tc-before b{color:#fff}
+.hero.dark time-compare .tc-after{background:linear-gradient(90deg,var(--gold2),var(--orange));color:#1C1915}.hero.dark time-compare .tc-after .tc-k{color:#3A2A08}
+.hero.dark .claim{color:#B9AE9E}.hero.dark .claim a{color:var(--gold2)}
+.hero.dark .shot{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);box-shadow:0 0 0 1px rgba(232,182,56,.15),0 60px 140px -40px rgba(224,122,16,.55)}
+.hook q{margin-bottom:0}.dif h3{margin-bottom:0}.layer h3{margin-bottom:12px}
+/* charts animate in */
+.rv .hb i{transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.7,.2,1) .2s}.rv.vis .hb i{transform:none}
+.rv .vb i{transform:scaleY(0);transform-origin:bottom;transition:transform 1s cubic-bezier(.2,.7,.2,1) .2s}.rv.vis .vb i{transform:none}
+.rv .vb div:nth-child(2) i{transition-delay:.3s}.rv .vb div:nth-child(3) i{transition-delay:.4s}.rv .vb div:nth-child(4) i{transition-delay:.5s}
+.rv.tl .tl-bar span{transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1) .2s}.rv.tl.vis .tl-bar span{transform:none}
+@media(prefers-reduced-motion:reduce){.rv .hb i,.rv .vb i,.rv.tl .tl-bar span{transform:none;transition:none}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:rgba(255,255,255,.88);--glass2:#fff}nav{background:rgba(251,248,243,.95)}}
 </style>
 </head>
@@ -309,14 +354,14 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
   <a class="btn btn-orange" href="#demo" data-track="cta_book_demo" data-loc="nav">Book a demo</a>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
+<header class="hero dark" id="top"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
   <span class="pill">AI CFO for growing and multi-entity businesses</span>
   <h1 class="serif">Give your group finance team back <span class="gold">seven days every month.</span></h1>
-  <p class="sub">Consolidated, source-linked and board-ready in minutes. Midas takes the compiling off your accountants, analysts, IT and CFO, on top of the systems you already use, <em>so your team reviews and decides.</em></p>
+  <p class="sub">Consolidated, source-linked and board-ready in minutes, <em>on top of the systems you already use.</em></p>
   <div class="cta-row"><a class="btn btn-dark" href="#demo" data-track="cta_book_demo" data-loc="hero">Book a demo ↗</a><a class="btn btn-ghost" href="/benchmark/">See how it adds up →</a></div>
-  <div class="checks"><span>Live in about 1 day</span><span>Every figure source-linked</span><span id="chkTax">UAE VAT and corporate tax tracked all year</span></div>
+  <div class="checks" hidden><span>Live in about 1 day</span><span>Every figure source-linked</span><span id="chkTax">UAE VAT and corporate tax tracked all year</span></div>
   <div class="tcwrap"><time-compare before="4 people · ~7 working days" after="~2 minutes"></time-compare>
-  <p class="claim">Our estimate for a typical multi-entity month-end. Your review time comes on top. <a href="/benchmark/">How we estimate it →</a></p></div>
+  <p class="claim">Our estimate, before your review time. <a href="/benchmark/">How we estimate it →</a></p></div>
   <div class="shot rv"><img src="cfo-preview/img/dashboard.jpg" alt="Midas dashboard with profit and loss, balance sheet, cash flow, financial health score and the Ask Midas assistant" width="2560" height="1270"></div>
 </div></header>
 
@@ -332,34 +377,67 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
   </div>
 </div></section>
 
+<section id="views" style="padding-top:20px"><div class="wrap">
+  <div class="center"><span class="eyebrow">What the group sees</span><h2 class="serif">One screen for <span class="gold">every entity.</span></h2></div>
+  <p class="vz-note">Illustrative example, sample data</p>
+  <div class="vz">
+    <figure class="vzc rv"><figcaption><b>EBITDA by business line</b><span>AED m, this month</span></figcaption>
+      <div class="hb" role="img" aria-label="Sample EBITDA for three business lines: 61.2, 38.4 and 22.9 million dirhams">
+        <div><span>Retail</span><i style="width:100%"></i><b>61.2</b></div>
+        <div><span>Distribution</span><i style="width:63%"></i><b>38.4</b></div>
+        <div><span>Services</span><i style="width:37%"></i><b>22.9</b></div>
+      </div><p class="vz-foot">Group EBITDA <b>122.5</b> after eliminations</p></figure>
+    <figure class="vzc rv"><figcaption><b>13-week cash forecast</b><span>Group, all banks</span></figcaption>
+      <svg viewBox="0 0 320 150" role="img" aria-label="Sample cash forecast line: actual cash for six weeks, then a forecast dipping in week nine and recovering">
+        <defs><linearGradient id="vzg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E07A10" stop-opacity=".35"/><stop offset="1" stop-color="#E07A10" stop-opacity="0"/></linearGradient></defs>
+        <g stroke="rgba(190,145,80,.25)" stroke-width="1"><line x1="0" y1="35" x2="320" y2="35"/><line x1="0" y1="75" x2="320" y2="75"/><line x1="0" y1="115" x2="320" y2="115"/></g>
+        <path d="M0,70 L27,62 L53,66 L80,50 L107,56 L133,44 L160,60 L187,84 L213,98 L240,82 L267,66 L293,52 L320,40 L320,150 L0,150Z" fill="url(#vzg)"/>
+        <path d="M0,70 L27,62 L53,66 L80,50 L107,56 L133,44" fill="none" stroke="#1C1915" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M133,44 L160,60 L187,84 L213,98 L240,82 L267,66 L293,52 L320,40" fill="none" stroke="#E07A10" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="213" cy="98" r="5" fill="#fff" stroke="#D9473A" stroke-width="2.5"/>
+        <line x1="133" y1="8" x2="133" y2="150" stroke="rgba(28,25,21,.25)" stroke-dasharray="3 4"/>
+        <text x="127" y="16" text-anchor="end" font-size="10" fill="#6B6359" font-family="DM Sans,sans-serif">Actual</text><text x="139" y="16" font-size="10" fill="#A8520A" font-family="DM Sans,sans-serif">Forecast</text>
+      </svg><p class="vz-foot"><b style="color:#B93A2E">Week 9:</b> lowest point, flagged early</p></figure>
+    <figure class="vzc rv"><figcaption><b>Margin by entity</b><span>This quarter</span></figcaption>
+      <div class="vb" role="img" aria-label="Sample margin for four entities, with Entity C lowest">
+        <div><i style="height:86%"></i><span>Entity A</span></div><div><i style="height:71%"></i><span>Entity B</span></div><div class="low"><i style="height:38%"></i><span>Entity C</span></div><div><i style="height:64%"></i><span>Entity D</span></div>
+      </div><p class="vz-foot"><b style="color:#B93A2E">Entity C</b> is lowest this quarter</p></figure>
+  </div>
+  <div class="tl rv" role="img" aria-label="Typical month-end: accountant about 3 days, analyst about 2 days, IT and data about 1.5 days, CFO about half a day, seven working days in total. Midas: about 2 minutes plus your review.">
+    <div class="tl-h"><b>A typical month-end, hand-off by hand-off</b><span>Our estimate · 7 working days</span></div>
+    <div class="tl-bar"><span style="flex:3;background:#CDB99A">Accountant · ~3 days</span><span style="flex:2;background:#DCC9A8">Analyst · ~2 days</span><span style="flex:1.5;background:#E6D6B8">IT / data · ~1.5</span><span style="flex:.6;background:#EFE3CC" title="CFO, about half a day">CFO</span></div>
+    <div class="tl-h" style="margin-top:14px"><b>With Midas</b><span>~2 minutes, plus your review</span></div>
+    <div class="tl-bar"><span class="m" style="flex:0 0 14px"></span><em>Reconciled, consolidated, forecast and board pack drafted. Your team reviews and signs off.</em></div>
+  </div>
+</div></section>
+
 <section><div class="wrap center">
   <span class="eyebrow">Sound familiar?</span>
   <h2 class="serif">Finance shouldn't be <span class="gold">a guessing game.</span></h2>
   <div class="hooks">
-    <div class="hook rv"><q>"Your P&amp;L is three weeks late."</q><p>See last month in the first week.</p></div>
-    <div class="hook rv"><q>"How much runway do we actually have?"</q><p>Cash, burn and runway, updated daily.</p></div>
-    <div class="hook rv"><q id="hookQ">"Are we ready to file?"</q><p id="hookP">Taxable profit, VAT positions and deadlines tracked all year, not in a panic.</p></div>
-    <div class="hook rv"><q>"The board pack takes four days."</q><p>Board packs in minutes, in your format.</p></div>
-    <div class="hook rv"><q>"Store and entity numbers arrive at different times, in different formats."</q><p>Midas pulls them into one consolidated view every day.</p></div>
+    <div class="hook rv"><q>"Your P&amp;L is three weeks late."</q></div>
+    <div class="hook rv"><q>"How much runway do we actually have?"</q></div>
+    <div class="hook rv"><q id="hookQ">"Are we ready to file?"</q><p id="hookP" hidden>Taxable profit, VAT positions and deadlines tracked all year, not in a panic.</p></div>
+    <div class="hook rv"><q>"The board pack takes four days."</q></div>
+    <div class="hook rv"><q>"Store and entity numbers arrive at different times, in different formats."</q></div>
   </div>
 </div></section>
 
 <section id="roles" style="padding-top:20px"><div class="wrap center">
   <span class="eyebrow">Four roles, one Midas</span>
-  <h2 class="serif">The work of four people, <span class="gold">without the hand-offs.</span></h2>
-  <p class="lead">Month-end usually passes between an accountant, an analyst, an IT or data person and the CFO, with days lost at every hand-off. Midas does all four jobs in one pass.</p>
-  <four-roles benchmark="/benchmark/"></four-roles>
+  <h2 class="serif">The work of four people, <span class="gold">without the hand-offs.</span></h2>
+  <four-roles brief no-bars benchmark="/benchmark/"></four-roles>
   <p style="margin-top:28px"><a class="btn btn-ghost" href="/benchmark/">See the benchmark →</a></p>
 </div></section>
 
 <section id="product" style="padding-top:20px"><div class="wrap">
   <div class="center"><span class="eyebrow">What makes Midas different</span><h2 class="serif">Most finance tools show you the problem. <span class="gold">Midas fixes it.</span></h2></div>
   <div class="diff">
-    <div class="dif rv"><div class="n">01</div><h3>Does the work, not just the dashboard.</h3><p>Reconciles, closes, forecasts and writes the commentary, the work of four roles, not another report to read.</p></div>
-    <div class="dif rv"><div class="n">02</div><h3>Every number has a receipt.</h3><p>Click any figure to see the invoice or bank line behind it. No black boxes.</p></div>
-    <div class="dif rv"><div class="n">03</div><h3>Built for how the Gulf does business.</h3><p>Multi-currency, UAE VAT and corporate tax, LCs and family-office structures, with answers on WhatsApp.</p></div>
-    <div class="dif rv"><div class="n">04</div><h3>Nothing gets ripped out.</h3><p>Keep Xero, Zoho, QuickBooks or NetSuite and your accountant. Moving off Tally? We handle it.</p></div>
-    <div class="dif rv"><div class="n">05</div><h3>A real CFO, when it matters.</h3><p>Software for speed. A senior CFO for boards, lenders and raising capital.</p></div>
+    <div class="dif rv"><div class="n">01</div><h3>Does the work, not just the dashboard.</h3></div>
+    <div class="dif rv"><div class="n">02</div><h3>Every number has a receipt.</h3></div>
+    <div class="dif rv"><div class="n">03</div><h3>Built for how the Gulf does business.</h3></div>
+    <div class="dif rv"><div class="n">04</div><h3>Nothing gets ripped out.</h3></div>
+    <div class="dif rv"><div class="n">05</div><h3>A real CFO, when it matters.</h3></div>
   </div>
 </div></section>
 
@@ -367,17 +445,11 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
   <div class="center"><span class="eyebrow">Start where it hurts</span><h2 class="serif">What should Midas <span class="gold">run first?</span></h2><p class="lead">Pick the job that eats the most time. It's running within days.</p></div>
   <div class="runs">
     <div class="run retail rv"><span class="rtag">Retail groups</span><h3>Consolidated P&amp;L across all stores and entities, daily</h3><div class="aq">How did the group do yesterday, by country and format?</div></div>
-    <div class="run retail rv"><span class="rtag">Retail groups</span><h3>Store-level margin, stock and shrinkage reconciliation</h3><div class="aq">Which stores have shrinkage above target this month?</div></div>
-    <div class="run retail rv"><span class="rtag">Retail groups</span><h3>Supplier payments, rebates and LC tracking across the group</h3><div class="aq">Which supplier rebates are earned but not yet claimed?</div></div>
     <div class="run rv"><h3>13-week cash forecast</h3><div class="aq">Can we pay the March supplier run and still keep 60 days of runway?</div></div>
     <div class="run rv"><h3>Group consolidation</h3><div class="aq">Which entity dragged group margin down last month?</div></div>
     <div class="run rv"><h3>Profit per order, SKU and channel</h3><div class="aq">Which products lose money after returns and fees?</div></div>
-    <div class="run rv"><h3>Margin per route and shipment</h3><div class="aq">What's our margin on the Jebel Ali–Riyadh lane?</div></div>
-    <div class="run rv"><h3>Profit per trade and LC tracker</h3><div class="aq">How much cash is tied up in open LCs?</div></div>
-    <div class="run rv"><h3>Family office net worth</h3><div class="aq">What's our total liquid position across all banks today?</div></div>
     <div class="run rv"><h3>VAT and corporate tax tracker</h3><div class="aq">What's our estimated VAT payable this quarter?</div></div>
     <div class="run rv"><h3>Board pack in a click</h3><p>Management accounts and KPIs, ready before the meeting.</p></div>
-    <div class="run you rv"><h3>Your messiest spreadsheet</h3><p>Tell us the one you dread every month.</p><a href="#demo">Show us →</a></div>
   </div>
   <p class="center" style="margin-top:28px"><a class="btn btn-ghost" href="/retail/" data-track="nav_retail_click" data-loc="use-cases">See retail use cases →</a></p>
 </div></section>
@@ -385,8 +457,8 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
 <section id="who" style="padding-top:20px"><div class="wrap">
   <div class="center"><span class="eyebrow">Who it's for</span><h2 class="serif">Built for <span class="gold">complex finances.</span></h2><p class="lead">For money that moves across entities, currencies and borders.</p></div>
   <div class="mods">
-    <a class="mod feat rv" href="/retail/" data-track="nav_retail_click" data-loc="audiences"><div class="ic">🏬</div><div><span class="rtag">New</span><h3>Retail and consumer groups</h3><p>Hypermarkets, supermarkets, fashion and electronics chains with many stores, entities and countries. Consolidate the group, see every store's margin and stay on top of VAT and corporate tax across the UAE, GCC and India.</p><b class="more">Midas for retail groups →</b></div></a>
-    <a class="mod feat rv" href="/groups/"><div class="ic">🏙️</div><div><span class="rtag">New</span><h3>Diversified family groups</h3><p>Automotive, property, hospitality, trading and logistics under one family name. One consolidated view across every business line, entity and currency, with intercompany removed.</p><b class="more">Midas for diversified groups →</b></div></a>
+    <a class="mod feat rv" href="/retail/" data-track="nav_retail_click" data-loc="audiences"><div class="ic">🏬</div><div><span class="rtag">New</span><h3>Retail and consumer groups</h3><p>Many stores, entities and countries, consolidated daily.</p><b class="more">Midas for retail groups →</b></div></a>
+    <a class="mod feat rv" href="/groups/"><div class="ic">🏙️</div><div><span class="rtag">New</span><h3>Diversified family groups</h3><p>Every business line, entity and currency in one view.</p><b class="more">Midas for diversified groups →</b></div></a>
     <div class="mod rv"><div class="ic">🏛️</div><h3>Family offices</h3><p>Every holding, entity and bank account in one view.</p></div>
     <div class="mod rv"><div class="ic">🏢</div><h3>Multi-entity companies</h3><p>One close across every company and country.</p></div>
     <div class="mod rv"><div class="ic">🛒</div><h3>E-commerce</h3><p>True profit per order, product and channel.</p></div>
@@ -411,10 +483,7 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
   <div class="chat">
     <p class="illus">Illustrative example, sample data</p>
     <div class="msg me">Compare this month to the same month last year.</div>
-    <div class="msg ai">Revenue is <b>down 9.6%</b> and expenses are <b>down 33%</b>, so net income improved. The drop is mostly one large client from last February.</div>
-    <p class="illus">Illustrative example, sample data</p>
-    <div class="msg me">Can we afford two more hires in Q1?</div>
-    <div class="msg ai">Yes, if receivables come in on time. Runway goes from <b>14 to 11 months</b>. Want me to model a slower collections case?</div>
+    <div class="msg ai">Revenue is <b>down 9.6%</b> and expenses are <b>down 33%</b>, so net income improved. The drop is mostly one large client from last February.</div>
     <p class="illus">Illustrative example, sample data · Retail group</p>
     <div class="msg me">Which 10 stores lost margin this month, and why?</div>
     <div class="msg ai">Gross margin fell at <b>10 stores</b>, mostly from markdowns on fresh produce at 6 of them and higher shrinkage at 3. Store-by-store breakdown attached; <b>2 items need your approval.</b></div>
@@ -425,10 +494,10 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
   <div class="center"><span class="eyebrow">How it works</span><h2 class="serif">One engine under <span class="gold">every number.</span></h2>
   <p class="lead">Each step replaces a hand-off between people.</p>
   <div class="stack">
-    <div class="layer rv"><div><h3>Connect</h3><p>Read-only links to your tools, usually in a day.</p><div class="tg"><span>Banks</span><span>Accounting</span><span>E-commerce</span><span>CRM</span></div></div></div>
-    <div class="layer rv"><div><h3>One clean ledger</h3><p>Every entity and currency in one source of truth.</p><div class="tg"><span>Entities</span><span>Currencies</span><span>Chart of accounts</span></div></div></div>
-    <div class="layer rv"><div><h3>Always-on finance agents</h3><p>Running every day, not just at month-end.</p><div class="tg"><span>Reconciliation</span><span>Anomaly detection</span><span>Cash watch</span><span>Tax watch</span></div></div></div>
-    <div class="layer rv"><div><h3>Your CFO workspace</h3><p>On web and WhatsApp. Every change logged, people approve what matters.</p><div class="tg"><span>Dashboards</span><span>Board packs</span><span>Ask Midas</span><span>Audit log</span></div></div></div>
+    <div class="layer rv"><div><h3>Connect</h3><div class="tg"><span>Banks</span><span>Accounting</span><span>E-commerce</span><span>CRM</span></div></div></div>
+    <div class="layer rv"><div><h3>One clean ledger</h3><div class="tg"><span>Entities</span><span>Currencies</span><span>Chart of accounts</span></div></div></div>
+    <div class="layer rv"><div><h3>Your always-on AI CFO</h3><div class="tg"><span>Reconciliation</span><span>Anomaly detection</span><span>Cash watch</span><span>Tax watch</span></div></div></div>
+    <div class="layer rv"><div><h3>Your CFO workspace</h3><div class="tg"><span>Dashboards</span><span>Board packs</span><span>Ask Midas</span><span>Audit log</span></div></div></div>
   </div>
   <p class="stack-note">The AI does the busywork. <span class="gold">Your people sign off on the numbers.</span></p></div>
   <div class="center" style="margin-top:56px"><span class="eyebrow">Connects to the tools you already use</span>
@@ -510,6 +579,7 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
 </div></footer>
 
 <script src="assets/midas.js"></script>
+<script src="assets/hero-fx.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()));if(window.caches)caches.keys().then(ks=>ks.forEach(k=>caches.delete(k)))}
 
 const REG={

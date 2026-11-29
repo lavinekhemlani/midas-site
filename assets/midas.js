@@ -153,12 +153,12 @@
   customElements.define('four-roles', class extends HTMLElement {
     connectedCallback() {
       if (this.dataset.done) return; this.dataset.done = '1';
-      var rows = ROLES[this.getAttribute('variant')] || ROLES['default'];
+      var rows = ROLES[this.getAttribute('variant')] || ROLES['default']; var brief = this.hasAttribute("brief");
       var bm = this.getAttribute('benchmark') || '/benchmark';
       var h = '<div class="fr-grid">';
       rows.forEach(function (r, i) {
         h += '<article class="fr-card"><div class="fr-n">0' + (i + 1) + '</div><h3>' + esc(r[0]) + '</h3><dl>' +
-          '<div class="fr-do"><dt>What they usually do</dt><dd>' + esc(r[1]) + '</dd></div>' +
+          (brief ? "" : '<div class="fr-do"><dt>What they usually do</dt><dd>' + esc(r[1]) + '</dd></div>') +
           '<div><dt>Typical time*</dt><dd>' + esc(r[2]) + '</dd></div>' +
           '<div class="fr-mid"><dt>What Midas does</dt><dd>' + esc(r[3]) + '</dd></div></dl></article>';
       });
