@@ -36,6 +36,27 @@
 .aq{margin-top:14px;font-size:14px;line-height:1.45;background:rgba(224,122,16,.08);border:1px solid rgba(224,122,16,.2);border-radius:14px 14px 14px 4px;padding:10px 14px;color:var(--ink)}
 .aq:before{content:"Ask Midas";display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:3px}
 .small{max-width:760px;margin:18px auto 0;font-size:14px;color:var(--mute);text-align:center}
+.vz-note{text-align:center;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:8px 0 0}
+.vz{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.vzc{margin:0;border-radius:20px;padding:22px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow);display:flex;flex-direction:column}
+.vzc figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:16px}.vzc figcaption b{font-size:16px}.vzc figcaption span{font-size:12px;color:var(--mute);white-space:nowrap}
+.vzc svg{width:100%;height:auto;display:block;flex:1}
+.vz-foot{margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--mute)}.vz-foot b{color:var(--ink)}
+.hb{display:flex;flex-direction:column;gap:14px;flex:1;justify-content:center}
+.hb div{display:grid;grid-template-columns:1fr 46px;gap:4px 10px;align-items:center}.hb span{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.hb i{height:16px;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--orange))}.hb b{font-size:14px;text-align:right}
+.vb{display:flex;align-items:flex-end;gap:14px;height:150px;flex:none;margin-top:auto}
+.vb div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
+.vb i{width:100%;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--gold2),var(--orange))}.vb .low i{background:linear-gradient(180deg,#E8897C,#D9473A)}
+.vb span{font-size:12px;color:var(--mute);white-space:nowrap}
+.tl{margin-top:16px;border-radius:20px;padding:22px 24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
+.tl-h{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}.tl-h span{color:var(--mute)}
+.tl-bar{display:flex;gap:3px;align-items:center;min-height:34px}
+.tl-bar span{height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#3A3026;white-space:nowrap;overflow:hidden;padding:0 6px}
+.tl-bar .m{background:linear-gradient(180deg,var(--gold),var(--orange));padding:0;border-radius:6px}.tl-bar em{font-style:normal;font-size:13.5px;color:var(--mute);margin-left:10px}
+@media(max-width:900px){.vz{grid-template-columns:1fr}}
+.tl-bar small{font-size:inherit;margin-left:.35em}
+@media(max-width:620px){.tl-bar span{font-size:10.5px;padding:0 3px}.tl-bar small{display:none}}
 </style>
 </head>
 <body>
@@ -89,6 +110,40 @@
         <div class="tot"><dt>Group EBITDA</dt><dd>122.5</dd></div>
       </dl>
     </div>
+  </div>
+</div></section>
+
+<section id="views" style="padding-top:20px"><div class="wrap">
+  <div class="center"><span class="eyebrow">What the group sees</span><h2 class="serif">One screen for <span class="gold">every business line.</span></h2></div>
+  <p class="vz-note">Illustrative example, sample data</p>
+  <div class="vz">
+    <figure class="vzc"><figcaption><b>EBITDA by business line</b><span>AED m, this month</span></figcaption>
+      <div class="hb" role="img" aria-label="Sample EBITDA: Automotive 61.2, Property and hospitality 38.4, Trading and other 22.9 million dirhams">
+        <div><span>Automotive</span><i style="width:100%"></i><b>61.2</b></div>
+        <div><span>Property &amp; hospitality</span><i style="width:63%"></i><b>38.4</b></div>
+        <div><span>Trading &amp; other</span><i style="width:37%"></i><b>22.9</b></div>
+      </div><p class="vz-foot">Group EBITDA <b>122.5</b> after eliminations</p></figure>
+    <figure class="vzc"><figcaption><b>13-week cash forecast</b><span>Group, all banks</span></figcaption>
+      <svg viewBox="0 0 320 150" role="img" aria-label="Sample cash forecast line: actual cash for six weeks, then a forecast dipping in week nine and recovering">
+        <defs><linearGradient id="vzg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E07A10" stop-opacity=".35"/><stop offset="1" stop-color="#E07A10" stop-opacity="0"/></linearGradient></defs>
+        <g stroke="rgba(190,145,80,.25)" stroke-width="1"><line x1="0" y1="35" x2="320" y2="35"/><line x1="0" y1="75" x2="320" y2="75"/><line x1="0" y1="115" x2="320" y2="115"/></g>
+        <path d="M0,70 L27,62 L53,66 L80,50 L107,56 L133,44 L160,60 L187,84 L213,98 L240,82 L267,66 L293,52 L320,40 L320,150 L0,150Z" fill="url(#vzg)"/>
+        <path d="M0,70 L27,62 L53,66 L80,50 L107,56 L133,44" fill="none" stroke="#1C1915" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M133,44 L160,60 L187,84 L213,98 L240,82 L267,66 L293,52 L320,40" fill="none" stroke="#E07A10" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="213" cy="98" r="5" fill="#fff" stroke="#D9473A" stroke-width="2.5"/>
+        <line x1="133" y1="8" x2="133" y2="150" stroke="rgba(28,25,21,.25)" stroke-dasharray="3 4"/>
+        <text x="127" y="16" text-anchor="end" font-size="10" fill="#6B6359" font-family="DM Sans,sans-serif">Actual</text><text x="139" y="16" font-size="10" fill="#A8520A" font-family="DM Sans,sans-serif">Forecast</text>
+      </svg><p class="vz-foot"><b style="color:#B93A2E">Week 9:</b> lowest point, flagged early</p></figure>
+    <figure class="vzc"><figcaption><b>Service income per car</b><span>Automotive, by brand</span></figcaption>
+      <div class="vb" role="img" aria-label="Sample service income per car for four brands, with Brand C lowest">
+        <div><i style="height:86%"></i><span>Brand A</span></div><div><i style="height:71%"></i><span>Brand B</span></div><div class="low"><i style="height:38%"></i><span>Brand C</span></div><div><i style="height:64%"></i><span>Brand D</span></div>
+      </div><p class="vz-foot"><b style="color:#B93A2E">Brand C</b> is lowest this quarter</p></figure>
+  </div>
+  <div class="tl" role="img" aria-label="Typical month-end: accountant about 3 days, analyst about 2 days, IT and data about 1.5 days, CFO about half a day, seven working days in total. Midas: about 2 minutes plus your review.">
+    <div class="tl-h"><b>A typical month-end, hand-off by hand-off</b><span>Our estimate · 7 working days</span></div>
+    <div class="tl-bar"><span style="flex:3;background:#CDB99A">Accountant<small> · ~3 days</small></span><span style="flex:2;background:#DCC9A8">Analyst<small> · ~2 days</small></span><span style="flex:1.5;background:#E6D6B8">IT / data<small> · ~1.5</small></span><span style="flex:.6;background:#EFE3CC" title="CFO, about half a day">CFO</span></div>
+    <div class="tl-h" style="margin-top:14px"><b>With Midas</b><span>~2 minutes, plus your review</span></div>
+    <div class="tl-bar"><span class="m" style="flex:0 0 14px"></span><em>Reconciled, consolidated, forecast and board pack drafted. Your team reviews and signs off.</em></div>
   </div>
 </div></section>
 
