@@ -134,6 +134,72 @@ form.demo input:focus{outline:none;border-color:rgba(224,122,16,.6);background:#
 form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;flex:1 1 100%}
 #ok{margin-top:14px;font-weight:600;color:#157A52;min-height:1.5em}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* ===== visualization pass: marquee, explorer, comparison band ===== */
+.noanim *,.noanim *:before,.noanim *:after{animation:none!important;transition:none!important}
+.step-k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.1em}
+.mq{background:#14110E;border-top:1px solid rgba(255,255,255,.08);overflow:hidden;padding:15px 0;display:flex;color:#B9AE9E;font:600 12.5px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.mq div{display:flex;gap:40px;padding-right:40px;flex:none;animation:mq 45s linear infinite}
+.mq span:nth-child(even){color:#E8B638}
+@keyframes mq{to{transform:translateX(-100%)}}
+.xp{display:grid;grid-template-columns:290px 1fr;gap:16px;margin-top:40px;text-align:left}
+.xp-tabs{display:flex;flex-direction:column;gap:8px}
+.xp-tab{display:flex;gap:12px;align-items:center;text-align:left;border:1px solid transparent;background:none;border-radius:16px;padding:13px 14px;font:inherit;cursor:pointer;color:var(--mute);position:relative;overflow:hidden;transition:background .2s}
+.xp-tab:hover{background:rgba(255,255,255,.5)}
+.xp-tab b{display:block;color:var(--ink);font-size:16px}.xp-tab small{font-size:13px}
+.xp-tab .ic{margin:0;flex:none}
+.xp-tab[aria-selected=true]{background:var(--glass2);border-color:var(--gedge);box-shadow:var(--gshadow)}
+.xp-tab .pg{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--orange))}
+.xp.auto .xp-tab[aria-selected=true] .pg{animation:xpg 5.5s linear forwards}@keyframes xpg{to{width:100%}}
+.xp-panel{position:relative;border-radius:24px;background-color:#14110E;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:40px 40px;color:#F4EDE2;padding:34px 32px 40px;min-height:400px;overflow:hidden;box-shadow:0 40px 90px -40px rgba(28,25,21,.7)}
+.xp-view{display:none}.xp-view.on{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;min-height:326px}
+.xp-view.on>div:first-child{animation:xin .5s both}@keyframes xin{from{opacity:0;transform:translateY(10px)}}
+.xp-k{font:600 12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
+.xp-view h3{font:500 30px/1.12 "EB Garamond",Georgia,serif;color:#fff;margin:10px 0 20px}
+.xp-big{font:500 clamp(40px,4.4vw,54px)/1 "EB Garamond",Georgia,serif;color:var(--gold2);white-space:nowrap}.xp-sub{font-size:13.5px;color:#B9AE9E;margin-top:8px}
+.xp-s{position:absolute;right:18px;bottom:12px;font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;color:#8F8577;text-transform:uppercase}
+.xp-view svg{width:100%;height:auto;display:block}
+.mt{display:flex;flex-direction:column;gap:8px}
+.mt div{display:grid;grid-template-columns:1fr auto 1fr 18px;gap:10px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:9px 12px;font:12.5px ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
+.mt span{overflow:hidden;text-overflow:ellipsis}.mt em{font-style:normal;color:#8F8577}.mt b{color:#5BD6A0}
+.mt .flag{border-color:rgba(240,180,90,.5)}.mt .flag b,.mt .flag span:nth-child(3){color:#F0B45A}
+.xp-view.on .mt div{animation:mtin .45s both;animation-delay:calc(var(--i)*.3s + .2s)}@keyframes mtin{from{opacity:0;transform:translateX(-14px)}}
+.draw{stroke-dasharray:100;stroke-dashoffset:0}.xp-view.on .draw{animation:draw 1.8s ease both}@keyframes draw{from{stroke-dashoffset:100}}
+.xp-view.on .fade{animation:fin 1s .9s both}.xp-view.on .fade2{animation:fin .6s 1.7s both}@keyframes fin{from{opacity:0}}
+.hbar{display:flex;flex-direction:column;gap:16px}
+.hbar div{display:grid;grid-template-columns:1fr 62px;gap:5px 10px;align-items:center}.hbar span{grid-column:1/-1;font-size:13px;color:#B9AE9E}
+.hbar p{margin:0;display:flex;gap:3px;height:18px}.hbar i{display:block;height:18px;border-radius:5px;background:#6F655A;transform-origin:left}
+.hbar i.neg{background:#E0705F}.hbar i.gold{background:linear-gradient(90deg,#E8B638,#E07A10)}.hbar i.g2{background:#C9982B}.hbar i.g3{background:#8E6E22}
+.hbar b{text-align:right;font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+.xp-view.on .hbar i{animation:gx .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*.22s + .2s)}@keyframes gx{from{transform:scaleX(0)}}
+.wfall{display:flex;gap:10px;height:230px;padding-bottom:26px;position:relative}
+.wfall div{flex:1;position:relative;height:204px;border-bottom:1px solid rgba(255,255,255,.2)}
+.wfall i{position:absolute;left:0;right:0;bottom:0;border-radius:5px;transform-origin:bottom}
+.wfall i.base{background:#6F655A}.wfall i.up{background:#5BD6A0}.wfall i.dn{background:#E0705F}.wfall i.gold{background:linear-gradient(180deg,#E8B638,#E07A10)}
+.wfall b{position:absolute;left:0;right:0;text-align:center;font:600 12.5px ui-monospace,Menlo,Consolas,monospace}
+.wfall span{position:absolute;left:-4px;right:-4px;bottom:-24px;text-align:center;font-size:11.5px;color:#B9AE9E;white-space:nowrap}
+.xp-view.on .wfall i{animation:gy .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*.25s + .2s)}@keyframes gy{from{transform:scaleY(0)}}
+.xp-view.on .wfall b{animation:fin .4s both;animation-delay:calc(var(--i)*.25s + .5s)}
+.pgs{display:flex;gap:10px}.pgs div{flex:1;aspect-ratio:3/4;background:#FBF8F3;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.pgs u{height:8px;width:60%;background:#1C1915;border-radius:3px}.pgs s{height:5px;background:#DDD3C4;border-radius:3px}.pgs s:nth-of-type(2){width:70%}
+.pgs em{flex:1;border-radius:5px;background:linear-gradient(180deg,#F6E7C6,#F1D49A)}
+.pgs em.bars{background:repeating-linear-gradient(90deg,#E8B638 0 14%,transparent 14% 20%)}.pgs em.line{background:linear-gradient(165deg,transparent 48%,#E07A10 49% 52%,transparent 53%),#F6EEE2}
+.flags{list-style:none;margin:14px 0 0;padding:0;font-size:13.5px}.flags li{padding:7px 0 7px 18px;border-top:1px solid rgba(255,255,255,.1);position:relative}
+.flags li:before{content:"";position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:50%;background:#E0705F}
+.xp-view.on .pgs div,.xp-view.on .flags li{animation:xin .5s both;animation-delay:calc(var(--i)*.2s + .2s)}
+@media(max-width:900px){.xp{grid-template-columns:1fr}.xp-tabs{flex-direction:row;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.xp-tabs::-webkit-scrollbar{display:none}.xp-tab{flex:none}.xp-tab small{display:none}.xp-tab .ic{width:32px;height:32px;font-size:16px}.xp-view.on{grid-template-columns:1fr;gap:22px}.xp-panel{padding:26px 20px 38px}.xp-view h3{font-size:26px}}
+.band{background-color:#14110E;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;color:#F4EDE2;padding:96px 0}
+.band-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.bstats{display:flex;gap:34px;flex-wrap:wrap;margin-top:34px}
+.bstats b{display:block;font:500 40px/1 "EB Garamond",Georgia,serif;color:var(--gold2)}.bstats span{font-size:13.5px;color:#B9AE9E}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:end;max-width:460px;justify-self:center;width:100%}
+.col{display:flex;flex-direction:column;align-items:stretch;text-align:center}
+.col>b{font:500 34px/1 "EB Garamond",Georgia,serif;margin-bottom:12px;color:#D8CFC0}.col.mid>b{color:var(--gold2)}
+.col em{font-style:normal;font:600 12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:#B9AE9E;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.2)}
+.stackc{height:300px;display:flex;flex-direction:column;gap:3px;justify-content:flex-end;transform-origin:bottom}
+.stackc span{border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:600;color:#F4EDE2;overflow:hidden;white-space:nowrap;min-height:0}
+.stackc .g{flex:0 0 6px;background:linear-gradient(90deg,#E8B638,#E07A10);box-shadow:0 0 30px 6px rgba(232,182,56,.55);border-radius:4px}
+.rv.cols .stackc{transform:scaleY(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .2s}.rv.cols.on .stackc{transform:none}
+@media(max-width:820px){.band-g{grid-template-columns:1fr}.stackc{height:240px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -153,6 +219,7 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
   <p class="sub">Midas is a suite of AI agents that connects your finance data, closes the books and drafts the board pack.</p>
   <a class="btn" href="#demo" data-track="cta_book_demo" data-loc="hero">Book a demo ↗</a>
 </div></header>
+<div class="mq" aria-hidden="true"><div><span>Xero</span><span>✦</span><span>QuickBooks</span><span>✦</span><span>Zoho Books</span><span>✦</span><span>NetSuite</span><span>✦</span><span>Tally</span><span>✦</span><span>Shopify</span><span>✦</span><span>Stripe</span><span>✦</span><span>Excel</span><span>✦</span><span>Bank feeds</span><span>✦</span><span>WhatsApp</span><span>✦</span></div><div><span>Xero</span><span>✦</span><span>QuickBooks</span><span>✦</span><span>Zoho Books</span><span>✦</span><span>NetSuite</span><span>✦</span><span>Tally</span><span>✦</span><span>Shopify</span><span>✦</span><span>Stripe</span><span>✦</span><span>Excel</span><span>✦</span><span>Bank feeds</span><span>✦</span><span>WhatsApp</span><span>✦</span></div><div><span>Xero</span><span>✦</span><span>QuickBooks</span><span>✦</span><span>Zoho Books</span><span>✦</span><span>NetSuite</span><span>✦</span><span>Tally</span><span>✦</span><span>Shopify</span><span>✦</span><span>Stripe</span><span>✦</span><span>Excel</span><span>✦</span><span>Bank feeds</span><span>✦</span><span>WhatsApp</span><span>✦</span></div></div>
 
 <section id="how"><div class="wrap center">
   <span class="step-k"><i>1</i> Connect</span>
@@ -169,25 +236,89 @@ form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;fle
     <div class="hub" id="hub"><img src="cfo-preview/img/logo.svg" alt="Midas"></div>
     <button class="btn btn-dark toggle" id="tog" type="button">Connect with Midas ⚡</button>
   </div>
-  <p class="note">Read-only, and nothing gets replaced. Works on top of Xero, QuickBooks, Zoho Books, NetSuite, Tally, Shopify, Stripe and your banks.</p>
+  <p class="note">Read-only. Nothing gets replaced.</p>
 </div></section>
 
 <section id="agents" style="padding-top:20px"><div class="wrap center">
   <span class="step-k"><i>2</i> The agents do the work</span>
-  <h2 class="serif">Four jobs. <span class="gold">One pass.</span></h2>
-  <div class="agents">
-    <div class="agent rv"><div class="ic" aria-hidden="true">🧮</div><h3>Close</h3><p>Reconciles the bank and ledger, and closes the month.</p></div>
-    <div class="agent rv"><div class="ic" aria-hidden="true">📈</div><h3>Analyse</h3><p>Explains every variance and forecasts 13 weeks of cash.</p></div>
-    <div class="agent rv"><div class="ic" aria-hidden="true">🔗</div><h3>Consolidate</h3><p>Every entity and currency in one clean ledger.</p></div>
-    <div class="agent rv"><div class="ic" aria-hidden="true">📑</div><h3>Report</h3><p>Drafts the board pack, with red flags and next actions.</p></div>
+  <h2 class="serif">Pick a job. <span class="gold">Watch it get done.</span></h2>
+  <div class="xp rv" id="xp">
+    <div class="xp-tabs" role="tablist" aria-label="Pick a job">
+      <button class="xp-tab" role="tab" aria-selected="true" aria-controls="xpv0" id="xpt0" type="button"><span class="ic" aria-hidden="true">🧮</span><span><b>Close the month</b><small>Reconcile bank and ledger</small></span><i class="pg"></i></button>
+      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv1" id="xpt1" type="button" tabindex="-1"><span class="ic" aria-hidden="true">💧</span><span><b>Forecast cash</b><small>13 weeks, every bank</small></span><i class="pg"></i></button>
+      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv2" id="xpt2" type="button" tabindex="-1"><span class="ic" aria-hidden="true">🔗</span><span><b>Consolidate the group</b><small>Every entity and currency</small></span><i class="pg"></i></button>
+      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv3" id="xpt3" type="button" tabindex="-1"><span class="ic" aria-hidden="true">📈</span><span><b>Explain the variance</b><small>What moved, and why</small></span><i class="pg"></i></button>
+      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv4" id="xpt4" type="button" tabindex="-1"><span class="ic" aria-hidden="true">📑</span><span><b>Draft the board pack</b><small>With red flags</small></span><i class="pg"></i></button>
+    </div>
+    <div class="xp-panel">
+      <div class="xp-view on" id="xpv0" role="tabpanel" aria-labelledby="xpt0">
+        <div><span class="xp-k">Close agent</span><h3>Month closed. 16 items need you.</h3><div class="xp-big">98.8%</div><div class="xp-sub">of 1,300 bank lines matched automatically</div></div>
+        <div class="mt" aria-hidden="true">
+          <div style="--i:0"><span>Bank · 48,200.00</span><em>→</em><span>INV-2291</span><b>✓</b></div>
+          <div style="--i:1"><span>Bank · 12,750.00</span><em>→</em><span>INV-2304</span><b>✓</b></div>
+          <div style="--i:2"><span>Card · 3,118.40</span><em>→</em><span>EXP-0871</span><b>✓</b></div>
+          <div style="--i:3"><span>Bank · 96,000.00</span><em>→</em><span>Payroll · Oct</span><b>✓</b></div>
+          <div style="--i:4"><span>Bank · 7,430.15</span><em>→</em><span>INV-2317</span><b>✓</b></div>
+          <div style="--i:5" class="flag"><span>Bank · 21,900.00</span><em>→</em><span>No match found</span><b>!</b></div>
+        </div>
+      </div>
+      <div class="xp-view" id="xpv1" role="tabpanel" aria-labelledby="xpt1">
+        <div><span class="xp-k">Cash agent</span><h3>Lowest point is week 9. Still above your floor.</h3><div class="xp-big">AED 12.4M</div><div class="xp-sub">cash today, across all banks</div></div>
+        <svg viewBox="0 0 360 220" aria-hidden="true">
+          <defs><linearGradient id="xg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8B638" stop-opacity=".4"/><stop offset="1" stop-color="#E8B638" stop-opacity="0"/></linearGradient></defs>
+          <g stroke="rgba(255,255,255,.08)"><line x1="0" y1="50" x2="360" y2="50"/><line x1="0" y1="100" x2="360" y2="100"/><line x1="0" y1="150" x2="360" y2="150"/></g>
+          <path class="fade" d="M0,80 L30,70 L60,76 L90,58 L120,64 L150,50 L180,72 L210,104 L240,128 L270,106 L300,84 L330,64 L360,46 L360,200 L0,200Z" fill="url(#xg1)"/>
+          <path class="draw" pathLength="100" d="M0,80 L30,70 L60,76 L90,58 L120,64 L150,50 L180,72 L210,104 L240,128 L270,106 L300,84 L330,64 L360,46" fill="none" stroke="#E8B638" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="0" y1="168" x2="360" y2="168" stroke="#5BD6A0" stroke-width="1.5" stroke-dasharray="5 6"/>
+          <text x="356" y="184" text-anchor="end" font-size="11" fill="#5BD6A0" font-family="ui-monospace,Menlo,monospace">MINIMUM CASH</text>
+          <g class="fade2"><line x1="240" y1="128" x2="240" y2="168" stroke="#fff" stroke-width="1.5"/><circle cx="240" cy="128" r="6" fill="#14110E" stroke="#fff" stroke-width="2.5"/><text x="250" y="152" font-size="13" font-weight="700" fill="#fff" font-family="DM Sans,sans-serif">AED 2.1M above</text></g>
+          <text x="0" y="214" font-size="11" fill="#8F8577" font-family="ui-monospace,Menlo,monospace">WK 1</text><text x="228" y="214" font-size="11" fill="#8F8577" font-family="ui-monospace,Menlo,monospace">WK 9</text><text x="360" y="214" text-anchor="end" font-size="11" fill="#8F8577" font-family="ui-monospace,Menlo,monospace">WK 13</text>
+        </svg>
+      </div>
+      <div class="xp-view" id="xpv2" role="tabpanel" aria-labelledby="xpt2">
+        <div><span class="xp-k">Consolidation agent</span><h3>12 entities, 3 currencies, one group P&amp;L.</h3><div class="xp-big">AED 122.5M</div><div class="xp-sub">group EBITDA, intercompany removed</div></div>
+        <div class="hbar" aria-hidden="true">
+          <div><span>Revenue, all entities</span><p><i style="width:100%;--i:0"></i></p><b>1,284.0</b></div>
+          <div><span>Intercompany eliminated</span><p><i class="neg" style="width:7.5%;margin-left:92.5%;--i:1"></i></p><b>(96.5)</b></div>
+          <div><span>Group revenue</span><p><i class="gold" style="width:92.5%;--i:2"></i></p><b>1,187.5</b></div>
+          <div class="split"><span>EBITDA by business line</span><p><i class="gold" style="width:50%;--i:3"></i><i class="g2" style="width:31%;--i:4"></i><i class="g3" style="width:19%;--i:5"></i></p><b>122.5</b></div>
+        </div>
+      </div>
+      <div class="xp-view" id="xpv3" role="tabpanel" aria-labelledby="xpt3">
+        <div><span class="xp-k">Analyst agent</span><h3>Margin fell 1.8 points. Here is why.</h3><div class="xp-big">22.8%</div><div class="xp-sub">gross margin this month, from 24.6%</div></div>
+        <div class="wfall" aria-hidden="true">
+          <div><i class="base" style="height:156px;--i:0"></i><b style="bottom:160px">24.6</b><span>Before</span></div>
+          <div><i class="up" style="bottom:156px;height:24px;--i:1"></i><b style="bottom:184px">+0.4</b><span>Price</span></div>
+          <div><i class="dn" style="bottom:114px;height:66px;--i:2"></i><b style="bottom:184px">−1.1</b><span>Mix</span></div>
+          <div><i class="dn" style="bottom:60px;height:54px;--i:3"></i><b style="bottom:118px">−0.9</b><span>Freight</span></div>
+          <div><i class="dn" style="bottom:48px;height:12px;--i:4"></i><b style="bottom:64px">−0.2</b><span>FX</span></div>
+          <div><i class="gold" style="height:48px;--i:5"></i><b style="bottom:52px">22.8</b><span>Now</span></div>
+        </div>
+      </div>
+      <div class="xp-view" id="xpv4" role="tabpanel" aria-labelledby="xpt4">
+        <div><span class="xp-k">Reporting agent</span><h3>Board pack drafted. 3 red flags.</h3><div class="xp-big">14 pages</div><div class="xp-sub">ready for your review before the meeting</div></div>
+        <div aria-hidden="true">
+          <div class="pgs"><div style="--i:0"><u></u><s></s><s></s><em></em></div><div style="--i:1"><u></u><em class="bars"></em><s></s></div><div style="--i:2"><u></u><s></s><em class="line"></em><s></s></div></div>
+          <ul class="flags"><li style="--i:3">Receivables over 90 days up 12%</li><li style="--i:4">One entity is below its margin plan</li><li style="--i:5">VAT filing due in 9 days</li></ul>
+        </div>
+      </div>
+      <span class="xp-s">Illustrative · sample data</span>
+    </div>
   </div>
-  <div class="tl rv" role="img" aria-label="Typical month-end: accountant about 3 days, analyst about 2 days, IT and data about 1.5 days, CFO about half a day, seven working days in total. Midas: about 2 minutes plus your review.">
-    <div class="tl-h"><b>A typical month-end</b><span>~7 working days</span></div>
-    <div class="tl-bar"><span style="flex:3;background:#CDB99A">Accountant<small> · ~3 days</small></span><span style="flex:2;background:#DCC9A8">Analyst<small> · ~2 days</small></span><span style="flex:1.5;background:#E6D6B8">IT / data<small> · ~1.5</small></span><span style="flex:.6;background:#EFE3CC">CFO</span></div>
-    <div class="tl-h" style="margin-top:14px"><b>With Midas</b><span>~2 minutes</span></div>
-    <div class="tl-bar"><span class="m" style="flex:0 0 14px"></span><em>Your team reviews and signs off.</em></div>
+  <p class="note">Your team reviews and signs off. Every number links back to its source.</p>
+</div></section>
+
+<section class="band" id="speed"><div class="wrap band-g">
+  <div>
+    <span class="step-k" style="color:#E8B638"><i style="background:#E8B638;color:#14110E">⏱</i> The result</span>
+    <h2 class="serif" style="color:#fff">Seven days of work. <span class="gold">Two minutes.</span></h2>
+    <p style="color:#B9AE9E;font-size:15px;max-width:420px">Our estimate for a multi-entity month-end, before your own review time. <a href="/benchmark/" style="color:#E8B638;font-weight:600;text-decoration:underline;text-underline-offset:3px">How we estimate it →</a></p>
+    <div class="bstats"><div><b>~1 day</b><span>to connect</span></div><div><b>0</b><span>systems replaced</span></div><div><b>4</b><span>roles covered</span></div></div>
   </div>
-  <p class="note">Times are our estimates for a multi-entity month-end. <a href="/benchmark/">How we estimate it →</a></p>
+  <div class="cols rv" role="img" aria-label="Typical team: about 7 working days, made up of accountant about 3 days, analyst about 2 days, IT and data about 1.5 days and CFO about half a day. Midas: about 2 minutes.">
+    <div class="col"><b>~7 days</b><div class="stackc"><span style="flex:.5;background:#857A6C">CFO · ~0.5</span><span style="flex:1.5;background:#6F655A">IT / data · ~1.5</span><span style="flex:2;background:#5B5249">Analyst · ~2</span><span style="flex:3;background:#494139">Accountant · ~3 days</span></div><em>Typical team</em></div>
+    <div class="col mid"><b>~2 min</b><div class="stackc"><span class="g"></span></div><em>Midas</em></div>
+  </div>
 </div></section>
 
 <section id="answer" style="padding-top:20px"><div class="wrap center">
@@ -320,6 +451,7 @@ tog.addEventListener('click',()=>setState(!on));
 place('a');
 addEventListener('resize',()=>{place(on?'b':'a');setTimeout(drawWires,50)});
 const STATIC=location.search.includes('static')||!('IntersectionObserver' in window);
+if(STATIC)document.documentElement.classList.add('noanim');
 if(STATIC)setState(location.search.includes('before')?false:true);
 else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(()=>setState(true),1800)}},{threshold:.5}).observe(stage);
 
@@ -327,6 +459,21 @@ else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();s
 function show(t){t.classList.add('on');t.querySelectorAll('.count').forEach(c=>{const to=+c.dataset.to,t0=performance.now();(function f(n){const p=Math.min(1,(n-t0)/1200);c.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(f)})(t0)})}
 if(STATIC)document.querySelectorAll('.rv').forEach(e=>{e.classList.add('on');e.querySelectorAll('.count').forEach(c=>c.textContent=(+c.dataset.to).toLocaleString('en-US'))});
 else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){show(e.target);io.unobserve(e.target)}}),{threshold:.2});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}
+
+/* 2. explorer: pick a job, watch it get done */
+(function(){const xp=$('xp');if(!xp)return;const tabs=[...xp.querySelectorAll('.xp-tab')],views=[...xp.querySelectorAll('.xp-view')];let xi=0,xt=null;
+ function sel(i,user){xi=i;tabs.forEach((t,k)=>{t.setAttribute('aria-selected',k===i?'true':'false');t.tabIndex=k===i?0:-1});
+  views.forEach((v,k)=>{v.classList.remove('on');if(k===i){void v.offsetWidth;v.classList.add('on')}});
+  const tl=tabs[i].parentNode;if(tl.scrollWidth>tl.clientWidth)tl.scrollTo({left:tabs[i].offsetLeft-tl.offsetLeft-16,behavior:"smooth"});
+  if(user){xp.classList.remove('auto');clearInterval(xt);xt=null}}
+ tabs.forEach((t,k)=>{t.addEventListener('click',()=>sel(k,true));
+  t.addEventListener('keydown',e=>{const d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();const n=(k+d+tabs.length)%tabs.length;sel(n,true);tabs[n].focus()})});
+ const q=/[?&]xp=(\d)/.exec(location.search);
+ if(q){sel(Math.min(+q[1],tabs.length-1),true);return}
+ if(STATIC||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+ new IntersectionObserver(es=>{if(es[0].isIntersecting){if(!xt&&!xp.dataset.touched){sel(xi);xp.classList.add('auto');xt=setInterval(()=>sel((xi+1)%tabs.length),5500)}}else if(xt){clearInterval(xt);xt=null;xp.classList.remove('auto')}},{threshold:.35}).observe(xp);
+ xp.addEventListener('pointerdown',()=>{xp.dataset.touched='1'},{once:true});
+})();
 
 /* demo form */
 $('demoForm').addEventListener('submit',e=>{
