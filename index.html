@@ -78,12 +78,14 @@ section{padding:120px 0}
 
 /* ---------- the problem ---------- */
 .prob-intro{text-align:center;padding-bottom:40px}
-.tense{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding:80px 0;border-top:1px solid var(--line)}
+.tense{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center;padding:100px 0}
+.tense:nth-child(even){grid-template-columns:1.15fr .85fr}
+.tnum{display:block;font:500 clamp(96px,13vw,180px)/.8 "EB Garamond",Georgia,serif;color:transparent;-webkit-text-stroke:1.5px rgba(217,162,27,.6);letter-spacing:-.04em;margin-bottom:10px}
 .tense:nth-child(even) .tense-vis{order:-1}
 .tk{display:inline-flex;align-items:center;gap:10px;font:600 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
 .tk b{background:var(--ink);color:#fff;border-radius:999px;padding:5px 9px;font-weight:600;letter-spacing:.06em}
-.tense h3{font:500 clamp(36px,4.6vw,58px)/1.03 "EB Garamond",Georgia,serif;letter-spacing:-.02em;margin:16px 0 14px}
-.tense-body{font-size:clamp(18px,1.8vw,20px);margin:0 0 20px}
+.tense h3{font:500 clamp(42px,5.8vw,76px)/1 "EB Garamond",Georgia,serif;letter-spacing:-.025em;margin:14px 0 18px}
+.tense-body{font-size:clamp(19px,2vw,23px);line-height:1.45;color:var(--mute);max-width:440px;margin:0}
 .pts{list-style:none;margin:0 0 26px;padding:0}
 .pts li{position:relative;padding:11px 0 11px 28px;border-top:1px dashed rgba(190,145,80,.35);color:#3E3830;font-size:16px}
 .pts li:before{content:"";position:absolute;left:4px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--red)}
@@ -91,7 +93,7 @@ section{padding:120px 0}
 .scn figcaption{font:600 11.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:6px}
 .scn p{margin:0;font:italic 500 19px/1.45 "EB Garamond",Georgia,serif;color:#2B2620}
 .panel{position:relative;border-radius:28px;background:var(--glass2);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow),0 40px 80px -50px rgba(120,78,18,.5)}
-@media(max-width:900px){.tense{grid-template-columns:1fr;gap:40px;padding:64px 0}.tense:nth-child(even) .tense-vis{order:0}}
+@media(max-width:900px){.tense,.tense:nth-child(even){grid-template-columns:1fr;gap:36px;padding:64px 0}.tense:nth-child(even) .tense-vis{order:0}.tnum{font-size:96px}}
 
 /* past: scattered files snap into a grid as you scroll */
 .mess{--p:0;--s:1;padding:64px 24px 26px}
@@ -176,12 +178,12 @@ section{padding:120px 0}
 /* ---------- Meet Fibr ---------- */
 .fibr{text-align:center}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;text-align:left}
-.tile{display:flex;flex-direction:column;gap:12px;min-height:300px;border-radius:24px;padding:28px 24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow);transition:transform .25s}
+.tile{display:flex;flex-direction:column;gap:12px;min-height:250px;border-radius:24px;padding:28px 24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow);transition:transform .25s}
 .tile:hover{transform:translateY(-4px)}
-.ti{width:46px;height:46px;padding:11px;border-radius:14px;background:var(--dark);color:var(--gold2);flex:none}
+.ti{width:56px;height:56px;padding:14px;border-radius:16px;background:linear-gradient(140deg,var(--gold2),var(--orange));color:#1C1915;flex:none;box-shadow:0 12px 26px -14px rgba(224,122,16,.8)}
 .ttag{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink);margin-top:8px}
-.tile h3{font:500 28px/1.1 "EB Garamond",Georgia,serif;margin:0}
-.tile p{margin:0;color:var(--mute);font-size:15.5px}
+.tile h3{font:500 30px/1.08 "EB Garamond",Georgia,serif;margin:0}
+.tile p{margin:0;color:var(--mute);font-size:16px}
 .ask{margin-top:auto;align-self:flex-start;background:var(--dark);color:#F4EDE2;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:14px}
 .ask:before{content:"› ";color:var(--gold2);font-weight:700}
 @media(max-width:1080px){.tiles{grid-template-columns:1fr 1fr}}
@@ -205,18 +207,18 @@ section{padding:120px 0}
 
 /* ---------- Truth is power ---------- */
 .truth{background:var(--dark);color:#F4EDE2;text-align:center;padding:160px 0;position:relative;overflow:hidden;background-image:radial-gradient(60% 70% at 50% 110%,rgba(224,122,16,.25),transparent 70%)}
-.truth h2{font-size:clamp(54px,10.5vw,150px);line-height:.96;color:#fff;margin:0 0 30px}
+.truth h2{font-size:clamp(54px,10.5vw,150px);line-height:.96;color:#fff;margin:0}
 .truth h2 span{display:block}
 .truth p{color:#C9BFB0;font-size:clamp(17px,2vw,21px);max-width:640px;margin:0 auto}
 
 /* ---------- security ---------- */
 .sec{text-align:center;padding:110px 0 60px}
-.secg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;text-align:left}
-.si{display:flex;flex-direction:column;gap:10px;border-radius:20px;padding:24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
-.si svg{width:24px;height:24px;color:var(--orange-ink)}
-.si h3{margin:0;font-size:18px}.si p{margin:0;color:var(--mute);font-size:15px}
+.secg{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:44px}
+.si{display:flex;align-items:center;gap:12px;border-radius:999px;padding:16px 26px 16px 18px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
+.si svg{width:38px;height:38px;padding:9px;border-radius:50%;background:var(--dark);color:var(--gold2);flex:none}
+.si h3{margin:0;font-size:17px;white-space:nowrap}
 .textlink{display:inline-block;margin-top:26px;color:var(--orange-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:980px){.secg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.secg{grid-template-columns:1fr}}
+@media(max-width:520px){.si{padding:12px 20px 12px 12px}.si h3{font-size:15.5px}}
 
 /* ---------- final CTA ---------- */
 #demo{padding:60px 0 100px}
@@ -267,16 +269,14 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
   <div class="prob-intro rv">
     <span class="kicker">The problem</span>
     <h2 class="serif h2" id="problemH">Finance is broken in <span class="gold">three tenses.</span></h2>
-    <p class="lede">What already happened is a mess. What&#39;s happening now isn&#39;t being captured. And what comes next is a guess.</p>
+    <p class="lede">Past, present and future. All three are broken.</p>
   </div>
   <div class="tenses">
   <article class="tense" id="past" aria-labelledby="pastH">
     <div class="tense-txt rv">
-      <span class="tk"><b>01</b>Past</span>
+      <span class="tnum" aria-hidden="true">01</span><span class="tk">Past</span>
       <h3 id="pastH">Your data is <span class="gold">a mess.</span></h3>
-      <p class="tense-body">Every month-end, your team rebuilds the truth by hand.</p>
-      <ul class="pts"><li>Numbers spread across the ERP, Excel, bank portals, and invoices in email and WhatsApp.</li><li>Ten versions of the same report, and nobody is sure which one is right.</li><li>Bank, ledger and intercompany never quite agree, so someone spends days making them.</li></ul>
-      <figure class="scn"><figcaption>Sound familiar?</figcaption><p>It&#39;s the sixth working day. The bank balance doesn&#39;t match the ledger, two entities booked the same intercompany invoice differently, and the latest P&amp;L is called Group_PL_v7_FINAL.xlsx.</p></figure>
+      <p class="tense-body">Ten versions of the truth, rebuilt by hand every month.</p>
     </div>
     <div class="tense-vis rv">
       <div class="panel mess" id="mess" role="img" aria-label="Scattered across 9 places, then One clean ledger">
@@ -288,11 +288,9 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
     </div>
   </article><article class="tense" id="present" aria-labelledby="presentH">
     <div class="tense-txt rv">
-      <span class="tk"><b>02</b>Present</span>
+      <span class="tnum" aria-hidden="true">02</span><span class="tk">Present</span>
       <h3 id="presentH">Your data isn&#39;t <span class="gold">being captured.</span></h3>
-      <p class="tense-body">Transactions happen every minute. The books only catch up at month-end.</p>
-      <ul class="pts"><li>Your ERP stores transactions, but it isn&#39;t truthful or powerful enough to explain them or act on them.</li><li>Invoices sit in inboxes and chats for weeks before anyone books them.</li><li>Decisions get made on last month&#39;s numbers.</li></ul>
-      <figure class="scn"><figcaption>Sound familiar?</figcaption><p>A supplier invoice lands on WhatsApp mid-month. It reaches the ledger after month-end. In between, you approved a hire against a cash number that no longer existed.</p></figure>
+      <p class="tense-body">Things happen every minute. Your books catch up once a month.</p>
     </div>
     <div class="tense-vis rv">
       
@@ -305,11 +303,9 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
     </div>
   </article><article class="tense" id="future" aria-labelledby="futureH">
     <div class="tense-txt rv">
-      <span class="tk"><b>03</b>Future</span>
+      <span class="tnum" aria-hidden="true">03</span><span class="tk">Future</span>
       <h3 id="futureH">Your forecasts <span class="gold">don&#39;t hold up.</span></h3>
-      <p class="tense-body">A forecast is not the complete truth. Built on messy, late data, it&#39;s a guess.</p>
-      <ul class="pts"><li>Cash surprises that nobody saw coming.</li><li>Targets missed by numbers that were wrong from the start.</li><li>A board that stops trusting the numbers.</li></ul>
-      <figure class="scn"><figcaption>Sound familiar?</figcaption><p>The forecast said you&#39;d clear the quarter comfortably. Then three customers paid late, a bank charge nobody booked showed up, and the board asked why the number moved again.</p></figure>
+      <p class="tense-body">Built on messy, late data, a forecast is just a guess.</p>
     </div>
     <div class="tense-vis rv">
       
@@ -350,7 +346,7 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
       <span class="sk">Present</span>
       <div class="flip">
         <div class="face pb"><small>The problem</small><p>Your data isn&#39;t being captured.</p></div>
-        <div class="face fx"><small>With Fibr</small><p>Fibr captures every transaction as it happens, so the books are always live and true.</p></div>
+        <div class="face fx"><small>With Fibr</small><p>Fibr captures every transaction as it happens. Your books are always live.</p></div>
       </div>
     </li><li class="stage" style="--i:2">
       <span class="sdot" aria-hidden="true"></span>
@@ -366,30 +362,30 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
 <section class="fibr" id="fibr" aria-labelledby="fibrH"><div class="wrap">
   <span class="kicker">Meet Fibr</span>
   <h2 class="serif h2" id="fibrH">Fibr, the <span class="gold">Financial Brain.</span></h2>
-  <p class="lede">Fibr sits on your finance data. It cleans it, captures it as it happens, and forecasts from it.</p>
+  <p class="lede">It cleans your data, captures it live and forecasts from it.</p>
   <div class="tiles"><article class="tile rv" style="transition-delay:calc(0 * 90ms)">
     <svg class="ti" aria-hidden="true"><use href="#ic-past"/></svg>
     <span class="ttag">Past</span>
     <h3>Clean the past</h3>
-    <p>Matches bank to ledger, untangles intercompany and flags anything that doesn&#39;t add up.</p>
+    <p>Bank, ledger and intercompany, reconciled.</p>
     
   </article><article class="tile rv" style="transition-delay:calc(1 * 90ms)">
     <svg class="ti" aria-hidden="true"><use href="#ic-present"/></svg>
     <span class="ttag">Present</span>
     <h3>Capture the present</h3>
-    <p>Pulls in transactions as they happen, from bank feeds, invoices, email and WhatsApp. The books are never a month behind.</p>
+    <p>Every transaction, the moment it happens.</p>
     
   </article><article class="tile rv" style="transition-delay:calc(2 * 90ms)">
     <svg class="ti" aria-hidden="true"><use href="#ic-future"/></svg>
     <span class="ttag">Future</span>
     <h3>Forecast the future</h3>
-    <p>Cash and P&amp;L forecasts built on reconciled numbers, updated as the business moves.</p>
+    <p>Cash and P&amp;L on numbers you can trust.</p>
     
   </article><article class="tile rv" style="transition-delay:calc(3 * 90ms)">
     <svg class="ti" aria-hidden="true"><use href="#ic-ask"/></svg>
     <span class="ttag">Anytime</span>
     <h3>Ask anything</h3>
-    <p>Plain-English questions on your live numbers. Every answer traced to its source.</p>
+    <p>Plain English. Live numbers.</p>
     <p class="ask">Why did margin drop last month?</p>
   </article></div>
 </div></section>
@@ -411,7 +407,6 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
 
 <section class="truth" aria-labelledby="truthH"><div class="wrap rv">
   <h2 class="serif" id="truthH"><span>Truth is power.</span> <span class="gold">Have both.</span></h2>
-  <p>Clean, live books tell you the truth. A forecast you can trust gives you the power to act on it.</p>
 </div></section>
 
 <section class="sec" id="security" aria-labelledby="secH"><div class="wrap">
@@ -420,26 +415,21 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
   <div class="secg"><div class="si rv">
     <svg aria-hidden="true"><use href="#ic-read"/></svg>
     <h3>Read-only</h3>
-    <p>Fibr connects to your systems with read-only access.</p>
   </div><div class="si rv">
     <svg aria-hidden="true"><use href="#ic-money"/></svg>
     <h3>Can&#39;t move money</h3>
-    <p>Fibr cannot pay, transfer or approve a payment.</p>
   </div><div class="si rv">
     <svg aria-hidden="true"><use href="#ic-lock"/></svg>
     <h3>Encrypted</h3>
-    <p>Your data is encrypted in transit and at rest.</p>
   </div><div class="si rv">
     <svg aria-hidden="true"><use href="#ic-log"/></svg>
     <h3>Every action logged</h3>
-    <p>Every step Fibr takes is recorded in the audit trail.</p>
   </div></div>
   <a class="textlink" href="/security/">Read the security overview →</a>
 </div></section>
 
 <section id="demo" aria-labelledby="demoTitle"><div class="wrap"><div class="final rv">
   <h2 class="serif" id="demoTitle"><span class="gold">Reinvent finance.</span> Book a demo.</h2>
-  <p class="lede">See Fibr clean, capture and forecast on finance data like yours.</p>
   <form class="demo" id="demoForm" data-sending="Sending..." data-thanks="Thanks. We&#39;ll be in touch within one business day." data-error="Something went wrong. Please try again in a minute.">
     <label class="vh" for="fName">Your name</label><input id="fName" name="name" placeholder="Your name" autocomplete="name" required>
     <label class="vh" for="fEmail">Work email</label><input id="fEmail" name="email" type="email" placeholder="Work email" autocomplete="email" required>

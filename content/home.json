@@ -43,20 +43,13 @@
   "problem": {
     "eyebrow": "The problem",
     "title": "Finance is broken in *three tenses.*",
-    "intro": "What already happened is a mess. What's happening now isn't being captured. And what comes next is a guess.",
-    "scenarioLabel": "Sound familiar?",
+    "intro": "Past, present and future. All three are broken.",
     "tenses": [
       {
         "id": "past",
         "tense": "Past",
         "title": "Your data is *a mess.*",
-        "body": "Every month-end, your team rebuilds the truth by hand.",
-        "points": [
-          "Numbers spread across the ERP, Excel, bank portals, and invoices in email and WhatsApp.",
-          "Ten versions of the same report, and nobody is sure which one is right.",
-          "Bank, ledger and intercompany never quite agree, so someone spends days making them."
-        ],
-        "scenario": "It's the sixth working day. The bank balance doesn't match the ledger, two entities booked the same intercompany invoice differently, and the latest P&L is called Group_PL_v7_FINAL.xlsx.",
+        "body": "Ten versions of the truth, rebuilt by hand every month.",
         "visual": {
           "before": "Scattered across 9 places",
           "after": "One clean ledger",
@@ -77,13 +70,7 @@
         "id": "present",
         "tense": "Present",
         "title": "Your data isn't *being captured.*",
-        "body": "Transactions happen every minute. The books only catch up at month-end.",
-        "points": [
-          "Your ERP stores transactions, but it isn't truthful or powerful enough to explain them or act on them.",
-          "Invoices sit in inboxes and chats for weeks before anyone books them.",
-          "Decisions get made on last month's numbers."
-        ],
-        "scenario": "A supplier invoice lands on WhatsApp mid-month. It reaches the ledger after month-end. In between, you approved a hire against a cash number that no longer existed.",
+        "body": "Things happen every minute. Your books catch up once a month.",
         "visual": {
           "happening": "Happening",
           "inBooks": "In your books",
@@ -97,13 +84,7 @@
         "id": "future",
         "tense": "Future",
         "title": "Your forecasts *don't hold up.*",
-        "body": "A forecast is not the complete truth. Built on messy, late data, it's a guess.",
-        "points": [
-          "Cash surprises that nobody saw coming.",
-          "Targets missed by numbers that were wrong from the start.",
-          "A board that stops trusting the numbers."
-        ],
-        "scenario": "The forecast said you'd clear the quarter comfortably. Then three customers paid late, a bank charge nobody booked showed up, and the board asked why the number moved again.",
+        "body": "Built on messy, late data, a forecast is just a guess.",
         "visual": {
           "actual": "Actual",
           "forecast": "Forecast",
@@ -119,7 +100,7 @@
     "title": "Fibr fixes *all three.*",
     "stages": [
       { "tense": "Past", "problem": "Your data is a mess.", "fix": "Fibr cleans and reconciles everything that already happened." },
-      { "tense": "Present", "problem": "Your data isn't being captured.", "fix": "Fibr captures every transaction as it happens, so the books are always live and true." },
+      { "tense": "Present", "problem": "Your data isn't being captured.", "fix": "Fibr captures every transaction as it happens. Your books are always live." },
       { "tense": "Future", "problem": "Your forecasts don't hold up.", "fix": "Fibr forecasts cash and P&L on data you can trust." }
     ],
     "problemLabel": "The problem",
@@ -129,12 +110,12 @@
   "fibr": {
     "eyebrow": "Meet Fibr",
     "title": "Fibr, the *Financial Brain.*",
-    "intro": "Fibr sits on your finance data. It cleans it, captures it as it happens, and forecasts from it.",
+    "intro": "It cleans your data, captures it live and forecasts from it.",
     "tiles": [
-      { "icon": "past", "tag": "Past", "title": "Clean the past", "text": "Matches bank to ledger, untangles intercompany and flags anything that doesn't add up." },
-      { "icon": "present", "tag": "Present", "title": "Capture the present", "text": "Pulls in transactions as they happen, from bank feeds, invoices, email and WhatsApp. The books are never a month behind." },
-      { "icon": "future", "tag": "Future", "title": "Forecast the future", "text": "Cash and P&L forecasts built on reconciled numbers, updated as the business moves." },
-      { "icon": "ask", "tag": "Anytime", "title": "Ask anything", "text": "Plain-English questions on your live numbers. Every answer traced to its source.", "example": "Why did margin drop last month?" }
+      { "icon": "past", "tag": "Past", "title": "Clean the past", "text": "Bank, ledger and intercompany, reconciled." },
+      { "icon": "present", "tag": "Present", "title": "Capture the present", "text": "Every transaction, the moment it happens." },
+      { "icon": "future", "tag": "Future", "title": "Forecast the future", "text": "Cash and P&L on numbers you can trust." },
+      { "icon": "ask", "tag": "Anytime", "title": "Ask anything", "text": "Plain English. Live numbers.", "example": "Why did margin drop last month?" }
     ]
   },
 
@@ -150,25 +131,23 @@
 
   "truth": {
     "line1": "Truth is power.",
-    "line2": "Have both.",
-    "body": "Clean, live books tell you the truth. A forecast you can trust gives you the power to act on it."
+    "line2": "Have both."
   },
 
   "security": {
     "eyebrow": "Security",
     "title": "Built to be trusted with *your books.*",
     "items": [
-      { "icon": "read", "title": "Read-only", "text": "Fibr connects to your systems with read-only access." },
-      { "icon": "money", "title": "Can't move money", "text": "Fibr cannot pay, transfer or approve a payment." },
-      { "icon": "lock", "title": "Encrypted", "text": "Your data is encrypted in transit and at rest." },
-      { "icon": "log", "title": "Every action logged", "text": "Every step Fibr takes is recorded in the audit trail." }
+      { "icon": "read", "title": "Read-only" },
+      { "icon": "money", "title": "Can't move money" },
+      { "icon": "lock", "title": "Encrypted" },
+      { "icon": "log", "title": "Every action logged" }
     ],
     "link": "Read the security overview"
   },
 
   "cta": {
     "title": "*Reinvent finance.* Book a demo.",
-    "sub": "See Fibr clean, capture and forecast on finance data like yours.",
     "name": "Your name",
     "email": "Work email",
     "company": "Company",
