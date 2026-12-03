@@ -31,7 +31,31 @@
     "resolve": "Reinvent finance.",
     "sub": "Midas is finance infrastructure. Fibr is the financial brain that cleans your past, captures your present and forecasts your future.",
     "cta": "Book a demo",
-    "replay": "Replay"
+    "replay": "Replay",
+    "mock": {
+      "_note": "Product mock-up under the hero. All figures are illustrative sample data, and the page says so.",
+      "title": "Fibr · Group finance",
+      "live": "Live",
+      "kpis": [
+        { "label": "Cash, all banks", "value": "$4.82M", "delta": "Updated 2 min ago" },
+        { "label": "Revenue, month to date", "value": "$1.37M", "delta": "▲ 6% vs last month" },
+        { "label": "Gross margin", "value": "38.4%", "delta": "▲ 1.1 pts" }
+      ],
+      "chart": "Cash, next 13 weeks",
+      "actual": "Actual",
+      "forecast": "Forecast",
+      "matched": "1,284 of 1,291 bank lines matched",
+      "review": "7 need you",
+      "ask": "Why is cash down this week?",
+      "answer": "Two customer payments moved to next week. Both are confirmed by email.",
+      "note": "Illustrative · sample data"
+    }
+  },
+
+  "connects": {
+    "_note": "Systems Fibr connects to. Text only, no third-party logos.",
+    "title": "Works with the systems you already use",
+    "items": ["NetSuite", "QuickBooks", "Xero", "Zoho Books", "Tally", "Excel", "Bank feeds", "Stripe", "Shopify", "Email", "WhatsApp"]
   },
 
   "logos": {
@@ -112,10 +136,23 @@
     "title": "Fibr, the *Financial Brain.*",
     "intro": "It cleans your data, captures it live and forecasts from it.",
     "tiles": [
-      { "icon": "past", "tag": "Past", "title": "Clean the past", "text": "Bank, ledger and intercompany, reconciled." },
-      { "icon": "present", "tag": "Present", "title": "Capture the present", "text": "Every transaction, the moment it happens." },
-      { "icon": "future", "tag": "Future", "title": "Forecast the future", "text": "Cash and P&L on numbers you can trust." },
-      { "icon": "ask", "tag": "Anytime", "title": "Ask anything", "text": "Plain English. Live numbers.", "example": "Why did margin drop last month?" }
+      { "icon": "past", "tag": "Past", "title": "Clean the past", "text": "Bank, ledger and intercompany, reconciled.",
+        "rows": [
+          { "a": "Bank · 48,200.00", "b": "INV-2291", "ok": true },
+          { "a": "Bank · 12,750.00", "b": "INV-2304", "ok": true },
+          { "a": "Card · 3,118.40", "b": "EXP-0871", "ok": true },
+          { "a": "Bank · 21,900.00", "b": "No match", "flag": true }
+        ] },
+      { "icon": "present", "tag": "Present", "title": "Capture the present", "text": "Every transaction, the moment it happens.",
+        "feed": [
+          { "t": "Card payment · Stripe", "v": "+$1,240", "when": "now" },
+          { "t": "Supplier invoice · WhatsApp", "v": "−$3,900", "when": "2m" },
+          { "t": "Customer payment · Bank", "v": "+$18,500", "when": "6m" }
+        ] },
+      { "icon": "future", "tag": "Future", "title": "Forecast the future", "text": "Cash and P&L on numbers you can trust.",
+        "spark": "13-week cash" },
+      { "icon": "ask", "tag": "Anytime", "title": "Ask anything", "text": "Plain English. Live numbers.", "example": "Why did margin drop last month?",
+        "answer": "Freight costs rose 9%. Two entities changed carriers." }
     ]
   },
 
