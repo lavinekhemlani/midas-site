@@ -279,6 +279,38 @@ section{padding:120px 0}
 .truth h2 span{display:block}
 .truth p{color:#C9BFB0;font-size:clamp(17px,2vw,21px);max-width:640px;margin:0 auto}
 
+/* the quote + truth/power diagram */
+.truth{padding:140px 0 130px}
+.tq{margin:0;position:relative}
+.qm{display:block;font:500 clamp(140px,18vw,240px)/.55 "EB Garamond",Georgia,serif;color:var(--gold2);opacity:.9;height:.42em;margin-bottom:10px}
+.venn{max-width:640px;height:340px;margin:80px auto 0}
+.venn-in{position:relative;width:640px;height:340px;margin:0 auto;transform-origin:top center}
+.vc{position:absolute;top:0;width:340px;height:340px;border-radius:50%;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:0 56px;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.vc b{font:500 46px/1 "EB Garamond",Georgia,serif;color:#fff}.vc span{font-size:14.5px;color:#C9BFB0;max-width:150px;line-height:1.35}
+.vl{left:0;align-items:flex-start;text-align:left;background:radial-gradient(circle at 35% 45%,rgba(232,182,56,.26),rgba(232,182,56,.04) 70%);border:1.5px solid rgba(232,182,56,.55);transform:translateX(-90px)}
+.vr{right:0;align-items:flex-end;text-align:right;background:radial-gradient(circle at 65% 45%,rgba(224,122,16,.28),rgba(224,122,16,.04) 70%);border:1.5px solid rgba(224,122,16,.6);transform:translateX(90px)}
+.venn.on .vc{transform:none}
+.vx{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.5);opacity:0;font:700 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#1C1915;background:linear-gradient(90deg,var(--gold2),var(--orange));padding:10px 16px;border-radius:999px;box-shadow:0 0 0 8px rgba(232,182,56,.12),0 0 50px 10px rgba(232,182,56,.45);transition:opacity .6s 1.1s,transform .6s cubic-bezier(.2,1.6,.4,1) 1.1s}
+.venn.on .vx{opacity:1;transform:translate(-50%,-50%)}
+@media(max-width:700px){.venn{height:180px;margin-top:56px}.venn-in{transform:scale(.5);margin-left:50%;left:-320px}.qm{height:.38em}}
+
+/* problem opener: three broken tenses */
+.plead{font:italic 500 clamp(22px,2.6vw,30px)/1.2 "EB Garamond",Georgia,serif;color:var(--mute);margin:48px 0 18px}
+.pstrip{list-style:none;padding:0;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px}
+.pcard{display:flex;flex-direction:column;align-items:center;gap:12px;padding:30px 18px 36px;border-radius:26px;color:#F4EDE2;background-color:var(--dark);background-image:radial-gradient(80% 60% at 50% 125%,rgba(224,122,16,.4),transparent 70%);box-shadow:0 30px 60px -36px rgba(28,25,21,.7);transition:transform .25s}
+.pcard:hover{transform:translateY(-5px)}
+.pi{width:46px;height:46px;padding:11px;border-radius:50%;border:1px solid rgba(232,182,56,.45);color:var(--gold2)}
+.pk{font:700 11.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#B9AE9E}
+.pw{font:italic 500 clamp(40px,4.6vw,60px)/1 "EB Garamond",Georgia,serif;color:#F0C24E;padding-bottom:8px;border-bottom:3px dashed rgba(244,237,226,.3)}
+.pstrip li{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s;transition-delay:calc(var(--i)*140ms + 150ms)}
+.prob-intro.on .pstrip li{opacity:1;transform:none}
+@media(max-width:700px){.pstrip{grid-template-columns:1fr;max-width:360px}.pcard{flex-direction:row;justify-content:flex-start;padding:18px 20px;gap:14px}.pw{font-size:34px;margin-left:auto;border-bottom-width:2px}}
+
+/* big watermark word behind each problem visual */
+.tense-vis{position:relative;isolation:isolate}
+.tense-vis[data-word]:before{content:attr(data-word);position:absolute;z-index:-1;left:50%;top:0;transform:translate(-50%,-74%) rotate(-4deg);font:italic 500 clamp(120px,14vw,210px)/1 "EB Garamond",Georgia,serif;color:transparent;-webkit-text-stroke:1.5px rgba(217,162,27,.28);white-space:nowrap;pointer-events:none}
+@media(max-width:900px){.tense-vis[data-word]:before{font-size:96px}}
+
 /* ---------- security ---------- */
 .sec{text-align:center;padding:110px 0 60px}
 .secg{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:44px}
@@ -369,6 +401,8 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
     <span class="kicker">{{problem.eyebrow}}</span>
     <h2 class="serif h2" id="problemH">{{problem.title}}</h2>
     <p class="lede">{{problem.intro}}</p>
+    <p class="plead">{{hero.lead}}</p>
+    <ol class="pstrip">{{#each hero.words}}<li style="--i:{{@index}}"><a class="pcard" href="#{{attr id}}"><svg class="pi" aria-hidden="true"><use href="#ic-{{attr id}}"/></svg><span class="pk">{{label}}</span><span class="pw">{{word}}</span></a></li>{{/each}}</ol>
   </div>
   <div class="tenses">
   {{#each problem.tenses}}<article class="tense" id="{{attr id}}" aria-labelledby="{{attr id}}H">
@@ -377,7 +411,7 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
       <h3 id="{{attr id}}H">{{title}}</h3>
       <p class="tense-body">{{body}}</p>
     </div>
-    <div class="tense-vis rv">
+    <div class="tense-vis rv" data-word="{{attr word}}">
       {{#if visual.files}}<div class="panel mess" id="mess" role="img" aria-label="{{attr visual.before}}, then {{attr visual.after}}">
         <div class="mess-cap" aria-hidden="true"><span class="b">{{visual.before}}</span><span class="a">{{visual.after}}</span></div>
         <ul class="mess-grid" aria-hidden="true">{{#each visual.files}}<li class="file" style="--i:{{@index}}"><div class="file-in"><span class="fk k-{{attr kind}}">{{kind}}</span><span class="fn">{{name}}</span></div></li>{{/each}}</ul>
@@ -448,8 +482,13 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
   </div>{{/each}}</div>
 </div></section>
 
-<section class="truth" aria-labelledby="truthH"><div class="wrap rv">
-  <h2 class="serif" id="truthH"><span>{{truth.line1}}</span> <span class="gold">{{truth.line2}}</span></h2>
+<section class="truth" aria-labelledby="truthH"><div class="wrap">
+  <blockquote class="tq rv"><span class="qm" aria-hidden="true">“</span><h2 class="serif" id="truthH"><span>{{truth.line1}}</span> <span class="gold">{{truth.line2}}</span></h2></blockquote>
+  <div class="venn rv" role="img" aria-label="{{attr truth.left}}: {{attr truth.leftSub}}. {{attr truth.right}}: {{attr truth.rightSub}}. {{attr truth.center}} gives you both."><div class="venn-in" aria-hidden="true">
+    <div class="vc vl"><b>{{truth.left}}</b><span>{{truth.leftSub}}</span></div>
+    <div class="vc vr"><b>{{truth.right}}</b><span>{{truth.rightSub}}</span></div>
+    <div class="vx">{{truth.center}}</div>
+  </div></div>
 </div></section>
 
 <section class="sec" id="security" aria-labelledby="secH"><div class="wrap">

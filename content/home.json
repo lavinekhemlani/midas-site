@@ -24,9 +24,9 @@
   "hero": {
     "lead": "Your finance data is",
     "words": [
-      { "word": "messy", "label": "Past" },
-      { "word": "missing", "label": "Present" },
-      { "word": "a guess", "label": "Future" }
+      { "word": "messy", "label": "Past", "id": "past" },
+      { "word": "missing", "label": "Present", "id": "present" },
+      { "word": "a guess", "label": "Future", "id": "future" }
     ],
     "resolve": "Reinvent finance.",
     "sub": "Midas is finance infrastructure. Fibr is the financial brain that cleans your past, captures your present and forecasts your future.",
@@ -72,6 +72,7 @@
       {
         "id": "past",
         "tense": "Past",
+        "word": "messy",
         "title": "Your data is *a mess.*",
         "body": "Ten versions of the truth, rebuilt by hand every month.",
         "visual": {
@@ -93,6 +94,7 @@
       {
         "id": "present",
         "tense": "Present",
+        "word": "missing",
         "title": "Your data isn't *being captured.*",
         "body": "Things happen every minute. Your books catch up once a month.",
         "visual": {
@@ -107,6 +109,7 @@
       {
         "id": "future",
         "tense": "Future",
+        "word": "a guess",
         "title": "Your forecasts *don't hold up.*",
         "body": "Built on messy, late data, a forecast is just a guess.",
         "visual": {
@@ -168,7 +171,12 @@
 
   "truth": {
     "line1": "Truth is power.",
-    "line2": "Have both."
+    "line2": "Have both.",
+    "left": "Truth",
+    "leftSub": "Clean, live books",
+    "right": "Power",
+    "rightSub": "A forecast you can act on",
+    "center": "Fibr"
   },
 
   "security": {
