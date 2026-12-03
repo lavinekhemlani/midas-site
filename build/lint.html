@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- HTML/accessibility linter, run by build/lint.ps1 in headless Chrome against the dev server. -->
+<meta charset="utf-8">
+<title>Midas lint</title>
+<pre id="out">PENDING</pre>
+<script type="module">
+const q = new URLSearchParams(location.search).get('pages');
+const PAGES = q ? q.split(',') : ['/', '/retail/', '/groups/', '/vs-power-bi/', '/from-tally/', '/security/', '/benchmark/'];
+const problems = [];
+const add = (page, msg) => problems.push(page + ': ' + msg);
+const name = el => (el.getAttribute('aria-label') || el.textContent || el.getAttribute('title') || (el.querySelector('img[alt]') || {}).alt || '').trim();
+
+for (const page of PAGES) {
+  const res = await fetch(page);
+  if (!res.ok) { add(page, 'HTTP ' + res.status); continue; }
+  const html = await res.text();
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  if (/\{\{|\}\}/.test(doc.body.innerHTML.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ''))) add(page, 'unrendered {{template}} placeholder');
+  if (!doc.documentElement.lang) add(page, '<html> has no lang');
+  if (!doc.title.trim()) add(page, 'missing <title>');
+  if (!doc.querySelector('meta[name="description"]')) add(page, 'missing meta description');
+  if (!doc.querySelector('meta[name="viewport"]')) add(page, 'missing viewport meta');
+  const h1 = doc.querySelectorAll('h1').length; if (h1 !== 1) add(page, h1 + ' <h1> elements (want 1)');
+  let last = 0;
+  doc.querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(h => { const n = +h.tagName[1]; if (last && n > last + 1) add(page, 'heading jumps h' + last + ' -> h' + n + ' ("' + h.textContent.trim().slice(0, 40) + '")'); last = n; });
+  const ids = {}; doc.querySelectorAll('[id]').forEach(e => { ids[e.id] = (ids[e.id] || 0) + 1; });
+  Object.entries(ids).filter(([, c]) => c > 1).forEach(([id]) => add(page, 'duplicate id "' + id + '"'));
+  doc.querySelectorAll('img:not([alt])').forEach(i => add(page, 'img without alt: ' + i.getAttribute('src')));
+  doc.querySelectorAll('a[href]').forEach(a => { if (!name(a)) add(page, 'link with no text: ' + a.getAttribute('href')); const h = a.getAttribute('href'); if (h.startsWith('#') && h.length > 1 && !doc.getElementById(h.slice(1))) add(page, 'link to missing #' + h.slice(1)); });
+  doc.querySelectorAll('button').forEach(b => { if (!name(b) && !b.hasAttribute('hidden')) add(page, 'button with no name'); });
+  doc.querySelectorAll('input:not([type=hidden]),select,textarea').forEach(i => { const ok = i.getAttribute('aria-label') || (i.id && doc.querySelector('label[for="' + i.id + '"]')) || i.closest('label'); if (!ok) add(page, 'form field without label: ' + (i.id || i.name)); });
+  doc.querySelectorAll('[aria-labelledby]').forEach(e => e.getAttribute('aria-labelledby').split(/\s+/).forEach(t => { if (!doc.getElementById(t)) add(page, 'aria-labelledby points to missing #' + t); }));
+}
+document.getElementById('out').textContent = 'DONE ' + PAGES.length + ' pages\n' + (problems.length ? problems.join('\n') : 'NO PROBLEMS');
+</script>

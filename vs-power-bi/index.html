@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Midas vs Power BI</title>
-<meta name="description" content="What a Power BI finance deployment really costs in the UAE versus Midas. Live in days, works with Tally, and you can ask it questions in plain English.">
+<meta name="description" content="What a Power BI finance deployment really costs versus Midas. Live in days, works with Tally, and you can ask it questions in plain English.">
 <meta property="og:title" content="Midas vs Power BI: the real cost of finance dashboards">
 <meta property="og:description" content="Live in days, not 3 months. Works with Tally. A CFO you can chat with.">
 <meta property="og:image" content="https://midascfo.com/cfo-preview/img/dashboard.jpg">
@@ -119,9 +119,9 @@ section{padding:80px 0}
 
 <section style="padding-top:40px"><div class="wrap">
   <div class="case rv">
-    <div><span class="eyebrow">Sample use case</span><h2 class="serif" style="font-size:clamp(28px,3.6vw,40px)">A Dubai trading group <span class="gold">on Tally.</span></h2><p class="lead" style="font-size:16px">Three entities, books in Tally, bank statements in Excel and ten people who need to see the numbers. They want group P&amp;L, cash and VAT in one place.</p></div>
+    <div><span class="eyebrow">Sample use case</span><h2 class="serif" style="font-size:clamp(28px,3.6vw,40px)">A multi-entity trading group <span class="gold">on Tally.</span></h2><p class="lead" style="font-size:16px">Three entities, books in Tally, bank statements in Excel and ten people who need to see the numbers. They want group P&amp;L, cash and VAT in one place.</p></div>
     <ul>
-      <li>🏢 3 legal entities, AED and USD</li>
+      <li>🏢 3 legal entities, USD and EUR</li>
       <li>📒 Accounting in Tally Prime</li>
       <li>🏦 4 bank accounts, exported to Excel</li>
       <li>👥 10 users: owners, finance, sales heads</li>
@@ -133,7 +133,7 @@ section{padding:80px 0}
 <section style="padding-top:20px"><div class="wrap">
   <div class="center"><span class="eyebrow">Year one cost</span><h2 class="serif">What it <span class="gold">really costs.</span></h2><p class="lead">Move the sliders to match your business.</p></div>
   <div class="ctrls">
-    <label>Power BI developer, per month <output id="oDev"></output><input type="range" id="dev" min="10000" max="15000" step="500" value="12500"></label>
+    <label>Power BI developer, per month <output id="oDev"></output><input type="range" id="dev" min="2700" max="4100" step="100" value="3400"></label>
     <label>Users who need the numbers <output id="oUsers"></output><input type="range" id="users" min="1" max="50" step="1" value="10"></label>
     <label>Entities <output id="oEnt"></output><input type="range" id="ent" min="1" max="10" step="1" value="3"></label>
   </div>
@@ -170,7 +170,7 @@ section{padding:80px 0}
 
 <section style="padding-top:20px"><div class="wrap">
   <div class="tally rv">
-    <div><span class="eyebrow">Stuck on Tally?</span><h2 class="serif">Most UAE companies are. <span class="gold">That's fine.</span></h2><p class="lead">Power BI has no native Tally connector. Getting Tally data in means ODBC exports, middleware or a developer writing scripts, and someone to fix it every time it breaks. Midas connects to Tally directly, so you keep the system your accountants know and still get live group reporting.</p></div>
+    <div><span class="eyebrow">Stuck on Tally?</span><h2 class="serif">Plenty of growing companies are. <span class="gold">That's fine.</span></h2><p class="lead">Power BI has no native Tally connector. Getting Tally data in means ODBC exports, middleware or a developer writing scripts, and someone to fix it every time it breaks. Midas connects to Tally directly, so you keep the system your accountants know and still get live group reporting.</p></div>
     <div class="flow">
       <div class="fl bad"><i>📤</i>Export Tally to Excel every month</div>
       <div class="fl bad"><i>🧩</i>Build middleware or ODBC scripts</div>
@@ -184,9 +184,9 @@ section{padding:80px 0}
   <div class="center"><span class="eyebrow">Ask, don't build</span><h2 class="serif">A dashboard shows you what. <span class="gold">Midas tells you why.</span></h2><p class="lead">In Power BI, a new question means a new report and a ticket for the developer. In Midas you just ask.</p></div>
   <div class="chat" id="chat">
     <div class="msg u">Why is cash down this month?</div>
-    <div class="msg a">Cash is down AED 412K. 70% is the Al Noor receivable (AED 290K) now 45 days overdue. The rest is the USD supplier payment on the 12th. Want me to draft a reminder to Al Noor?</div>
+    <div class="msg a">Cash is down $412K. 70% is one receivable from your largest customer ($290K), now 45 days overdue. The rest is the EUR supplier payment on the 12th. Want me to draft a reminder?</div>
     <div class="msg u">What's our VAT position for Q4 so far?</div>
-    <div class="msg a">Net VAT payable is AED 86,400 across the three entities, due 28 Jan. Entity 2 has AED 9,100 of input VAT on invoices missing a TRN. I've listed them.</div>
+    <div class="msg a">Net VAT payable is $86,400 across the three entities, due 28 Jan. Entity 2 has $9,100 of input VAT on invoices missing a tax number. I've listed them.</div>
   </div>
   <p class="note center">Example answers for illustration.</p>
 </div></section>
@@ -204,7 +204,7 @@ section{padding:80px 0}
     <div class="tr"><div>Cost per user</div><div class="no">Paid per user</div><div class="yes">Seats included</div></div>
     <div class="tr"><div>Human CFO</div><div class="no">Not included</div><div class="yes">On call when you need one</div></div>
   </div>
-  <p class="note">Assumptions: Power BI developer at AED 10,000 to 15,000 a month in the UAE; licences, capacity and add-ons estimated at $50 per user per month; Tally extraction estimated at 10% of developer time. Microsoft pricing varies by plan. Midas pricing depends on entities and support level; your exact price is confirmed on a call.</p>
+  <p class="note">Assumptions: Power BI developer at $2,700 to $4,100 a month <span class="todo" style="background:#FFF4C2;color:#6B4700;border:1px dashed #B88A00;border-radius:6px;padding:0 5px;font-weight:600">TODO: confirm this developer rate for US buyers</span>; licences, capacity and add-ons estimated at $50 per user per month; Tally extraction estimated at 10% of developer time. Microsoft pricing varies by plan. Midas pricing depends on entities and support level; your exact price is confirmed on a call.</p>
 </div></section>
 
 <section style="padding-top:20px"><div class="wrap">
@@ -214,12 +214,12 @@ section{padding:80px 0}
 <div class="wrap foot"><span>© 2026 Midas</span><span><a href="/">midascfo.com</a> · <a href="/from-tally/">From Tally to clarity</a> · <a href="/tech/privacy/">Privacy</a></span></div>
 
 <script>
-const MIDAS_MONTHLY_BASE=2500, MIDAS_PER_EXTRA_ENTITY=500, USD_AED=3.67;
-const $=id=>document.getElementById(id), fmt=n=>'AED '+Math.round(n).toLocaleString('en-US');
+const USD_AED=3.67, MIDAS_MONTHLY_BASE=2500/USD_AED, MIDAS_PER_EXTRA_ENTITY=500/USD_AED; /* Midas prices unchanged, shown in USD */
+const $=id=>document.getElementById(id), fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
 function calc(){
   const dev=+$('dev').value, users=+$('users').value, ent=+$('ent').value;
   $('oDev').textContent=fmt(dev); $('oUsers').textContent=users; $('oEnt').textContent=ent;
-  const pDev=dev*12, pLic=users*50*12*USD_AED, pTally=pDev*0.10, pTot=pDev+pLic+pTally;
+  const pDev=dev*12, pLic=users*50*12, pTally=pDev*0.10, pTot=pDev+pLic+pTally;
   const mSub=(MIDAS_MONTHLY_BASE+Math.max(0,ent-1)*MIDAS_PER_EXTRA_ENTITY)*12, mTot=mSub;
   $('pDev').textContent=fmt(pDev); $('pLic').textContent=fmt(pLic); $('pTally').textContent=fmt(pTally); $('pTot').textContent=fmt(pTot);
   $('mSub').textContent=fmt(mSub); $('mTot').textContent=fmt(mTot);
