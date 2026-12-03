@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- Used by build/build.ps1: runs build/render.mjs in headless Chrome and prints the result as base64. -->
+<meta charset="utf-8">
+<title>Midas build</title>
+<pre id="out">PENDING</pre>
+<script type="module">
+import { render } from './render.mjs';
+const out = document.getElementById('out');
+try {
+  const [tpl, content] = await Promise.all([
+    fetch('../index.template.html').then(r => r.text()),
+    fetch('../content/home.json').then(r => r.text()).then(t => { try { return JSON.parse(t); } catch (e) { throw new Error('content/home.json is not valid JSON: ' + e.message); } })
+  ]);
+  const bytes = new TextEncoder().encode(render(tpl, content));
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  out.textContent = 'OK:' + btoa(bin);
+} catch (e) {
+  out.textContent = 'ERROR:' + e.message;
+}
+</script>

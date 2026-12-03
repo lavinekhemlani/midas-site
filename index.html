@@ -1,491 +1,541 @@
 <!doctype html>
+<!-- GENERATED from index.template.html + content/home.json by build/render.mjs. Edit those, not index.html. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Midas: a suite of AI agents that does the work of four finance roles</title>
-<meta name="description" content="Midas closes your books, reconciles, forecasts and writes the board pack, the work of an accountant, analyst, IT lead and CFO, in minutes. Built for UAE and GCC businesses.">
+<title>Midas: Reinvent finance</title>
+<meta name="description" content="Fibr, the financial brain, cleans your past, captures your present and forecasts your future.">
 <link rel="canonical" href="https://midascfo.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Midas">
-<meta property="og:title" content="Midas: a suite of AI agents that does the work of four finance roles">
-<meta property="og:description" content="Four finance roles. Seven days of work. Two minutes. Midas closes the books, reconciles, forecasts and writes the board pack, on top of the systems you already use.">
+<meta property="og:title" content="Midas: Reinvent finance">
+<meta property="og:description" content="Fibr, the financial brain, cleans your past, captures your present and forecasts your future.">
 <meta property="og:url" content="https://midascfo.com/">
-<meta property="og:image" content="https://midascfo.com/assets/og-four-roles.png">
+<meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Four finance roles. Seven days of work. Two minutes. Before: 4 people, about 7 working days. Midas: about 2 minutes.">
+<meta property="og:image:alt" content="Reinvent finance. Truth is power. Have both. Midas.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Midas: a suite of AI agents that does the work of four finance roles">
-<meta name="twitter:description" content="Midas closes the books, reconciles, forecasts and writes the board pack, the work of an accountant, analyst, IT lead and CFO, in minutes.">
-<meta name="twitter:image" content="https://midascfo.com/assets/og-four-roles.png">
+<meta name="twitter:title" content="Midas: Reinvent finance">
+<meta name="twitter:description" content="Fibr, the financial brain, cleans your past, captures your present and forecasts your future.">
+<meta name="twitter:image" content="https://midascfo.com/assets/og-reinvent.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://midascfo.com/#org","name":"Midas","url":"https://midascfo.com/","logo":"https://midascfo.com/cfo-preview/img/logo.svg","contactPoint":{"@type":"ContactPoint","contactType":"sales","url":"https://midascfo.com/#demo","areaServed":["AE","SA","QA","KW","BH","OM","IN","US","GB","EU","AU"]}},
-{"@type":"SoftwareApplication","name":"Midas","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://midascfo.com/","publisher":{"@id":"https://midascfo.com/#org"},"description":"A suite of AI agents that closes the books, reconciles, forecasts and writes the board pack on top of your existing accounting and ERP systems."}
+{"@type":"Organization","@id":"https://midascfo.com/#org","name":"Midas","url":"https://midascfo.com/","logo":"https://midascfo.com/cfo-preview/img/logo.svg","description":"Midas is finance infrastructure for the business revolution. Fibr, the financial brain, cleans your past, captures your present and forecasts your future.","address":{"@type":"PostalAddress","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","url":"https://midascfo.com/#demo"}},
+{"@type":"SoftwareApplication","name":"Fibr","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://midascfo.com/","publisher":{"@id":"https://midascfo.com/#org"},"description":"Fibr, the financial brain, cleans your past, captures your present and forecasts your future."}
 ]}
 </script>
+<script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('hang-pending')}catch(e){}})(document.documentElement)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/midas.css">
 <style>
-.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}.rv.on{opacity:1;transform:none}
-[hidden]{display:none!important}
-section{padding:96px 0}
-.step-k{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
-.step-k i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;letter-spacing:0;font-size:14px}
-.note{margin:18px auto 0;max-width:720px;font-size:14px;color:var(--mute);text-align:center}
-.note a{color:var(--orange-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-/* region switcher */
-.reg{position:relative}
-.regbtn{display:flex;align-items:center;gap:8px;background:var(--glass);border:1px solid var(--gedge);border-radius:10px;padding:9px 14px;font:600 14px "DM Sans",sans-serif;cursor:pointer;color:var(--ink)}
-.regbtn:after{content:"▾";color:var(--mute);font-size:11px}
-.regmenu{position:absolute;right:0;top:calc(100% + 8px);background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px -20px rgba(60,40,10,.35);padding:6px;min-width:200px;display:none;z-index:60}
-.reg.open .regmenu{display:block}
-.regmenu button{display:flex;width:100%;gap:10px;align-items:center;background:none;border:0;padding:10px 12px;border-radius:9px;font:500 15px "DM Sans",sans-serif;cursor:pointer;text-align:left;color:var(--ink)}
-.regmenu button:hover,.regmenu button.on{background:var(--soft)}
-.regmenu button.on:after{content:"✓";margin-left:auto;color:var(--orange-ink);font-weight:700}
-@media(max-width:900px){.reg{margin-left:auto}.nav .btn{margin-left:0}}
-@media(max-width:520px){.nav .btn-orange{display:none}}
-/* hero */
-.hero.dark{position:relative;overflow:hidden;background:#14110E;color:#F4EDE2;min-height:min(86vh,820px);display:grid;place-items:center;padding:90px 0}
-#heroFx{position:absolute;inset:0;width:100%;height:100%;z-index:0}
-.hero.dark:after{content:"";position:absolute;inset:0;background:radial-gradient(46% 34% at 50% 50%,rgba(20,17,14,.66),rgba(20,17,14,.25) 60%,transparent 82%);pointer-events:none;z-index:0}
-.hero.dark .wrap{position:relative;z-index:1}
-.hero.dark h1{color:#fff;font-size:clamp(42px,6.6vw,88px);line-height:1.02;max-width:1000px;margin:0 auto 22px;text-shadow:0 2px 30px rgba(20,17,14,.9)}
-.hero.dark .sub{color:#DDD3C4;font-size:clamp(18px,2.1vw,22px);max-width:680px;margin:0 auto 36px}
-.hero.dark .btn{background:linear-gradient(90deg,var(--gold2),var(--orange));color:#1C1915;font-size:17px;padding:16px 32px;box-shadow:0 14px 40px -14px rgba(224,122,16,.8)}
-/* 1. connect: the stage */
-.stage{position:relative;height:520px;margin-top:40px;background:rgba(255,255,255,.72);border:1px solid var(--gedge);border-radius:28px;overflow:hidden;box-shadow:var(--gshadow)}
-.stage svg.wires{position:absolute;inset:0;width:100%;height:100%}
-.wire{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:6 8;opacity:0;transition:opacity .6s}
-.stage.go .wire{opacity:.85;animation:flow 1.2s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-28}}
-.src{position:absolute;text-align:left;width:150px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 30px -18px rgba(28,25,21,.35);font-size:13px;transition:all 1.4s cubic-bezier(.2,.8,.2,1);animation:wob 3.2s ease-in-out infinite}
-.src b{display:block;font-size:14px}.src span{display:block;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.src .warn{color:#B93A2E;font-size:12px;font-weight:600;max-height:20px;overflow:hidden;transition:max-height .6s,opacity .6s}
-@keyframes wob{0%,100%{transform:rotate(var(--r)) translateY(0)}50%{transform:rotate(calc(var(--r) * -1)) translateY(-6px)}}
-.stage.go .src{animation:none;transform:none;border-color:rgba(31,157,107,.45)}
-.stage.go .src .warn{opacity:0;max-height:0}
-.src .ok{color:#157A52;font-size:12px;font-weight:600;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s .8s,opacity .6s .8s}
-.stage.go .src .ok{max-height:20px;opacity:1}
-.hub{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:30px;background:var(--ink);display:grid;place-items:center;transform:scale(.4);opacity:0;transition:all .9s cubic-bezier(.2,1.4,.3,1) .5s}
-.hub img{width:62px;filter:brightness(0) invert(1)}
-.stage.go .hub{transform:scale(1);opacity:1;animation:pulse 2.4s ease-out 1.6s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,162,27,.55)}100%{box-shadow:0 0 0 34px rgba(217,162,27,0)}}
-.toggle{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;white-space:nowrap}
-.toggle:hover{transform:translateX(-50%) translateY(-1px)}
-.cap{position:absolute;left:0;right:0;top:16px;text-align:center;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#B93A2E;transition:color .5s}
-.stage.go .cap{color:#157A52}
-@media(max-width:700px){.stage{height:600px}.src{width:118px;font-size:11.5px;padding:9px}.src b{font-size:13px}.hub{width:88px;height:88px;margin:-44px 0 0 -44px;border-radius:24px}.hub img{width:48px}}
-/* 2. agents */
-.agents{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-.agent{border-radius:20px;padding:26px 22px;text-align:left;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
-.agent .ic{margin-bottom:16px}
-.agent h3{margin:0 0 6px;font-size:20px}.agent p{margin:0;color:var(--mute);font-size:15px}
-@media(max-width:900px){.agents{grid-template-columns:1fr 1fr}}@media(max-width:520px){.agents{grid-template-columns:1fr}}
-.tl{margin-top:16px;border-radius:20px;padding:22px 24px;text-align:left;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
-.tl-h{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}.tl-h span{color:var(--mute)}
-.tl-bar{display:flex;gap:3px;align-items:center;min-height:34px}
-.tl-bar span{height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#3A3026;white-space:nowrap;overflow:hidden;padding:0 6px;transform-origin:left}
-.tl-bar small{font-size:inherit;margin-left:.35em}
-.tl-bar .m{background:linear-gradient(180deg,var(--gold),var(--orange));padding:0;border-radius:6px}.tl-bar em{font-style:normal;font-size:14px;color:var(--mute);margin-left:10px}
-@media(max-width:620px){.tl-bar span{font-size:10.5px;padding:0 3px}.tl-bar small{display:none}}
-/* 3. answer: before / after */
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px;text-align:left}
-.pane{border-radius:22px;padding:24px;border:1px solid var(--gedge);background:rgba(255,255,255,.72);box-shadow:var(--gshadow);min-height:330px}
-.pane h3{margin:0 0 14px;font-size:18px}
-.sheet{font:12px/1.5 ui-monospace,Menlo,monospace;border:1px solid #ddd;border-radius:8px;overflow:hidden;background:#fff}
-.sheet div{display:grid;grid-template-columns:1.4fr 1fr 1fr;border-top:1px solid #eee}
-.sheet div span{padding:5px 8px;border-left:1px solid #eee;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sheet div span:first-child{border-left:0}
-.sheet .err{background:#FDECEA;color:#B93A2E}.sheet .hd{background:#F3F3F3;font-weight:700}
-.dash{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.kpi{background:var(--soft);border-radius:14px;padding:14px}
-.kpi small{color:var(--mute);font-size:12px}.kpi b{display:block;font:500 22px/1.2 "EB Garamond",serif}
-.kpi .up{color:#157A52;font-size:12px;font-weight:600}
-.chart{grid-column:1/-1;background:var(--soft);border-radius:14px;padding:14px;height:130px;display:flex;align-items:flex-end;gap:8px}
-.chart i{flex:1;background:linear-gradient(var(--gold),var(--orange));border-radius:6px 6px 2px 2px;height:0;transition:height 1s cubic-bezier(.2,.8,.2,1)}
-.on .chart i{height:var(--h)}
-.count{font-variant-numeric:tabular-nums}
-@media(max-width:820px){.ba{grid-template-columns:1fr}}
-.shot{max-width:1120px;margin:40px auto 0;padding:10px;border-radius:24px;border:1px solid var(--gedge);background:var(--glass);box-shadow:0 40px 90px -40px rgba(150,95,20,.45)}
-.shot img{display:block;width:100%;height:auto;border-radius:15px}
-/* who */
-.who{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:36px}
-.who a,.who div{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;border-radius:18px;padding:22px 10px;font-weight:600;font-size:15px;line-height:1.3;background:var(--glass);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
-.who a{transition:transform .2s}.who a:hover{transform:translateY(-3px)}
-.who span{font-size:26px}.who small{font-weight:600;font-size:12px;color:var(--orange-ink)}
-@media(max-width:900px){.who{grid-template-columns:repeat(3,1fr)}}@media(max-width:480px){.who{grid-template-columns:1fr 1fr}}
-/* pricing */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;text-align:left}
-.plan{display:flex;flex-direction:column;border-radius:24px;padding:30px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
-.plan.hot{border:2px solid rgba(224,122,16,.75);background:linear-gradient(170deg,rgba(255,255,255,.72),rgba(253,232,200,.5))}
-.plan .tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-ink)}
-.plan h3{font:500 30px/1.1 "EB Garamond",serif;margin:6px 0 16px}
-.plan ul{list-style:none;padding:0;margin:0 0 24px;font-size:15px;flex:1}
-.plan li{padding:8px 0;border-top:1px solid var(--line)}
-.plan li:before{content:"✓";color:#157A52;margin-right:8px;font-weight:700}
-.plan .btn{justify-content:center}
-@media(max-width:900px){.plans{grid-template-columns:1fr}}
-/* demo form */
-form.demo{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:28px auto 0;max-width:640px}
-form.demo input{flex:1 1 200px;border:1px solid var(--gedge);border-radius:999px;padding:14px 20px;font:inherit;background:rgba(255,255,255,.7)}
-form.demo input:focus{outline:none;border-color:rgba(224,122,16,.6);background:#fff}
-form.demo .fbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;flex:1 1 100%}
-#ok{margin-top:14px;font-weight:600;color:#157A52;min-height:1.5em}
+:root{--dark:#14110E;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+section,article{scroll-margin-top:84px}
+section{padding:120px 0}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-/* ===== visualization pass: marquee, explorer, comparison band ===== */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rv.on{opacity:1;transform:none}
+.kicker{font:600 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.h2{font-size:clamp(38px,5.6vw,68px);line-height:1.02;margin:16px auto 18px;max-width:900px}
+.lede{color:var(--mute);font-size:clamp(17px,1.9vw,20px);max-width:640px;margin:0 auto}
+/* buttons: dark text on the gold gradient keeps contrast above 4.5:1 */
+.btn-cta{background:linear-gradient(90deg,var(--gold2),var(--orange));color:#1C1915;box-shadow:0 12px 32px -14px rgba(224,122,16,.8)}
+.nav .btn-cta{padding:10px 18px;font-size:14px;border-radius:10px}
+@media(max-width:520px){.nav .btn-cta{padding:9px 14px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--dark);color:#F4EDE2;min-height:min(92vh,880px);display:grid;place-items:center;padding:120px 0 96px;text-align:center}
+#heroFx{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(50% 40% at 50% 48%,rgba(20,17,14,.72),rgba(20,17,14,.3) 62%,transparent 85%);pointer-events:none;z-index:0}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero-h{font-size:clamp(40px,7vw,96px);line-height:1.04;color:#fff;margin:0 auto 28px;max-width:1120px;min-height:2.3em;display:flex;align-items:center;justify-content:center;text-shadow:0 2px 30px rgba(20,17,14,.9)}
+.hang{display:block;width:100%}
+.hang-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:.26em;row-gap:.55em;transition:opacity .3s}
+.hang-word{position:relative;display:inline-flex;white-space:nowrap;perspective:600px;transition:opacity .3s}
+.hang-label{position:absolute;left:50%;bottom:100%;transform:translate(-50%,-.2em);font:700 13px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#1C1915;background:var(--gold2);padding:6px 10px;border-radius:999px;text-shadow:none}
+.slot{display:inline-block;position:relative;width:.6em;text-align:center;color:#F0C24E;font-style:italic}
+.slot:after{content:"";position:absolute;left:10%;right:10%;bottom:-.04em;height:.055em;border-radius:2px;background:#F4EDE2;opacity:.55}
+.slot.sp{width:.32em}.slot.sp:after{display:none}
+.slot i{display:inline-block;font-style:inherit;opacity:0}
+.slot.on i{animation:pop .45s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{0%{opacity:0;transform:rotateX(90deg) scale(.5)}100%{opacity:1;transform:none}}
+.out{opacity:0}
+.hang-final i{display:inline-block;font-style:italic;white-space:pre;color:#F0C24E;animation:pop .5s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--k)*45ms)}
+.hang-pending .hang .hang-final{visibility:hidden;animation:showlate 0s 4s forwards}
+@keyframes showlate{to{visibility:visible}}
+.hero .sub{color:#DDD3C4;font-size:clamp(17px,2vw,21px);max-width:720px;margin:0 auto 36px}
+.hero .btn-cta{font-size:17px;padding:16px 32px}
+.cta-row{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.replay{background:none;border:1px solid rgba(244,237,226,.3);color:#DDD3C4;border-radius:999px;padding:12px 20px;font:600 14px "DM Sans",sans-serif;cursor:pointer}
+.replay:hover{border-color:var(--gold2);color:#fff}
+@media(max-width:600px){.hang-label{font-size:11px;padding:5px 8px}.hang-row{row-gap:1.05em}.hero-h{min-height:2.9em}.hero{padding:100px 0 80px}}
+
+/* ---------- logo row (hidden until content/home.json has logos) ---------- */
+.logos{padding:48px 0 0;text-align:center}
+.logos p{font:600 12.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 20px}
+.logos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:28px 48px}
+.logos img{height:28px;width:auto;filter:grayscale(1);opacity:.75}
+
+/* ---------- the problem ---------- */
+.prob-intro{text-align:center;padding-bottom:40px}
+.tense{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding:80px 0;border-top:1px solid var(--line)}
+.tense:nth-child(even) .tense-vis{order:-1}
+.tk{display:inline-flex;align-items:center;gap:10px;font:600 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.tk b{background:var(--ink);color:#fff;border-radius:999px;padding:5px 9px;font-weight:600;letter-spacing:.06em}
+.tense h3{font:500 clamp(36px,4.6vw,58px)/1.03 "EB Garamond",Georgia,serif;letter-spacing:-.02em;margin:16px 0 14px}
+.tense-body{font-size:clamp(18px,1.8vw,20px);margin:0 0 20px}
+.pts{list-style:none;margin:0 0 26px;padding:0}
+.pts li{position:relative;padding:11px 0 11px 28px;border-top:1px dashed rgba(190,145,80,.35);color:#3E3830;font-size:16px}
+.pts li:before{content:"";position:absolute;left:4px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.scn{margin:0;border-left:3px solid var(--orange);background:var(--glass2);border-radius:0 16px 16px 0;padding:16px 20px}
+.scn figcaption{font:600 11.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:6px}
+.scn p{margin:0;font:italic 500 19px/1.45 "EB Garamond",Georgia,serif;color:#2B2620}
+.panel{position:relative;border-radius:28px;background:var(--glass2);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow),0 40px 80px -50px rgba(120,78,18,.5)}
+@media(max-width:900px){.tense{grid-template-columns:1fr;gap:40px;padding:64px 0}.tense:nth-child(even) .tense-vis{order:0}}
+
+/* past: scattered files snap into a grid as you scroll */
+.mess{--p:0;--s:1;padding:64px 24px 26px}
+.mess-cap{position:absolute;top:22px;left:24px;right:24px;display:flex;justify-content:space-between;gap:10px;font:700 11.5px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.mess-cap .b{color:#B93A2E;transition:opacity .4s}.mess-cap .a{color:#157A52;opacity:0;transition:opacity .4s}
+.mess.clean .mess-cap .b{opacity:.3}.mess.clean .mess-cap .a{opacity:1}
+.mess-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.file{transform:translate(calc(var(--x)*var(--s)*(1 - var(--p))),calc(var(--y)*var(--s)*(1 - var(--p)))) rotate(calc(var(--r)*(1 - var(--p))));will-change:transform;min-width:0}
+.file-in{display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:1px solid rgba(190,145,80,.25);border-radius:14px;padding:12px;box-shadow:0 14px 30px -18px rgba(28,25,21,.4);animation:bob 3.4s ease-in-out infinite;animation-delay:calc(var(--i)*-.45s);transition:border-color .5s,box-shadow .5s}
+.mess.clean .file-in{animation:none;border-color:rgba(31,157,107,.55);box-shadow:0 6px 16px -12px rgba(28,25,21,.35)}
+@keyframes bob{50%{transform:translateY(-8px) rotate(1.5deg)}}
+.fk{font:700 10.5px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:6px;color:#fff}
+.k-XLS{background:#1F7A4D}.k-PDF{background:#B93A2E}.k-BANK{background:#2D4A7A}.k-MAIL{background:#5B5249}.k-CHAT{background:#1F7A4D}.k-CSV{background:#7A5E16}
+.fn{font-size:13px;font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.file:nth-child(1){--x:-34px;--y:46px;--r:-9deg}.file:nth-child(2){--x:44px;--y:96px;--r:7deg}.file:nth-child(3){--x:22px;--y:-12px;--r:12deg}
+.file:nth-child(4){--x:76px;--y:-44px;--r:-6deg}.file:nth-child(5){--x:-56px;--y:24px;--r:10deg}.file:nth-child(6){--x:-66px;--y:76px;--r:-12deg}
+.file:nth-child(7){--x:54px;--y:-96px;--r:8deg}.file:nth-child(8){--x:-44px;--y:-56px;--r:-7deg}.file:nth-child(9){--x:12px;--y:-126px;--r:14deg}
+@media(max-width:560px){.mess{--s:.5;padding:60px 14px 18px}.mess-grid{grid-template-columns:1fr 1fr;gap:8px}.file-in{padding:10px}.fn{font-size:12px}.mess-cap{left:14px;right:14px;font-size:10.5px}}
+
+/* present: things happen all month, the books catch up at the end */
+.month{padding:30px 24px 24px}
+.mrow{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;margin-bottom:16px}
+.ml{font-weight:600;font-size:14px}
+.mtrack{position:relative;display:grid;grid-template-columns:repeat(30,1fr);gap:3px;height:70px;align-items:end;border-radius:10px}
+.mtrack span{display:flex;flex-direction:column-reverse;gap:3px}
+.mtrack i{display:block;height:10px;border-radius:3px;background:linear-gradient(var(--gold2),var(--orange));opacity:0;transform:scaleY(0);transform-origin:bottom}
+.books{outline:1.5px dashed rgba(190,145,80,.45);outline-offset:4px}
+.books i{background:var(--green)}
+.month.run .hap i{animation:dotin .3s both;animation-delay:calc(var(--d)*90ms + var(--k)*40ms)}
+.month.run .books i{animation:dotin .35s both;animation-delay:calc(2900ms + var(--d)*10ms)}
+.month.done i{opacity:1;transform:none;animation:none}
+@keyframes dotin{to{opacity:1;transform:none}}
+.hap:after{content:"";position:absolute;top:-8px;bottom:-8px;left:0;width:2px;background:var(--ink);opacity:0}
+.month.run .hap:after{animation:sweep 2.8s linear forwards}
+@keyframes sweep{0%{left:0;opacity:1}98%{opacity:1}100%{left:100%;opacity:0}}
+.mfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-left:132px;font:600 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mstate{display:grid;text-align:center}.mstate em{grid-area:1/1;font-style:normal;transition:opacity .4s}
+.mstate .w{color:#B93A2E}.mstate .c{color:#157A52;opacity:0}
+.month.run .mstate .w{animation:off 0s 2.9s forwards}.month.run .mstate .c{animation:onn 0s 2.9s forwards}
+.month.done .mstate .w{opacity:0}.month.done .mstate .c{opacity:1}
+@keyframes off{to{opacity:0}}@keyframes onn{to{opacity:1}}
+@media(max-width:560px){.mrow{grid-template-columns:1fr;gap:8px}.mfoot{margin-left:0;font-size:10.5px}.month{padding:24px 16px 20px}.mtrack{gap:2px;height:60px}.mtrack i{height:8px}}
+
+/* future: the forecast fans out, reality falls outside it */
+.fut{padding:26px 20px 18px}
+.fut svg{display:block;width:100%;height:auto;overflow:visible}
+.fut text{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.draw{stroke-dasharray:100;stroke-dashoffset:0}
+.rv.on .fut .draw{animation:draw 1.4s ease both}.rv.on .fut .draw.d2{animation-delay:1.5s}
+@keyframes draw{from{stroke-dashoffset:100}}
+.rv.on .fut .f1{animation:fin .8s .9s both}.rv.on .fut .f2{animation:fin .5s 2.7s both}
+@keyframes fin{from{opacity:0}}
+@media(max-width:560px){.fut{padding:22px 12px 14px}.fut text{font-size:15px}}
+
+/* ---------- Fibr fixes all three: timeline ---------- */
+.fixes{text-align:center;padding-top:40px}
+.tline{position:relative;margin-top:64px;text-align:left}
+.tl-track{position:absolute;left:16.66%;right:16.66%;top:11px;height:2px;background:rgba(190,145,80,.3)}
+.tl-fill{position:absolute;inset:0;background:linear-gradient(90deg,var(--gold),var(--orange));transform:scaleX(0);transform-origin:left;transition:transform 1.8s cubic-bezier(.4,0,.2,1) .2s}
+.tline.on .tl-fill{transform:none}
+.stages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+.stage{position:relative;display:flex;flex-direction:column;align-items:center;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s;transition-delay:calc(var(--i)*.55s)}
+.tline.on .stage{opacity:1;transform:none}
+.sdot{width:24px;height:24px;border-radius:50%;background:var(--bg);border:2px solid var(--gold);transition:background .4s;transition-delay:calc(var(--i)*.55s + .3s)}
+.tline.on .sdot{background:var(--gold2);box-shadow:0 0 0 6px rgba(232,182,56,.18)}
+.sk{margin:12px 0 16px;font:700 12.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.flip{display:grid;width:100%;perspective:900px}
+.face{grid-area:1/1;border-radius:22px;padding:24px 24px 26px;backface-visibility:hidden;transition:transform .7s cubic-bezier(.3,.7,.3,1),opacity .5s;transition-delay:calc(var(--i)*.55s + 1.5s)}
+.face small{display:block;font:700 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.face p{margin:0;font:500 22px/1.25 "EB Garamond",Georgia,serif}
+.face.pb{background:var(--glass);border:1px solid var(--gedge);box-shadow:var(--gshadow)}.face.pb small{color:#B93A2E}
+.face.fx{background:var(--dark);color:#F4EDE2;transform:rotateX(-90deg);opacity:0;box-shadow:0 30px 60px -30px rgba(28,25,21,.6)}.face.fx small{color:var(--gold2)}
+.tline.on .face.pb{transform:rotateX(90deg);opacity:0}.tline.on .face.fx{transform:none;opacity:1}
+@media(max-width:820px){
+ .tl-track{left:11px;right:auto;top:12px;bottom:12px;width:2px;height:auto}
+ .tl-fill{transform:scaleY(0);transform-origin:top}
+ .stages{grid-template-columns:1fr;gap:36px}
+ .stage{align-items:flex-start;padding-left:48px}
+ .sdot{position:absolute;left:0;top:0}.sk{margin:2px 0 12px}
+}
+
+/* ---------- Meet Fibr ---------- */
+.fibr{text-align:center}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;text-align:left}
+.tile{display:flex;flex-direction:column;gap:12px;min-height:300px;border-radius:24px;padding:28px 24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow);transition:transform .25s}
+.tile:hover{transform:translateY(-4px)}
+.ti{width:46px;height:46px;padding:11px;border-radius:14px;background:var(--dark);color:var(--gold2);flex:none}
+.ttag{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink);margin-top:8px}
+.tile h3{font:500 28px/1.1 "EB Garamond",Georgia,serif;margin:0}
+.tile p{margin:0;color:var(--mute);font-size:15.5px}
+.ask{margin-top:auto;align-self:flex-start;background:var(--dark);color:#F4EDE2;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:14px}
+.ask:before{content:"› ";color:var(--gold2);font-weight:700}
+@media(max-width:1080px){.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.tiles{grid-template-columns:1fr}.tile{min-height:0}}
+
+/* ---------- How Fibr works ---------- */
+.how{text-align:center;padding-top:40px}
+.arch{max-width:880px;margin:56px auto 0;display:flex;flex-direction:column;gap:46px;text-align:left}
+.layer{position:relative;border-radius:26px;padding:24px 28px 26px;background:var(--glass2);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
+.layer h3{margin:0 0 14px;font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.layer+.layer:before{content:"";position:absolute;left:50%;top:-46px;width:2px;height:46px;margin-left:-1px;background:linear-gradient(var(--gold),var(--orange))}
+.layer+.layer:after{content:"";position:absolute;left:50%;top:-46px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px 2px rgba(224,122,16,.6);animation:drop 1.8s ease-in infinite}
+@keyframes drop{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(38px);opacity:0}}
+.layer-brain{background:var(--dark);color:#F4EDE2;border-color:rgba(232,182,56,.45);padding:32px 28px 30px;box-shadow:0 0 0 6px rgba(232,182,56,.07),0 40px 80px -40px rgba(224,122,16,.55)}
+.layer-brain h3{font:500 clamp(26px,3vw,34px)/1.1 "EB Garamond",Georgia,serif;letter-spacing:-.01em;text-transform:none;color:#fff;margin-bottom:18px}
+.lchips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.lchips li{border-radius:999px;padding:8px 15px;font-size:14.5px;font-weight:600;background:#fff;border:1px solid rgba(190,145,80,.3)}
+.layer-brain .lchips li{background:rgba(255,255,255,.06);border-color:rgba(232,182,56,.4);color:#F4EDE2}
+.layer-brain .lchips li:before{content:"✓ ";color:var(--gold2)}
+.layer-out .lchips li{border-color:rgba(31,157,107,.4)}
+
+/* ---------- Truth is power ---------- */
+.truth{background:var(--dark);color:#F4EDE2;text-align:center;padding:160px 0;position:relative;overflow:hidden;background-image:radial-gradient(60% 70% at 50% 110%,rgba(224,122,16,.25),transparent 70%)}
+.truth h2{font-size:clamp(54px,10.5vw,150px);line-height:.96;color:#fff;margin:0 0 30px}
+.truth h2 span{display:block}
+.truth p{color:#C9BFB0;font-size:clamp(17px,2vw,21px);max-width:640px;margin:0 auto}
+
+/* ---------- security ---------- */
+.sec{text-align:center;padding:110px 0 60px}
+.secg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;text-align:left}
+.si{display:flex;flex-direction:column;gap:10px;border-radius:20px;padding:24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
+.si svg{width:24px;height:24px;color:var(--orange-ink)}
+.si h3{margin:0;font-size:18px}.si p{margin:0;color:var(--mute);font-size:15px}
+.textlink{display:inline-block;margin-top:26px;color:var(--orange-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:980px){.secg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.secg{grid-template-columns:1fr}}
+
+/* ---------- final CTA ---------- */
+#demo{padding:60px 0 100px}
+.final h2{font-size:clamp(38px,5.6vw,68px);line-height:1.04;margin:0 0 14px}
+.final .lede{margin-bottom:6px}
+form.demo{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:28px auto 0;max-width:680px}
+form.demo input{flex:1 1 190px;min-width:0;border:1px solid rgba(190,145,80,.35);border-radius:999px;padding:14px 20px;font:inherit;background:rgba(255,255,255,.8);color:var(--ink)}
+form.demo input:focus{border-color:var(--orange-ink);background:#fff}
+form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 auto}
+#ok{margin-top:14px;font-weight:600;color:#157A52;min-height:1.5em}
+
+/* ---------- motion off ---------- */
 .noanim *,.noanim *:before,.noanim *:after{animation:none!important;transition:none!important}
-.step-k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.1em}
-.mq{background:#14110E;border-top:1px solid rgba(255,255,255,.08);overflow:hidden;padding:15px 0;display:flex;color:#B9AE9E;font:600 12.5px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
-.mq div{display:flex;gap:40px;padding-right:40px;flex:none;animation:mq 45s linear infinite}
-.mq span:nth-child(even){color:#E8B638}
-@keyframes mq{to{transform:translateX(-100%)}}
-.xp{display:grid;grid-template-columns:290px 1fr;gap:16px;margin-top:40px;text-align:left}
-.xp-tabs{display:flex;flex-direction:column;gap:8px}
-.xp-tab{display:flex;gap:12px;align-items:center;text-align:left;border:1px solid transparent;background:none;border-radius:16px;padding:13px 14px;font:inherit;cursor:pointer;color:var(--mute);position:relative;overflow:hidden;transition:background .2s}
-.xp-tab:hover{background:rgba(255,255,255,.5)}
-.xp-tab b{display:block;color:var(--ink);font-size:16px}.xp-tab small{font-size:13px}
-.xp-tab .ic{margin:0;flex:none}
-.xp-tab[aria-selected=true]{background:var(--glass2);border-color:var(--gedge);box-shadow:var(--gshadow)}
-.xp-tab .pg{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--orange))}
-.xp.auto .xp-tab[aria-selected=true] .pg{animation:xpg 5.5s linear forwards}@keyframes xpg{to{width:100%}}
-.xp-panel{position:relative;border-radius:24px;background-color:#14110E;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:40px 40px;color:#F4EDE2;padding:34px 32px 40px;min-height:400px;overflow:hidden;box-shadow:0 40px 90px -40px rgba(28,25,21,.7)}
-.xp-view{display:none}.xp-view.on{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;min-height:326px}
-.xp-view.on>div:first-child{animation:xin .5s both}@keyframes xin{from{opacity:0;transform:translateY(10px)}}
-.xp-k{font:600 12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
-.xp-view h3{font:500 30px/1.12 "EB Garamond",Georgia,serif;color:#fff;margin:10px 0 20px}
-.xp-big{font:500 clamp(40px,4.4vw,54px)/1 "EB Garamond",Georgia,serif;color:var(--gold2);white-space:nowrap}.xp-sub{font-size:13.5px;color:#B9AE9E;margin-top:8px}
-.xp-s{position:absolute;right:18px;bottom:12px;font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;color:#8F8577;text-transform:uppercase}
-.xp-view svg{width:100%;height:auto;display:block}
-.mt{display:flex;flex-direction:column;gap:8px}
-.mt div{display:grid;grid-template-columns:1fr auto 1fr 18px;gap:10px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:9px 12px;font:12.5px ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
-.mt span{overflow:hidden;text-overflow:ellipsis}.mt em{font-style:normal;color:#8F8577}.mt b{color:#5BD6A0}
-.mt .flag{border-color:rgba(240,180,90,.5)}.mt .flag b,.mt .flag span:nth-child(3){color:#F0B45A}
-.xp-view.on .mt div{animation:mtin .45s both;animation-delay:calc(var(--i)*.3s + .2s)}@keyframes mtin{from{opacity:0;transform:translateX(-14px)}}
-.draw{stroke-dasharray:100;stroke-dashoffset:0}.xp-view.on .draw{animation:draw 1.8s ease both}@keyframes draw{from{stroke-dashoffset:100}}
-.xp-view.on .fade{animation:fin 1s .9s both}.xp-view.on .fade2{animation:fin .6s 1.7s both}@keyframes fin{from{opacity:0}}
-.hbar{display:flex;flex-direction:column;gap:16px}
-.hbar div{display:grid;grid-template-columns:1fr 62px;gap:5px 10px;align-items:center}.hbar span{grid-column:1/-1;font-size:13px;color:#B9AE9E}
-.hbar p{margin:0;display:flex;gap:3px;height:18px}.hbar i{display:block;height:18px;border-radius:5px;background:#6F655A;transform-origin:left}
-.hbar i.neg{background:#E0705F}.hbar i.gold{background:linear-gradient(90deg,#E8B638,#E07A10)}.hbar i.g2{background:#C9982B}.hbar i.g3{background:#8E6E22}
-.hbar b{text-align:right;font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
-.xp-view.on .hbar i{animation:gx .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*.22s + .2s)}@keyframes gx{from{transform:scaleX(0)}}
-.wfall{display:flex;gap:10px;height:230px;padding-bottom:26px;position:relative}
-.wfall div{flex:1;position:relative;height:204px;border-bottom:1px solid rgba(255,255,255,.2)}
-.wfall i{position:absolute;left:0;right:0;bottom:0;border-radius:5px;transform-origin:bottom}
-.wfall i.base{background:#6F655A}.wfall i.up{background:#5BD6A0}.wfall i.dn{background:#E0705F}.wfall i.gold{background:linear-gradient(180deg,#E8B638,#E07A10)}
-.wfall b{position:absolute;left:0;right:0;text-align:center;font:600 12.5px ui-monospace,Menlo,Consolas,monospace}
-.wfall span{position:absolute;left:-4px;right:-4px;bottom:-24px;text-align:center;font-size:11.5px;color:#B9AE9E;white-space:nowrap}
-.xp-view.on .wfall i{animation:gy .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*.25s + .2s)}@keyframes gy{from{transform:scaleY(0)}}
-.xp-view.on .wfall b{animation:fin .4s both;animation-delay:calc(var(--i)*.25s + .5s)}
-.pgs{display:flex;gap:10px}.pgs div{flex:1;aspect-ratio:3/4;background:#FBF8F3;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:6px}
-.pgs u{height:8px;width:60%;background:#1C1915;border-radius:3px}.pgs s{height:5px;background:#DDD3C4;border-radius:3px}.pgs s:nth-of-type(2){width:70%}
-.pgs em{flex:1;border-radius:5px;background:linear-gradient(180deg,#F6E7C6,#F1D49A)}
-.pgs em.bars{background:repeating-linear-gradient(90deg,#E8B638 0 14%,transparent 14% 20%)}.pgs em.line{background:linear-gradient(165deg,transparent 48%,#E07A10 49% 52%,transparent 53%),#F6EEE2}
-.flags{list-style:none;margin:14px 0 0;padding:0;font-size:13.5px}.flags li{padding:7px 0 7px 18px;border-top:1px solid rgba(255,255,255,.1);position:relative}
-.flags li:before{content:"";position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:50%;background:#E0705F}
-.xp-view.on .pgs div,.xp-view.on .flags li{animation:xin .5s both;animation-delay:calc(var(--i)*.2s + .2s)}
-@media(max-width:900px){.xp{grid-template-columns:1fr}.xp-tabs{flex-direction:row;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.xp-tabs::-webkit-scrollbar{display:none}.xp-tab{flex:none}.xp-tab small{display:none}.xp-tab .ic{width:32px;height:32px;font-size:16px}.xp-view.on{grid-template-columns:1fr;gap:22px}.xp-panel{padding:26px 20px 38px}.xp-view h3{font-size:26px}}
-.band{background-color:#14110E;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;color:#F4EDE2;padding:96px 0}
-.band-g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.bstats{display:flex;gap:34px;flex-wrap:wrap;margin-top:34px}
-.bstats b{display:block;font:500 40px/1 "EB Garamond",Georgia,serif;color:var(--gold2)}.bstats span{font-size:13.5px;color:#B9AE9E}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:end;max-width:460px;justify-self:center;width:100%}
-.col{display:flex;flex-direction:column;align-items:stretch;text-align:center}
-.col>b{font:500 34px/1 "EB Garamond",Georgia,serif;margin-bottom:12px;color:#D8CFC0}.col.mid>b{color:var(--gold2)}
-.col em{font-style:normal;font:600 12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:#B9AE9E;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.2)}
-.stackc{height:300px;display:flex;flex-direction:column;gap:3px;justify-content:flex-end;transform-origin:bottom}
-.stackc span{border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:600;color:#F4EDE2;overflow:hidden;white-space:nowrap;min-height:0}
-.stackc .g{flex:0 0 6px;background:linear-gradient(90deg,#E8B638,#E07A10);box-shadow:0 0 30px 6px rgba(232,182,56,.55);border-radius:4px}
-.rv.cols .stackc{transform:scaleY(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .2s}.rv.cols.on .stackc{transform:none}
-@media(max-width:820px){.band-g{grid-template-columns:1fr}.stackc{height:240px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="ic-past" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="ic-present" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+  <symbol id="ic-future" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="ic-ask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.8c0 1.7-2.4 2.2-2.4 3.7"/><path d="M12 16.5h.01"/></symbol>
+  <symbol id="ic-read" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="ic-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="ic-log" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+</svg>
+
 <nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
-  <a href="#top"><img src="cfo-preview/img/logo.svg" alt="Midas"></a>
-  <div class="links"><a href="#how">How it works</a><a href="#who">Who it's for</a><a href="#pricing">Pricing</a></div>
-  <div class="reg" id="reg"><button class="regbtn" id="regBtn" aria-haspopup="true" aria-label="Choose your region"></button><div class="regmenu" id="regMenu"></div></div>
-  <a class="btn btn-orange" href="#demo" data-track="cta_book_demo" data-loc="nav">Book a demo</a>
+  <a href="#top"><img src="cfo-preview/img/logo.svg" alt="Midas" width="120" height="30"></a>
+  <div class="links"><a href="#problem">The problem</a><a href="#fibr">Fibr</a><a href="#how">How it works</a><a href="#security">Security</a></div>
+  <a class="btn btn-cta" href="#demo" data-track="cta_book_demo" data-loc="nav">Book a demo</a>
 </div></nav>
 
 <main id="main">
-<header class="hero dark" id="top"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
-  <h1 class="serif">Give your group finance team back <span class="gold">seven days every month.</span></h1>
-  <p class="sub">Midas is a suite of AI agents that connects your finance data, closes the books and drafts the board pack.</p>
-  <a class="btn" href="#demo" data-track="cta_book_demo" data-loc="hero">Book a demo ↗</a>
+<header class="hero" id="top"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
+  <h1 class="hero-h serif"><span class="vh">Reinvent finance.</span><span class="hang" id="hang" aria-hidden="true" data-lead="Your finance data is" data-words="[{&quot;word&quot;:&quot;messy&quot;,&quot;label&quot;:&quot;Past&quot;},{&quot;word&quot;:&quot;missing&quot;,&quot;label&quot;:&quot;Present&quot;},{&quot;word&quot;:&quot;a guess&quot;,&quot;label&quot;:&quot;Future&quot;}]" data-final="Reinvent finance."><span class="hang-final gold">Reinvent finance.</span></span></h1>
+  <p class="sub">Midas is finance infrastructure. Fibr is the financial brain that cleans your past, captures your present and forecasts your future.</p>
+  <div class="cta-row"><a class="btn btn-cta" href="#demo" data-track="cta_book_demo" data-loc="hero">Book a demo</a><button class="replay" id="replay" type="button" hidden>Replay</button></div>
 </div></header>
-<div class="mq" aria-hidden="true"><div><span>Xero</span><span>✦</span><span>QuickBooks</span><span>✦</span><span>Zoho Books</span><span>✦</span><span>NetSuite</span><span>✦</span><span>Tally</span><span>✦</span><span>Shopify</span><span>✦</span><span>Stripe</span><span>✦</span><span>Excel</span><span>✦</span><span>Bank feeds</span><span>✦</span><span>WhatsApp</span><span>✦</span></div><div><span>Xero</span><span>✦</span><span>QuickBooks</span><span>✦</span><span>Zoho Books</span><span>✦</span><span>NetSuite</span><span>✦</span><span>Tally</span><span>✦</span><span>Shopify</span><span>✦</span><span>Stripe</span><span>✦</span><span>Excel</span><span>✦</span><span>Bank feeds</span><span>✦</span><span>WhatsApp</span><span>✦</span></div><div><span>Xero</span><span>✦</span><span>QuickBooks</span><span>✦</span><span>Zoho Books</span><span>✦</span><span>NetSuite</span><span>✦</span><span>Tally</span><span>✦</span><span>Shopify</span><span>✦</span><span>Stripe</span><span>✦</span><span>Excel</span><span>✦</span><span>Bank feeds</span><span>✦</span><span>WhatsApp</span><span>✦</span></div></div>
 
-<section id="how"><div class="wrap center">
-  <span class="step-k"><i>1</i> Connect</span>
-  <h2 class="serif">Your numbers live in ten places. <span class="gold">Midas brings them together.</span></h2>
-  <div class="stage" id="stage">
-    <div class="cap" id="cap">Today: disconnected</div>
-    <svg class="wires" id="wires" preserveAspectRatio="none" aria-hidden="true"></svg>
-    <div class="src" data-a="8,14" data-b="6,12" style="--r:-4deg"><b>📒 Tally Prime</b><span>3 company files</span><div class="warn">Closed 6 weeks late</div><div class="ok">✓ Connected</div></div>
-    <div class="src" data-a="70,10" data-b="74,10" style="--r:5deg"><b>📊 Excel</b><span>Group_PL_v7_FINAL.xlsx</span><div class="warn">#REF! in 14 cells</div><div class="ok">✓ Connected</div></div>
-    <div class="src" data-a="4,62" data-b="6,46" style="--r:3deg"><b>🏦 Bank PDFs</b><span>4 banks, AED and USD</span><div class="warn">Downloaded by hand</div><div class="ok">✓ Connected</div></div>
-    <div class="src" data-a="76,58" data-b="74,46" style="--r:-5deg"><b>💬 WhatsApp</b><span>Supplier invoices</span><div class="warn">Not in the books</div><div class="ok">✓ Connected</div></div>
-    <div class="src" data-a="22,80" data-b="6,78" style="--r:-3deg"><b>📧 Email</b><span>Customer remittances</span><div class="warn">Unmatched</div><div class="ok">✓ Connected</div></div>
-    <div class="src" data-a="58,82" data-b="74,78" style="--r:4deg"><b>🧾 VAT returns</b><span>FTA portal</span><div class="warn">Rebuilt every quarter</div><div class="ok">✓ Connected</div></div>
-    <div class="hub" id="hub"><img src="cfo-preview/img/logo.svg" alt="Midas"></div>
-    <button class="btn btn-dark toggle" id="tog" type="button">Connect with Midas ⚡</button>
+
+
+<section id="problem" aria-labelledby="problemH"><div class="wrap">
+  <div class="prob-intro rv">
+    <span class="kicker">The problem</span>
+    <h2 class="serif h2" id="problemH">Finance is broken in <span class="gold">three tenses.</span></h2>
+    <p class="lede">What already happened is a mess. What&#39;s happening now isn&#39;t being captured. And what comes next is a guess.</p>
   </div>
-  <p class="note">Read-only. Nothing gets replaced.</p>
-</div></section>
-
-<section id="agents" style="padding-top:20px"><div class="wrap center">
-  <span class="step-k"><i>2</i> The agents do the work</span>
-  <h2 class="serif">Pick a job. <span class="gold">Watch it get done.</span></h2>
-  <div class="xp rv" id="xp">
-    <div class="xp-tabs" role="tablist" aria-label="Pick a job">
-      <button class="xp-tab" role="tab" aria-selected="true" aria-controls="xpv0" id="xpt0" type="button"><span class="ic" aria-hidden="true">🧮</span><span><b>Close the month</b><small>Reconcile bank and ledger</small></span><i class="pg"></i></button>
-      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv1" id="xpt1" type="button" tabindex="-1"><span class="ic" aria-hidden="true">💧</span><span><b>Forecast cash</b><small>13 weeks, every bank</small></span><i class="pg"></i></button>
-      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv2" id="xpt2" type="button" tabindex="-1"><span class="ic" aria-hidden="true">🔗</span><span><b>Consolidate the group</b><small>Every entity and currency</small></span><i class="pg"></i></button>
-      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv3" id="xpt3" type="button" tabindex="-1"><span class="ic" aria-hidden="true">📈</span><span><b>Explain the variance</b><small>What moved, and why</small></span><i class="pg"></i></button>
-      <button class="xp-tab" role="tab" aria-selected="false" aria-controls="xpv4" id="xpt4" type="button" tabindex="-1"><span class="ic" aria-hidden="true">📑</span><span><b>Draft the board pack</b><small>With red flags</small></span><i class="pg"></i></button>
+  <div class="tenses">
+  <article class="tense" id="past" aria-labelledby="pastH">
+    <div class="tense-txt rv">
+      <span class="tk"><b>01</b>Past</span>
+      <h3 id="pastH">Your data is <span class="gold">a mess.</span></h3>
+      <p class="tense-body">Every month-end, your team rebuilds the truth by hand.</p>
+      <ul class="pts"><li>Numbers spread across the ERP, Excel, bank portals, and invoices in email and WhatsApp.</li><li>Ten versions of the same report, and nobody is sure which one is right.</li><li>Bank, ledger and intercompany never quite agree, so someone spends days making them.</li></ul>
+      <figure class="scn"><figcaption>Sound familiar?</figcaption><p>It&#39;s the sixth working day. The bank balance doesn&#39;t match the ledger, two entities booked the same intercompany invoice differently, and the latest P&amp;L is called Group_PL_v7_FINAL.xlsx.</p></figure>
     </div>
-    <div class="xp-panel">
-      <div class="xp-view on" id="xpv0" role="tabpanel" aria-labelledby="xpt0">
-        <div><span class="xp-k">Close agent</span><h3>Month closed. 16 items need you.</h3><div class="xp-big">98.8%</div><div class="xp-sub">of 1,300 bank lines matched automatically</div></div>
-        <div class="mt" aria-hidden="true">
-          <div style="--i:0"><span>Bank · 48,200.00</span><em>→</em><span>INV-2291</span><b>✓</b></div>
-          <div style="--i:1"><span>Bank · 12,750.00</span><em>→</em><span>INV-2304</span><b>✓</b></div>
-          <div style="--i:2"><span>Card · 3,118.40</span><em>→</em><span>EXP-0871</span><b>✓</b></div>
-          <div style="--i:3"><span>Bank · 96,000.00</span><em>→</em><span>Payroll · Oct</span><b>✓</b></div>
-          <div style="--i:4"><span>Bank · 7,430.15</span><em>→</em><span>INV-2317</span><b>✓</b></div>
-          <div style="--i:5" class="flag"><span>Bank · 21,900.00</span><em>→</em><span>No match found</span><b>!</b></div>
-        </div>
+    <div class="tense-vis rv">
+      <div class="panel mess" id="mess" role="img" aria-label="Scattered across 9 places, then One clean ledger">
+        <div class="mess-cap" aria-hidden="true"><span class="b">Scattered across 9 places</span><span class="a">One clean ledger</span></div>
+        <ul class="mess-grid" aria-hidden="true"><li class="file" style="--i:0"><div class="file-in"><span class="fk k-XLS">XLS</span><span class="fn">Group_PL_v7_FINAL.xlsx</span></div></li><li class="file" style="--i:1"><div class="file-in"><span class="fk k-PDF">PDF</span><span class="fn">Bank statement.pdf</span></div></li><li class="file" style="--i:2"><div class="file-in"><span class="fk k-BANK">BANK</span><span class="fn">Bank portal export</span></div></li><li class="file" style="--i:3"><div class="file-in"><span class="fk k-MAIL">MAIL</span><span class="fn">Remittance advice</span></div></li><li class="file" style="--i:4"><div class="file-in"><span class="fk k-CHAT">CHAT</span><span class="fn">Supplier invoice on WhatsApp</span></div></li><li class="file" style="--i:5"><div class="file-in"><span class="fk k-CSV">CSV</span><span class="fn">ERP_export_Oct.csv</span></div></li><li class="file" style="--i:6"><div class="file-in"><span class="fk k-XLS">XLS</span><span class="fn">Intercompany_check.xlsx</span></div></li><li class="file" style="--i:7"><div class="file-in"><span class="fk k-PDF">PDF</span><span class="fn">Card statement.pdf</span></div></li><li class="file" style="--i:8"><div class="file-in"><span class="fk k-MAIL">MAIL</span><span class="fn">Re: Re: Fwd: accruals</span></div></li></ul>
       </div>
-      <div class="xp-view" id="xpv1" role="tabpanel" aria-labelledby="xpt1">
-        <div><span class="xp-k">Cash agent</span><h3>Lowest point is week 9. Still above your floor.</h3><div class="xp-big">AED 12.4M</div><div class="xp-sub">cash today, across all banks</div></div>
-        <svg viewBox="0 0 360 220" aria-hidden="true">
-          <defs><linearGradient id="xg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8B638" stop-opacity=".4"/><stop offset="1" stop-color="#E8B638" stop-opacity="0"/></linearGradient></defs>
-          <g stroke="rgba(255,255,255,.08)"><line x1="0" y1="50" x2="360" y2="50"/><line x1="0" y1="100" x2="360" y2="100"/><line x1="0" y1="150" x2="360" y2="150"/></g>
-          <path class="fade" d="M0,80 L30,70 L60,76 L90,58 L120,64 L150,50 L180,72 L210,104 L240,128 L270,106 L300,84 L330,64 L360,46 L360,200 L0,200Z" fill="url(#xg1)"/>
-          <path class="draw" pathLength="100" d="M0,80 L30,70 L60,76 L90,58 L120,64 L150,50 L180,72 L210,104 L240,128 L270,106 L300,84 L330,64 L360,46" fill="none" stroke="#E8B638" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <line x1="0" y1="168" x2="360" y2="168" stroke="#5BD6A0" stroke-width="1.5" stroke-dasharray="5 6"/>
-          <text x="356" y="184" text-anchor="end" font-size="11" fill="#5BD6A0" font-family="ui-monospace,Menlo,monospace">MINIMUM CASH</text>
-          <g class="fade2"><line x1="240" y1="128" x2="240" y2="168" stroke="#fff" stroke-width="1.5"/><circle cx="240" cy="128" r="6" fill="#14110E" stroke="#fff" stroke-width="2.5"/><text x="250" y="152" font-size="13" font-weight="700" fill="#fff" font-family="DM Sans,sans-serif">AED 2.1M above</text></g>
-          <text x="0" y="214" font-size="11" fill="#8F8577" font-family="ui-monospace,Menlo,monospace">WK 1</text><text x="228" y="214" font-size="11" fill="#8F8577" font-family="ui-monospace,Menlo,monospace">WK 9</text><text x="360" y="214" text-anchor="end" font-size="11" fill="#8F8577" font-family="ui-monospace,Menlo,monospace">WK 13</text>
+      
+      
+    </div>
+  </article><article class="tense" id="present" aria-labelledby="presentH">
+    <div class="tense-txt rv">
+      <span class="tk"><b>02</b>Present</span>
+      <h3 id="presentH">Your data isn&#39;t <span class="gold">being captured.</span></h3>
+      <p class="tense-body">Transactions happen every minute. The books only catch up at month-end.</p>
+      <ul class="pts"><li>Your ERP stores transactions, but it isn&#39;t truthful or powerful enough to explain them or act on them.</li><li>Invoices sit in inboxes and chats for weeks before anyone books them.</li><li>Decisions get made on last month&#39;s numbers.</li></ul>
+      <figure class="scn"><figcaption>Sound familiar?</figcaption><p>A supplier invoice lands on WhatsApp mid-month. It reaches the ledger after month-end. In between, you approved a hire against a cash number that no longer existed.</p></figure>
+    </div>
+    <div class="tense-vis rv">
+      
+      <div class="panel month" id="month" role="img" aria-label="Happening every day; In your books: Waiting for month-end">
+        <div class="mrow" aria-hidden="true"><span class="ml">Happening</span><div class="mtrack hap" id="mHap"></div></div>
+        <div class="mrow" aria-hidden="true"><span class="ml">In your books</span><div class="mtrack books" id="mBooks"></div></div>
+        <div class="mfoot" aria-hidden="true"><span>Day 1</span><span class="mstate"><em class="w">Waiting for month-end</em><em class="c">Month-end: catching up</em></span><span>Day 30</span></div>
+      </div>
+      
+    </div>
+  </article><article class="tense" id="future" aria-labelledby="futureH">
+    <div class="tense-txt rv">
+      <span class="tk"><b>03</b>Future</span>
+      <h3 id="futureH">Your forecasts <span class="gold">don&#39;t hold up.</span></h3>
+      <p class="tense-body">A forecast is not the complete truth. Built on messy, late data, it&#39;s a guess.</p>
+      <ul class="pts"><li>Cash surprises that nobody saw coming.</li><li>Targets missed by numbers that were wrong from the start.</li><li>A board that stops trusting the numbers.</li></ul>
+      <figure class="scn"><figcaption>Sound familiar?</figcaption><p>The forecast said you&#39;d clear the quarter comfortably. Then three customers paid late, a bank charge nobody booked showed up, and the board asked why the number moved again.</p></figure>
+    </div>
+    <div class="tense-vis rv">
+      
+      
+      <div class="panel fut" role="img" aria-label="Forecast versus Actual: Cash surprise">
+        <svg viewBox="0 0 400 240" aria-hidden="true">
+          <g stroke="rgba(190,145,80,.22)"><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="180" x2="400" y2="180"/></g>
+          <line x1="170" y1="24" x2="170" y2="214" stroke="#6B6359" stroke-width="1.5" stroke-dasharray="4 5"/>
+          <text x="170" y="14" text-anchor="middle" fill="#6B6359">Today</text>
+          <g class="f1"><polygon points="170,118 392,26 392,108" fill="#E8B638" fill-opacity=".16"/>
+            <path d="M170,118 L230,102 L300,86 L392,66" fill="none" stroke="#C98A0E" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+            <text x="392" y="20" text-anchor="end" fill="#A8520A">Forecast</text></g>
+          <path class="draw" pathLength="100" d="M8,152 L40,140 L72,146 L104,128 L136,134 L170,118" fill="none" stroke="#1C1915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="8" y="172" fill="#1C1915">Actual</text>
+          <path class="draw d2" pathLength="100" d="M170,118 L210,128 L250,152 L292,184 L330,176" fill="none" stroke="#D9473A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="f2"><circle cx="292" cy="184" r="7" fill="#fff" stroke="#D9473A" stroke-width="3"/><text x="292" y="214" text-anchor="middle" fill="#B93A2E">Cash surprise</text></g>
         </svg>
       </div>
-      <div class="xp-view" id="xpv2" role="tabpanel" aria-labelledby="xpt2">
-        <div><span class="xp-k">Consolidation agent</span><h3>12 entities, 3 currencies, one group P&amp;L.</h3><div class="xp-big">AED 122.5M</div><div class="xp-sub">group EBITDA, intercompany removed</div></div>
-        <div class="hbar" aria-hidden="true">
-          <div><span>Revenue, all entities</span><p><i style="width:100%;--i:0"></i></p><b>1,284.0</b></div>
-          <div><span>Intercompany eliminated</span><p><i class="neg" style="width:7.5%;margin-left:92.5%;--i:1"></i></p><b>(96.5)</b></div>
-          <div><span>Group revenue</span><p><i class="gold" style="width:92.5%;--i:2"></i></p><b>1,187.5</b></div>
-          <div class="split"><span>EBITDA by business line</span><p><i class="gold" style="width:50%;--i:3"></i><i class="g2" style="width:31%;--i:4"></i><i class="g3" style="width:19%;--i:5"></i></p><b>122.5</b></div>
-        </div>
-      </div>
-      <div class="xp-view" id="xpv3" role="tabpanel" aria-labelledby="xpt3">
-        <div><span class="xp-k">Analyst agent</span><h3>Margin fell 1.8 points. Here is why.</h3><div class="xp-big">22.8%</div><div class="xp-sub">gross margin this month, from 24.6%</div></div>
-        <div class="wfall" aria-hidden="true">
-          <div><i class="base" style="height:156px;--i:0"></i><b style="bottom:160px">24.6</b><span>Before</span></div>
-          <div><i class="up" style="bottom:156px;height:24px;--i:1"></i><b style="bottom:184px">+0.4</b><span>Price</span></div>
-          <div><i class="dn" style="bottom:114px;height:66px;--i:2"></i><b style="bottom:184px">−1.1</b><span>Mix</span></div>
-          <div><i class="dn" style="bottom:60px;height:54px;--i:3"></i><b style="bottom:118px">−0.9</b><span>Freight</span></div>
-          <div><i class="dn" style="bottom:48px;height:12px;--i:4"></i><b style="bottom:64px">−0.2</b><span>FX</span></div>
-          <div><i class="gold" style="height:48px;--i:5"></i><b style="bottom:52px">22.8</b><span>Now</span></div>
-        </div>
-      </div>
-      <div class="xp-view" id="xpv4" role="tabpanel" aria-labelledby="xpt4">
-        <div><span class="xp-k">Reporting agent</span><h3>Board pack drafted. 3 red flags.</h3><div class="xp-big">14 pages</div><div class="xp-sub">ready for your review before the meeting</div></div>
-        <div aria-hidden="true">
-          <div class="pgs"><div style="--i:0"><u></u><s></s><s></s><em></em></div><div style="--i:1"><u></u><em class="bars"></em><s></s></div><div style="--i:2"><u></u><s></s><em class="line"></em><s></s></div></div>
-          <ul class="flags"><li style="--i:3">Receivables over 90 days up 12%</li><li style="--i:4">One entity is below its margin plan</li><li style="--i:5">VAT filing due in 9 days</li></ul>
-        </div>
-      </div>
-      <span class="xp-s">Illustrative · sample data</span>
     </div>
-  </div>
-  <p class="note">Your team reviews and signs off. Every number links back to its source.</p>
-</div></section>
-
-<section class="band" id="speed"><div class="wrap band-g">
-  <div>
-    <span class="step-k" style="color:#E8B638"><i style="background:#E8B638;color:#14110E">⏱</i> The result</span>
-    <h2 class="serif" style="color:#fff">Seven days of work. <span class="gold">Two minutes.</span></h2>
-    <p style="color:#B9AE9E;font-size:15px;max-width:420px">Our estimate for a multi-entity month-end, before your own review time. <a href="/benchmark/" style="color:#E8B638;font-weight:600;text-decoration:underline;text-underline-offset:3px">How we estimate it →</a></p>
-    <div class="bstats"><div><b>~1 day</b><span>to connect</span></div><div><b>0</b><span>systems replaced</span></div><div><b>4</b><span>roles covered</span></div></div>
-  </div>
-  <div class="cols rv" role="img" aria-label="Typical team: about 7 working days, made up of accountant about 3 days, analyst about 2 days, IT and data about 1.5 days and CFO about half a day. Midas: about 2 minutes.">
-    <div class="col"><b>~7 days</b><div class="stackc"><span style="flex:.5;background:#857A6C">CFO · ~0.5</span><span style="flex:1.5;background:#6F655A">IT / data · ~1.5</span><span style="flex:2;background:#5B5249">Analyst · ~2</span><span style="flex:3;background:#494139">Accountant · ~3 days</span></div><em>Typical team</em></div>
-    <div class="col mid"><b>~2 min</b><div class="stackc"><span class="g"></span></div><em>Midas</em></div>
+  </article>
   </div>
 </div></section>
 
-<section id="answer" style="padding-top:20px"><div class="wrap center">
-  <span class="step-k"><i>3</i> You get the answer</span>
-  <h2 class="serif">Same business. <span class="gold">Different view.</span></h2>
-  <div class="ba">
-    <div class="pane rv"><h3 style="color:#B93A2E">Before: Group_PL_v7_FINAL.xlsx</h3>
-      <div class="sheet">
-        <div class="hd"><span>Account</span><span>Entity A</span><span>Entity B</span></div>
-        <div><span>Revenue</span><span>4,210,330</span><span>1,980,115</span></div>
-        <div><span>COGS</span><span>(3,105,220)</span><span class="err">#REF!</span></div>
-        <div><span>Intercompany</span><span class="err">check w/ Ravi</span><span>?</span></div>
-        <div><span>Salaries</span><span>(402,000)</span><span>(188,500)</span></div>
-        <div><span>Bank charges</span><span class="err">missing Oct</span><span>(4,120)</span></div>
-        <div><span>Cash (bank)</span><span>as of 3 Oct</span><span class="err">PDF pending</span></div>
-        <div><span>VAT payable</span><span class="err">recalc</span><span class="err">recalc</span></div>
+<section class="fixes" id="fix" aria-labelledby="fixH"><div class="wrap">
+  <span class="kicker">The fix</span>
+  <h2 class="serif h2" id="fixH">Fibr fixes <span class="gold">all three.</span></h2>
+  <div class="tline rv" id="tline">
+    <div class="tl-track" aria-hidden="true"><i class="tl-fill"></i></div>
+    <ol class="stages"><li class="stage" style="--i:0">
+      <span class="sdot" aria-hidden="true"></span>
+      <span class="sk">Past</span>
+      <div class="flip">
+        <div class="face pb"><small>The problem</small><p>Your data is a mess.</p></div>
+        <div class="face fx"><small>With Fibr</small><p>Fibr cleans and reconciles everything that already happened.</p></div>
       </div>
-      <p style="color:var(--mute);font-size:14px;margin:14px 0 0">Last updated 6 weeks ago.</p>
-    </div>
-    <div class="pane rv" id="after"><h3 style="color:#157A52">After: Midas, live today</h3>
-      <div class="dash">
-        <div class="kpi"><small>Group revenue (MTD)</small><b>AED <span class="count" data-to="6190">0</span>K</b><span class="up">▲ 8% vs last month</span></div>
-        <div class="kpi"><small>Cash across 4 banks</small><b>AED <span class="count" data-to="2840">0</span>K</b><span class="up">Updated this morning</span></div>
-        <div class="kpi"><small>Gross margin</small><b><span class="count" data-to="24">0</span>.6%</b><span class="up">▲ 1.2 pts</span></div>
-        <div class="kpi"><small>VAT due 28 Jan</small><b>AED <span class="count" data-to="86">0</span>K</b><span class="up">Ready to file</span></div>
-        <div class="chart"><i style="--h:42%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:63%"></i><i style="--h:70%"></i><i style="--h:66%"></i><i style="--h:82%"></i><i style="--h:91%"></i></div>
+    </li><li class="stage" style="--i:1">
+      <span class="sdot" aria-hidden="true"></span>
+      <span class="sk">Present</span>
+      <div class="flip">
+        <div class="face pb"><small>The problem</small><p>Your data isn&#39;t being captured.</p></div>
+        <div class="face fx"><small>With Fibr</small><p>Fibr captures every transaction as it happens, so the books are always live and true.</p></div>
       </div>
-    </div>
+    </li><li class="stage" style="--i:2">
+      <span class="sdot" aria-hidden="true"></span>
+      <span class="sk">Future</span>
+      <div class="flip">
+        <div class="face pb"><small>The problem</small><p>Your forecasts don&#39;t hold up.</p></div>
+        <div class="face fx"><small>With Fibr</small><p>Fibr forecasts cash and P&amp;L on data you can trust.</p></div>
+      </div>
+    </li></ol>
   </div>
-  <p class="note">Illustrative figures. Every number links back to its source, and you can ask questions in plain English on web or WhatsApp.</p>
-  <div class="shot rv"><img src="cfo-preview/img/dashboard.jpg" alt="The Midas workspace: profit and loss, balance sheet, cash flow, financial health score and the Ask Midas assistant" width="2560" height="1270" loading="lazy"></div>
 </div></section>
 
-<section id="who" style="padding-top:20px"><div class="wrap center">
-  <span class="eyebrow">Who it's for</span>
-  <h2 class="serif">Built for <span class="gold">complex finances.</span></h2>
-  <div class="who">
-    <a href="/retail/" data-track="nav_retail_click" data-loc="who"><span aria-hidden="true">🏬</span>Retail groups<small>See more →</small></a>
-    <a href="/groups/"><span aria-hidden="true">🏙️</span>Family groups<small>See more →</small></a>
-    <div><span aria-hidden="true">🏛️</span>Family offices</div>
-    <div><span aria-hidden="true">🏢</span>Multi-entity companies</div>
-    <div><span aria-hidden="true">🛒</span>E-commerce</div>
-    <div><span aria-hidden="true">🚚</span>Logistics and trading</div>
-  </div>
-  <p class="note"><a href="/from-tally/">Moving from Tally →</a> &nbsp;·&nbsp; <a href="/vs-power-bi/">Comparing with Power BI →</a></p>
+<section class="fibr" id="fibr" aria-labelledby="fibrH"><div class="wrap">
+  <span class="kicker">Meet Fibr</span>
+  <h2 class="serif h2" id="fibrH">Fibr, the <span class="gold">Financial Brain.</span></h2>
+  <p class="lede">Fibr sits on your finance data. It cleans it, captures it as it happens, and forecasts from it.</p>
+  <div class="tiles"><article class="tile rv" style="transition-delay:calc(0 * 90ms)">
+    <svg class="ti" aria-hidden="true"><use href="#ic-past"/></svg>
+    <span class="ttag">Past</span>
+    <h3>Clean the past</h3>
+    <p>Matches bank to ledger, untangles intercompany and flags anything that doesn&#39;t add up.</p>
+    
+  </article><article class="tile rv" style="transition-delay:calc(1 * 90ms)">
+    <svg class="ti" aria-hidden="true"><use href="#ic-present"/></svg>
+    <span class="ttag">Present</span>
+    <h3>Capture the present</h3>
+    <p>Pulls in transactions as they happen, from bank feeds, invoices, email and WhatsApp. The books are never a month behind.</p>
+    
+  </article><article class="tile rv" style="transition-delay:calc(2 * 90ms)">
+    <svg class="ti" aria-hidden="true"><use href="#ic-future"/></svg>
+    <span class="ttag">Future</span>
+    <h3>Forecast the future</h3>
+    <p>Cash and P&amp;L forecasts built on reconciled numbers, updated as the business moves.</p>
+    
+  </article><article class="tile rv" style="transition-delay:calc(3 * 90ms)">
+    <svg class="ti" aria-hidden="true"><use href="#ic-ask"/></svg>
+    <span class="ttag">Anytime</span>
+    <h3>Ask anything</h3>
+    <p>Plain-English questions on your live numbers. Every answer traced to its source.</p>
+    <p class="ask">Why did margin drop last month?</p>
+  </article></div>
 </div></section>
 
-<section id="pricing" style="padding-top:20px"><div class="wrap center">
-  <span class="eyebrow">Pricing</span>
-  <h2 class="serif">Less than one of the four roles <span class="gold">it covers.</span></h2>
-  <div class="plans">
-    <div class="plan rv"><span class="tag">Software</span><h3>Agent Suite</h3><ul><li>Dashboards, cash and runway</li><li>Monthly close and reports</li><li id="planTax">Tax and VAT tracking</li></ul><a class="btn btn-ghost" href="#demo" data-track="cta_book_demo" data-loc="pricing-software">Book a demo</a></div>
-    <div class="plan hot rv"><span class="tag">Most popular</span><h3>Agent Suite + Controller</h3><ul><li>Everything in Agent Suite</li><li>Bookkeeping done for you</li><li>Monthly review call</li></ul><a class="btn btn-orange" href="#demo" data-track="cta_book_demo" data-loc="pricing-controller">Book a demo</a></div>
-    <div class="plan rv"><span class="tag">Strategic</span><h3>Fractional CFO</h3><ul><li>Everything in Controller</li><li>A named senior CFO</li><li>Board, investors and fundraising</li></ul><a class="btn btn-ghost" href="#demo" data-track="cta_book_demo" data-loc="pricing-fractional">Book a demo</a></div>
-  </div>
-  <p class="note">Priced by entities and support level. Groups with many entities start with a 30-day pilot. <a href="?intent=pilot#demo" data-intent="pilot" data-loc="pricing-note">Start a pilot →</a></p>
+<section class="how" id="how" aria-labelledby="howH"><div class="wrap">
+  <span class="kicker">How Fibr works</span>
+  <h2 class="serif h2" id="howH">Your data in. <span class="gold">The truth out.</span></h2>
+  <div class="arch rv"><div class="layer layer-in">
+    <h3>Your data</h3>
+    <ul class="lchips"><li>ERP</li><li>Excel</li><li>Banks</li><li>Invoices</li><li>Email</li></ul>
+  </div><div class="layer layer-brain">
+    <h3>Fibr, the financial brain</h3>
+    <ul class="lchips"><li>Every number traced to source</li><li>Human approves every posting</li><li>Full audit trail</li></ul>
+  </div><div class="layer layer-out">
+    <h3>What you get</h3>
+    <ul class="lchips"><li>Clean books</li><li>A live view of profit and cash</li><li>A forecast you can trust</li></ul>
+  </div></div>
 </div></section>
 
-<section style="padding-top:20px"><div class="wrap faq">
-  <div class="center"><span class="eyebrow">FAQ</span><h2 class="serif">Questions, <span class="gold">answered.</span></h2></div>
-  <details><summary>Does Midas replace my finance team?</summary><p>No. It takes the repetitive work off them, so your people review and decide instead of compiling.</p></details>
-  <details><summary>Do I have to switch accounting software?</summary><p>No. Midas sits on top of what you use today and connects read-only.</p></details>
-  <details><summary id="faqTaxQ">Does it handle my taxes?</summary><p id="faqTaxA">Yes. Midas tracks UAE VAT and corporate tax all year, prepares workings and flags deadlines. Filings are reviewed by qualified professionals before submission.</p></details>
-  <details><summary>Is "7 days to 2 minutes" real?</summary><p>It is our estimate for a typical multi-entity month-end, before your review time. <a href="/benchmark/" style="color:var(--orange-ink);font-weight:600;text-decoration:underline">See how we estimate it</a>. We measure the real figure on your own data in a pilot.</p></details>
-  <details><summary>Is my data safe?</summary><p>Connections are read-only, data is encrypted in transit and at rest, each person sees only what their permissions allow, and every change is logged. <a href="/security/" style="color:var(--orange-ink);font-weight:600;text-decoration:underline">Security overview →</a></p></details>
-  <details><summary>What does a pilot look like?</summary><p>Thirty days on one entity or business unit, read-only, alongside your team. The success measure is agreed up front, and if it does not prove itself, you walk away.</p></details>
+<section class="truth" aria-labelledby="truthH"><div class="wrap rv">
+  <h2 class="serif" id="truthH"><span>Truth is power.</span> <span class="gold">Have both.</span></h2>
+  <p>Clean, live books tell you the truth. A forecast you can trust gives you the power to act on it.</p>
 </div></section>
 
-<section id="demo" style="padding-top:20px"><div class="wrap"><div class="final rv">
-  <h2 class="serif" id="demoTitle">Give us one month of your numbers. <span class="gold">We'll give you back seven days.</span></h2>
-  <form class="demo" id="demoForm">
+<section class="sec" id="security" aria-labelledby="secH"><div class="wrap">
+  <span class="kicker">Security</span>
+  <h2 class="serif h2" id="secH">Built to be trusted with <span class="gold">your books.</span></h2>
+  <div class="secg"><div class="si rv">
+    <svg aria-hidden="true"><use href="#ic-read"/></svg>
+    <h3>Read-only</h3>
+    <p>Fibr connects to your systems with read-only access.</p>
+  </div><div class="si rv">
+    <svg aria-hidden="true"><use href="#ic-money"/></svg>
+    <h3>Can&#39;t move money</h3>
+    <p>Fibr cannot pay, transfer or approve a payment.</p>
+  </div><div class="si rv">
+    <svg aria-hidden="true"><use href="#ic-lock"/></svg>
+    <h3>Encrypted</h3>
+    <p>Your data is encrypted in transit and at rest.</p>
+  </div><div class="si rv">
+    <svg aria-hidden="true"><use href="#ic-log"/></svg>
+    <h3>Every action logged</h3>
+    <p>Every step Fibr takes is recorded in the audit trail.</p>
+  </div></div>
+  <a class="textlink" href="/security/">Read the security overview →</a>
+</div></section>
+
+<section id="demo" aria-labelledby="demoTitle"><div class="wrap"><div class="final rv">
+  <h2 class="serif" id="demoTitle"><span class="gold">Reinvent finance.</span> Book a demo.</h2>
+  <p class="lede">See Fibr clean, capture and forecast on finance data like yours.</p>
+  <form class="demo" id="demoForm" data-sending="Sending..." data-thanks="Thanks. We&#39;ll be in touch within one business day." data-error="Something went wrong. Please try again in a minute.">
     <label class="vh" for="fName">Your name</label><input id="fName" name="name" placeholder="Your name" autocomplete="name" required>
     <label class="vh" for="fEmail">Work email</label><input id="fEmail" name="email" type="email" placeholder="Work email" autocomplete="email" required>
-    <label class="vh" for="fCo">Company and country</label><input id="fCo" name="company" placeholder="Company and country" autocomplete="organization">
+    <label class="vh" for="fCo">Company</label><input id="fCo" name="company" placeholder="Company" autocomplete="organization">
     <input type="hidden" name="intent" value="demo">
-    <div class="fbtns"><button class="btn btn-orange" type="submit" name="want" value="demo">Book a demo</button><button class="btn btn-dark" type="submit" name="want" value="pilot">Start a pilot</button></div>
+    <button class="btn btn-cta" type="submit">Book a demo</button>
   </form>
   <div id="ok" role="status"></div>
 </div></div></section>
 </main>
 
 <footer><div class="wrap foot">
-  <div><img src="cfo-preview/img/logo.svg" alt="Midas" style="height:26px"><p style="margin:10px 0 0">A suite of AI agents for finance teams.</p></div>
-  <div><a href="/retail/">Retail groups</a><a href="/groups/">Family groups</a><a href="/from-tally/">From Tally</a><a href="/vs-power-bi/">vs Power BI</a><a href="/benchmark/">Benchmark</a><a href="/security/">Security</a><a href="/tech/privacy/">Privacy</a><a href="/tech/terms/">Terms</a></div>
+  <div><img src="cfo-preview/img/logo.svg" alt="Midas" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">Finance infrastructure for the business revolution.</p></div>
+  <div><a href="/security/">Security</a><a href="/tech/privacy/">Privacy</a><a href="/tech/terms/">Terms</a></div>
   <div>© 2026 Midas</div>
 </div></footer>
 
 <script src="assets/midas.js"></script>
 <script src="assets/hero-fx.js"></script>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});if(window.caches)caches.keys().then(ks=>ks.forEach(k=>caches.delete(k))).catch(()=>{})}
+<script>
+(function(){
 const $=id=>document.getElementById(id);
-/* region: personalises the tax lines */
-const REG={
- uae:{f:'🇦🇪',n:'UAE',plan:'UAE corporate tax and VAT tracking',fq:'Does it handle UAE corporate tax and VAT?',fa:'Yes. Midas tracks UAE VAT and corporate tax all year, prepares workings and flags deadlines. Filings are reviewed by qualified professionals before submission.'},
- us:{f:'🇺🇸',n:'US',plan:'Tax-ready books and year-end prep',fq:'Does it handle US taxes?',fa:'Midas keeps your books reconciled and tax-ready all year, tracks sales tax exposure and prepares year-end packs for your CPA, who files your returns.'},
- uk:{f:'🇬🇧',n:'UK',plan:'VAT and corporation tax tracking',fq:'Does it handle UK VAT and corporation tax?',fa:'Midas tracks VAT and corporation tax all year, keeps your records Making Tax Digital ready and prepares the numbers for your returns. Filings are reviewed by qualified professionals before submission.'},
- eu:{f:'🇪🇺',n:'Europe',plan:'Multi-country VAT tracking',fq:'Does it handle VAT across Europe?',fa:'Midas tracks VAT by country, including OSS, follows e-invoicing rules as they roll out and prepares the numbers for your local accountants to file.'},
- au:{f:'🇦🇺',n:'Australia',plan:'GST and BAS tracking',fq:'Does it handle GST and BAS?',fa:'Midas keeps GST and BAS figures ready every quarter, tracks ATO deadlines and prepares the numbers for your registered agent to lodge.'}
-};
-const ORDER=['uae','us','uk','eu','au'];
-function guess(){try{const q=new URLSearchParams(location.search).get('region');if(q&&REG[q])return q;const s=localStorage.getItem('midasRegion');if(s&&REG[s])return s}catch(e){}
- const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'');if(/Dubai|Muscat|Qatar|Riyadh|Bahrain|Kuwait/.test(tz))return'uae';if(/London/.test(tz))return'uk';if(/^Europe\//.test(tz))return'eu';if(/^Australia\//.test(tz))return'au';if(/^America\//.test(tz))return'us';return'uae'}
-let R=guess();
-function setRegion(r){R=r;const d=REG[r];try{localStorage.setItem('midasRegion',r)}catch(e){}
- $('regBtn').textContent=d.f+' '+d.n;
- $('regMenu').innerHTML=ORDER.map(k=>`<button data-r="${k}" class="${k===r?'on':''}">${REG[k].f} ${REG[k].n}</button>`).join('');
- $('planTax').textContent=d.plan;$('faqTaxQ').textContent=d.fq;$('faqTaxA').textContent=d.fa}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-r]'),reg=$('reg');
- if(b){setRegion(b.dataset.r);reg.classList.remove('open');return}
- if(e.target.closest('#regBtn')){reg.classList.toggle('open');return}reg.classList.remove('open')});
-setRegion(R);
-
-/* 1. connect: sources wire into Midas */
-const stage=$('stage'),wires=$('wires'),tog=$('tog'),cap=$('cap'),srcs=[...stage.querySelectorAll('.src')];
-function place(state){const W=stage.clientWidth,mob=W<700;
- srcs.forEach((s,i)=>{let [x,y]=s.dataset[state].split(',').map(Number);
-  if(mob){const col=i%2,row=Math.floor(i/2);
-   x=state==='a'?[4,50][col]+(row%2?6:0):[3,97][col];y=state==='a'?12+row*28:10+row*30;
-   if(state==='b'&&col===1){s.style.left='auto';s.style.right='3%';s.style.top=y+'%';return}
-   s.style.right='auto'}
-  s.style.left=x+'%';s.style.top=y+'%'})}
-function drawWires(){wires.setAttribute('viewBox',`0 0 ${stage.clientWidth} ${stage.clientHeight}`);
- const sr=stage.getBoundingClientRect(),cx=sr.width/2,cy=sr.height/2;
- wires.innerHTML=srcs.map(s=>{const r=s.getBoundingClientRect(),x=r.left-sr.left+r.width/2,y=r.top-sr.top+r.height/2;
-  return `<path class="wire" d="M${x},${y} C${(x+cx)/2},${y} ${(x+cx)/2},${cy} ${cx},${cy}"/>`}).join('')}
-let on=false;
-function trackWires(){const t0=performance.now();(function f(n){drawWires();if(n-t0<1600)requestAnimationFrame(f)})(t0)}
-function setState(v){on=v;stage.classList.toggle('go',on);place(on?'b':'a');cap.textContent=on?'With Midas: one live view':'Today: disconnected';tog.textContent=on?'Show before':'Connect with Midas ⚡';trackWires()}
-tog.addEventListener('click',()=>setState(!on));
-place('a');
-addEventListener('resize',()=>{place(on?'b':'a');setTimeout(drawWires,50)});
-const STATIC=location.search.includes('static')||!('IntersectionObserver' in window);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+let RM=false;try{RM=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+const STATIC=/[?&]static/.test(location.search)||RM||!('IntersectionObserver' in window);
 if(STATIC)document.documentElement.classList.add('noanim');
-if(STATIC)setState(location.search.includes('before')?false:true);
-else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(()=>setState(true),1800)}},{threshold:.5}).observe(stage);
 
-/* reveal and counters */
-function show(t){t.classList.add('on');t.querySelectorAll('.count').forEach(c=>{const to=+c.dataset.to,t0=performance.now();(function f(n){const p=Math.min(1,(n-t0)/1200);c.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(f)})(t0)})}
-if(STATIC)document.querySelectorAll('.rv').forEach(e=>{e.classList.add('on');e.querySelectorAll('.count').forEach(c=>c.textContent=(+c.dataset.to).toLocaleString('en-US'))});
-else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){show(e.target);io.unobserve(e.target)}}),{threshold:.2});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}
+/* old service workers from earlier versions of the site */
+if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{})}
 
-/* 2. explorer: pick a job, watch it get done */
-(function(){const xp=$('xp');if(!xp)return;const tabs=[...xp.querySelectorAll('.xp-tab')],views=[...xp.querySelectorAll('.xp-view')];let xi=0,xt=null;
- function sel(i,user){xi=i;tabs.forEach((t,k)=>{t.setAttribute('aria-selected',k===i?'true':'false');t.tabIndex=k===i?0:-1});
-  views.forEach((v,k)=>{v.classList.remove('on');if(k===i){void v.offsetWidth;v.classList.add('on')}});
-  const tl=tabs[i].parentNode;if(tl.scrollWidth>tl.clientWidth)tl.scrollTo({left:tabs[i].offsetLeft-tl.offsetLeft-16,behavior:"smooth"});
-  if(user){xp.classList.remove('auto');clearInterval(xt);xt=null}}
- tabs.forEach((t,k)=>{t.addEventListener('click',()=>sel(k,true));
-  t.addEventListener('keydown',e=>{const d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();const n=(k+d+tabs.length)%tabs.length;sel(n,true);tabs[n].focus()})});
- const q=/[?&]xp=(\d)/.exec(location.search);
- if(q){sel(Math.min(+q[1],tabs.length-1),true);return}
- if(STATIC||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
- new IntersectionObserver(es=>{if(es[0].isIntersecting){if(!xt&&!xp.dataset.touched){sel(xi);xp.classList.add('auto');xt=setInterval(()=>sel((xi+1)%tabs.length),5500)}}else if(xt){clearInterval(xt);xt=null;xp.classList.remove('auto')}},{threshold:.35}).observe(xp);
- xp.addEventListener('pointerdown',()=>{xp.dataset.touched='1'},{once:true});
-})();
+/* reveal on scroll */
+const rvs=[...document.querySelectorAll('.rv')];
+if(STATIC)rvs.forEach(e=>e.classList.add('on'));
+else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.2,rootMargin:'0px 0px -5% 0px'});rvs.forEach(e=>io.observe(e))}
+
+/* 1. hero: fill in the blank, then resolve */
+const hang=$('hang'),replay=$('replay');
+if(hang&&!STATIC){
+ const words=JSON.parse(hang.dataset.words),lead=hang.dataset.lead,fin=hang.dataset.final;
+ let timers=[],token=0;
+ const wait=ms=>new Promise(r=>timers.push(setTimeout(r,ms)));
+ async function play(){
+  const my=++token;replay.hidden=true;hang.textContent='';
+  const row=el('span','hang-row'),wd=el('span','hang-word'),lb=el('span','hang-label'),sl=el('span','slots');
+  wd.append(lb,sl);row.append(el('span','hang-lead',lead),wd);hang.append(row);
+  document.documentElement.classList.remove('hang-pending');
+  for(const w of words){
+   lb.textContent=w.label;sl.textContent='';
+   const slots=[...w.word].map(ch=>{const s=el('span','slot'+(ch===' '?' sp':''));s.append(el('i','',ch===' '?'':ch));sl.append(s);return s});
+   wd.classList.remove('out');
+   await wait(500);if(my!==token)return;
+   const order=slots.map((s,k)=>k).filter(k=>w.word[k]!==' ').sort(()=>Math.random()-.5);
+   for(const k of order){slots[k].classList.add('on');await wait(150);if(my!==token)return}
+   await wait(1500);if(my!==token)return;
+   wd.classList.add('out');await wait(320);if(my!==token)return;
+  }
+  row.classList.add('out');await wait(330);if(my!==token)return;
+  hang.textContent='';const f=el('span','hang-final');
+  [...fin].forEach((ch,k)=>{const i=el('i','',ch);i.style.setProperty('--k',k);f.append(i)});hang.append(f);
+  await wait(fin.length*45+700);if(my!==token)return;
+  hang.textContent='';hang.append(el('span','hang-final gold',fin));replay.hidden=false;
+ }
+ replay.addEventListener('click',()=>{timers.forEach(clearTimeout);timers=[];play();hang.closest('h1').scrollIntoView({block:'center'})});
+ play();
+}
+
+/* 3. past: files snap into a grid as the section scrolls into view */
+const mess=$('mess');
+if(mess){
+ if(STATIC){mess.style.setProperty('--p',1);mess.classList.add('clean')}
+ else{let tick=false;
+  const upd=()=>{tick=false;const r=mess.getBoundingClientRect(),vh=innerHeight;let p=(vh*.92-r.top)/(vh*.55);p=Math.max(0,Math.min(1,p));p=p*p*(3-2*p);mess.style.setProperty('--p',p.toFixed(3));mess.classList.toggle('clean',p>.985)};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd()}
+}
+
+/* present: transactions all month, books only at month-end */
+const month=$('month');
+if(month){
+ const counts=Array.from({length:30},(_,d)=>1+((d*7+3)%5===0?2:(d*5+1)%3===0?1:0));
+ ['mHap','mBooks'].forEach(id=>{const t=$(id);counts.forEach((c,d)=>{const col=el('span');for(let k=0;k<c;k++){const i=el('i');i.style.setProperty('--d',d);i.style.setProperty('--k',k);col.append(i)}t.append(col)})});
+ if(STATIC)month.classList.add('done');
+ else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();month.classList.add('run');setTimeout(()=>month.classList.add('done'),3800)}},{threshold:.5}).observe(month);
+}
 
 /* demo form */
-$('demoForm').addEventListener('submit',e=>{
-  e.preventDefault();const fd=new FormData(e.target);const want=(e.submitter&&e.submitter.value)||'demo';
-  const intent=want==='pilot'?'pilot':(fd.get('intent')||'demo');fd.set('intent',intent);
-  fd.append('_subject',intent==='pilot'?'Midas pilot request':'Midas demo request');fd.append('page',location.href);fd.append('region',R);
-  if(window.midasTrack)midasTrack(intent==='pilot'?'cta_start_pilot':'cta_book_demo',{location:'closing-form'});
-  const ok=$('ok');ok.textContent='Sending...';
-  fetch('https://formsubmit.co/ajax/a74db2f5833568f84a0825ec24a15a8f',{method:'POST',body:fd,headers:{'Accept':'application/json'}})
-   .then(()=>{ok.textContent="Thanks. We'll be in touch within one business day.";e.target.reset()})
-   .catch(()=>{ok.textContent='Something went wrong. Please try again in a minute.'});
+const form=$('demoForm');
+form.addEventListener('submit',e=>{
+ e.preventDefault();const fd=new FormData(form),intent=fd.get('intent')||'demo',ok=$('ok');
+ fd.append('_subject',intent==='pilot'?'Midas pilot request':'Midas demo request');fd.append('page',location.href);
+ if(window.midasTrack)midasTrack(intent==='pilot'?'cta_start_pilot':'cta_book_demo',{location:'closing-form'});
+ ok.textContent=form.dataset.sending;
+ fetch('https://formsubmit.co/ajax/a74db2f5833568f84a0825ec24a15a8f',{method:'POST',body:fd,headers:{'Accept':'application/json'}})
+  .then(r=>{if(!r.ok)throw 0;ok.textContent=form.dataset.thanks;form.reset()})
+  .catch(()=>{ok.textContent=form.dataset.error});
 });
+})();
 </script>
 </body>
 </html>

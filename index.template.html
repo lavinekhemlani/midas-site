@@ -1,0 +1,468 @@
+<!doctype html>
+<!-- GENERATED from index.template.html + content/home.json by build/render.mjs. Edit those, not index.html. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{attr seo.title}}</title>
+<meta name="description" content="{{attr seo.description}}">
+<link rel="canonical" href="https://midascfo.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Midas">
+<meta property="og:title" content="{{attr seo.ogTitle}}">
+<meta property="og:description" content="{{attr seo.ogDescription}}">
+<meta property="og:url" content="https://midascfo.com/">
+<meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{attr seo.ogImageAlt}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{attr seo.ogTitle}}">
+<meta name="twitter:description" content="{{attr seo.ogDescription}}">
+<meta name="twitter:image" content="https://midascfo.com/assets/og-reinvent.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://midascfo.com/#org","name":"Midas","url":"https://midascfo.com/","logo":"https://midascfo.com/cfo-preview/img/logo.svg","description":{{jsonld seo.orgDescription}},"address":{"@type":"PostalAddress","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","url":"https://midascfo.com/#demo"}},
+{"@type":"SoftwareApplication","name":"Fibr","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://midascfo.com/","publisher":{"@id":"https://midascfo.com/#org"},"description":{{jsonld seo.description}}}
+]}
+</script>
+<script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('hang-pending')}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/midas.css">
+<style>
+:root{--dark:#14110E;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+section,article{scroll-margin-top:84px}
+section{padding:120px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rv.on{opacity:1;transform:none}
+.kicker{font:600 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.h2{font-size:clamp(38px,5.6vw,68px);line-height:1.02;margin:16px auto 18px;max-width:900px}
+.lede{color:var(--mute);font-size:clamp(17px,1.9vw,20px);max-width:640px;margin:0 auto}
+/* buttons: dark text on the gold gradient keeps contrast above 4.5:1 */
+.btn-cta{background:linear-gradient(90deg,var(--gold2),var(--orange));color:#1C1915;box-shadow:0 12px 32px -14px rgba(224,122,16,.8)}
+.nav .btn-cta{padding:10px 18px;font-size:14px;border-radius:10px}
+@media(max-width:520px){.nav .btn-cta{padding:9px 14px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--dark);color:#F4EDE2;min-height:min(92vh,880px);display:grid;place-items:center;padding:120px 0 96px;text-align:center}
+#heroFx{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(50% 40% at 50% 48%,rgba(20,17,14,.72),rgba(20,17,14,.3) 62%,transparent 85%);pointer-events:none;z-index:0}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero-h{font-size:clamp(40px,7vw,96px);line-height:1.04;color:#fff;margin:0 auto 28px;max-width:1120px;min-height:2.3em;display:flex;align-items:center;justify-content:center;text-shadow:0 2px 30px rgba(20,17,14,.9)}
+.hang{display:block;width:100%}
+.hang-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:.26em;row-gap:.55em;transition:opacity .3s}
+.hang-word{position:relative;display:inline-flex;white-space:nowrap;perspective:600px;transition:opacity .3s}
+.hang-label{position:absolute;left:50%;bottom:100%;transform:translate(-50%,-.2em);font:700 13px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#1C1915;background:var(--gold2);padding:6px 10px;border-radius:999px;text-shadow:none}
+.slot{display:inline-block;position:relative;width:.6em;text-align:center;color:#F0C24E;font-style:italic}
+.slot:after{content:"";position:absolute;left:10%;right:10%;bottom:-.04em;height:.055em;border-radius:2px;background:#F4EDE2;opacity:.55}
+.slot.sp{width:.32em}.slot.sp:after{display:none}
+.slot i{display:inline-block;font-style:inherit;opacity:0}
+.slot.on i{animation:pop .45s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{0%{opacity:0;transform:rotateX(90deg) scale(.5)}100%{opacity:1;transform:none}}
+.out{opacity:0}
+.hang-final i{display:inline-block;font-style:italic;white-space:pre;color:#F0C24E;animation:pop .5s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--k)*45ms)}
+.hang-pending .hang .hang-final{visibility:hidden;animation:showlate 0s 4s forwards}
+@keyframes showlate{to{visibility:visible}}
+.hero .sub{color:#DDD3C4;font-size:clamp(17px,2vw,21px);max-width:720px;margin:0 auto 36px}
+.hero .btn-cta{font-size:17px;padding:16px 32px}
+.cta-row{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.replay{background:none;border:1px solid rgba(244,237,226,.3);color:#DDD3C4;border-radius:999px;padding:12px 20px;font:600 14px "DM Sans",sans-serif;cursor:pointer}
+.replay:hover{border-color:var(--gold2);color:#fff}
+@media(max-width:600px){.hang-label{font-size:11px;padding:5px 8px}.hang-row{row-gap:1.05em}.hero-h{min-height:2.9em}.hero{padding:100px 0 80px}}
+
+/* ---------- logo row (hidden until content/home.json has logos) ---------- */
+.logos{padding:48px 0 0;text-align:center}
+.logos p{font:600 12.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 20px}
+.logos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:28px 48px}
+.logos img{height:28px;width:auto;filter:grayscale(1);opacity:.75}
+
+/* ---------- the problem ---------- */
+.prob-intro{text-align:center;padding-bottom:40px}
+.tense{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding:80px 0;border-top:1px solid var(--line)}
+.tense:nth-child(even) .tense-vis{order:-1}
+.tk{display:inline-flex;align-items:center;gap:10px;font:600 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.tk b{background:var(--ink);color:#fff;border-radius:999px;padding:5px 9px;font-weight:600;letter-spacing:.06em}
+.tense h3{font:500 clamp(36px,4.6vw,58px)/1.03 "EB Garamond",Georgia,serif;letter-spacing:-.02em;margin:16px 0 14px}
+.tense-body{font-size:clamp(18px,1.8vw,20px);margin:0 0 20px}
+.pts{list-style:none;margin:0 0 26px;padding:0}
+.pts li{position:relative;padding:11px 0 11px 28px;border-top:1px dashed rgba(190,145,80,.35);color:#3E3830;font-size:16px}
+.pts li:before{content:"";position:absolute;left:4px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.scn{margin:0;border-left:3px solid var(--orange);background:var(--glass2);border-radius:0 16px 16px 0;padding:16px 20px}
+.scn figcaption{font:600 11.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:6px}
+.scn p{margin:0;font:italic 500 19px/1.45 "EB Garamond",Georgia,serif;color:#2B2620}
+.panel{position:relative;border-radius:28px;background:var(--glass2);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow),0 40px 80px -50px rgba(120,78,18,.5)}
+@media(max-width:900px){.tense{grid-template-columns:1fr;gap:40px;padding:64px 0}.tense:nth-child(even) .tense-vis{order:0}}
+
+/* past: scattered files snap into a grid as you scroll */
+.mess{--p:0;--s:1;padding:64px 24px 26px}
+.mess-cap{position:absolute;top:22px;left:24px;right:24px;display:flex;justify-content:space-between;gap:10px;font:700 11.5px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.mess-cap .b{color:#B93A2E;transition:opacity .4s}.mess-cap .a{color:#157A52;opacity:0;transition:opacity .4s}
+.mess.clean .mess-cap .b{opacity:.3}.mess.clean .mess-cap .a{opacity:1}
+.mess-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.file{transform:translate(calc(var(--x)*var(--s)*(1 - var(--p))),calc(var(--y)*var(--s)*(1 - var(--p)))) rotate(calc(var(--r)*(1 - var(--p))));will-change:transform;min-width:0}
+.file-in{display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:1px solid rgba(190,145,80,.25);border-radius:14px;padding:12px;box-shadow:0 14px 30px -18px rgba(28,25,21,.4);animation:bob 3.4s ease-in-out infinite;animation-delay:calc(var(--i)*-.45s);transition:border-color .5s,box-shadow .5s}
+.mess.clean .file-in{animation:none;border-color:rgba(31,157,107,.55);box-shadow:0 6px 16px -12px rgba(28,25,21,.35)}
+@keyframes bob{50%{transform:translateY(-8px) rotate(1.5deg)}}
+.fk{font:700 10.5px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:6px;color:#fff}
+.k-XLS{background:#1F7A4D}.k-PDF{background:#B93A2E}.k-BANK{background:#2D4A7A}.k-MAIL{background:#5B5249}.k-CHAT{background:#1F7A4D}.k-CSV{background:#7A5E16}
+.fn{font-size:13px;font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.file:nth-child(1){--x:-34px;--y:46px;--r:-9deg}.file:nth-child(2){--x:44px;--y:96px;--r:7deg}.file:nth-child(3){--x:22px;--y:-12px;--r:12deg}
+.file:nth-child(4){--x:76px;--y:-44px;--r:-6deg}.file:nth-child(5){--x:-56px;--y:24px;--r:10deg}.file:nth-child(6){--x:-66px;--y:76px;--r:-12deg}
+.file:nth-child(7){--x:54px;--y:-96px;--r:8deg}.file:nth-child(8){--x:-44px;--y:-56px;--r:-7deg}.file:nth-child(9){--x:12px;--y:-126px;--r:14deg}
+@media(max-width:560px){.mess{--s:.5;padding:60px 14px 18px}.mess-grid{grid-template-columns:1fr 1fr;gap:8px}.file-in{padding:10px}.fn{font-size:12px}.mess-cap{left:14px;right:14px;font-size:10.5px}}
+
+/* present: things happen all month, the books catch up at the end */
+.month{padding:30px 24px 24px}
+.mrow{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;margin-bottom:16px}
+.ml{font-weight:600;font-size:14px}
+.mtrack{position:relative;display:grid;grid-template-columns:repeat(30,1fr);gap:3px;height:70px;align-items:end;border-radius:10px}
+.mtrack span{display:flex;flex-direction:column-reverse;gap:3px}
+.mtrack i{display:block;height:10px;border-radius:3px;background:linear-gradient(var(--gold2),var(--orange));opacity:0;transform:scaleY(0);transform-origin:bottom}
+.books{outline:1.5px dashed rgba(190,145,80,.45);outline-offset:4px}
+.books i{background:var(--green)}
+.month.run .hap i{animation:dotin .3s both;animation-delay:calc(var(--d)*90ms + var(--k)*40ms)}
+.month.run .books i{animation:dotin .35s both;animation-delay:calc(2900ms + var(--d)*10ms)}
+.month.done i{opacity:1;transform:none;animation:none}
+@keyframes dotin{to{opacity:1;transform:none}}
+.hap:after{content:"";position:absolute;top:-8px;bottom:-8px;left:0;width:2px;background:var(--ink);opacity:0}
+.month.run .hap:after{animation:sweep 2.8s linear forwards}
+@keyframes sweep{0%{left:0;opacity:1}98%{opacity:1}100%{left:100%;opacity:0}}
+.mfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-left:132px;font:600 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mstate{display:grid;text-align:center}.mstate em{grid-area:1/1;font-style:normal;transition:opacity .4s}
+.mstate .w{color:#B93A2E}.mstate .c{color:#157A52;opacity:0}
+.month.run .mstate .w{animation:off 0s 2.9s forwards}.month.run .mstate .c{animation:onn 0s 2.9s forwards}
+.month.done .mstate .w{opacity:0}.month.done .mstate .c{opacity:1}
+@keyframes off{to{opacity:0}}@keyframes onn{to{opacity:1}}
+@media(max-width:560px){.mrow{grid-template-columns:1fr;gap:8px}.mfoot{margin-left:0;font-size:10.5px}.month{padding:24px 16px 20px}.mtrack{gap:2px;height:60px}.mtrack i{height:8px}}
+
+/* future: the forecast fans out, reality falls outside it */
+.fut{padding:26px 20px 18px}
+.fut svg{display:block;width:100%;height:auto;overflow:visible}
+.fut text{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.draw{stroke-dasharray:100;stroke-dashoffset:0}
+.rv.on .fut .draw{animation:draw 1.4s ease both}.rv.on .fut .draw.d2{animation-delay:1.5s}
+@keyframes draw{from{stroke-dashoffset:100}}
+.rv.on .fut .f1{animation:fin .8s .9s both}.rv.on .fut .f2{animation:fin .5s 2.7s both}
+@keyframes fin{from{opacity:0}}
+@media(max-width:560px){.fut{padding:22px 12px 14px}.fut text{font-size:15px}}
+
+/* ---------- Fibr fixes all three: timeline ---------- */
+.fixes{text-align:center;padding-top:40px}
+.tline{position:relative;margin-top:64px;text-align:left}
+.tl-track{position:absolute;left:16.66%;right:16.66%;top:11px;height:2px;background:rgba(190,145,80,.3)}
+.tl-fill{position:absolute;inset:0;background:linear-gradient(90deg,var(--gold),var(--orange));transform:scaleX(0);transform-origin:left;transition:transform 1.8s cubic-bezier(.4,0,.2,1) .2s}
+.tline.on .tl-fill{transform:none}
+.stages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+.stage{position:relative;display:flex;flex-direction:column;align-items:center;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s;transition-delay:calc(var(--i)*.55s)}
+.tline.on .stage{opacity:1;transform:none}
+.sdot{width:24px;height:24px;border-radius:50%;background:var(--bg);border:2px solid var(--gold);transition:background .4s;transition-delay:calc(var(--i)*.55s + .3s)}
+.tline.on .sdot{background:var(--gold2);box-shadow:0 0 0 6px rgba(232,182,56,.18)}
+.sk{margin:12px 0 16px;font:700 12.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.flip{display:grid;width:100%;perspective:900px}
+.face{grid-area:1/1;border-radius:22px;padding:24px 24px 26px;backface-visibility:hidden;transition:transform .7s cubic-bezier(.3,.7,.3,1),opacity .5s;transition-delay:calc(var(--i)*.55s + 1.5s)}
+.face small{display:block;font:700 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.face p{margin:0;font:500 22px/1.25 "EB Garamond",Georgia,serif}
+.face.pb{background:var(--glass);border:1px solid var(--gedge);box-shadow:var(--gshadow)}.face.pb small{color:#B93A2E}
+.face.fx{background:var(--dark);color:#F4EDE2;transform:rotateX(-90deg);opacity:0;box-shadow:0 30px 60px -30px rgba(28,25,21,.6)}.face.fx small{color:var(--gold2)}
+.tline.on .face.pb{transform:rotateX(90deg);opacity:0}.tline.on .face.fx{transform:none;opacity:1}
+@media(max-width:820px){
+ .tl-track{left:11px;right:auto;top:12px;bottom:12px;width:2px;height:auto}
+ .tl-fill{transform:scaleY(0);transform-origin:top}
+ .stages{grid-template-columns:1fr;gap:36px}
+ .stage{align-items:flex-start;padding-left:48px}
+ .sdot{position:absolute;left:0;top:0}.sk{margin:2px 0 12px}
+}
+
+/* ---------- Meet Fibr ---------- */
+.fibr{text-align:center}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;text-align:left}
+.tile{display:flex;flex-direction:column;gap:12px;min-height:300px;border-radius:24px;padding:28px 24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow);transition:transform .25s}
+.tile:hover{transform:translateY(-4px)}
+.ti{width:46px;height:46px;padding:11px;border-radius:14px;background:var(--dark);color:var(--gold2);flex:none}
+.ttag{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink);margin-top:8px}
+.tile h3{font:500 28px/1.1 "EB Garamond",Georgia,serif;margin:0}
+.tile p{margin:0;color:var(--mute);font-size:15.5px}
+.ask{margin-top:auto;align-self:flex-start;background:var(--dark);color:#F4EDE2;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:14px}
+.ask:before{content:"› ";color:var(--gold2);font-weight:700}
+@media(max-width:1080px){.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.tiles{grid-template-columns:1fr}.tile{min-height:0}}
+
+/* ---------- How Fibr works ---------- */
+.how{text-align:center;padding-top:40px}
+.arch{max-width:880px;margin:56px auto 0;display:flex;flex-direction:column;gap:46px;text-align:left}
+.layer{position:relative;border-radius:26px;padding:24px 28px 26px;background:var(--glass2);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
+.layer h3{margin:0 0 14px;font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.layer+.layer:before{content:"";position:absolute;left:50%;top:-46px;width:2px;height:46px;margin-left:-1px;background:linear-gradient(var(--gold),var(--orange))}
+.layer+.layer:after{content:"";position:absolute;left:50%;top:-46px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px 2px rgba(224,122,16,.6);animation:drop 1.8s ease-in infinite}
+@keyframes drop{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(38px);opacity:0}}
+.layer-brain{background:var(--dark);color:#F4EDE2;border-color:rgba(232,182,56,.45);padding:32px 28px 30px;box-shadow:0 0 0 6px rgba(232,182,56,.07),0 40px 80px -40px rgba(224,122,16,.55)}
+.layer-brain h3{font:500 clamp(26px,3vw,34px)/1.1 "EB Garamond",Georgia,serif;letter-spacing:-.01em;text-transform:none;color:#fff;margin-bottom:18px}
+.lchips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.lchips li{border-radius:999px;padding:8px 15px;font-size:14.5px;font-weight:600;background:#fff;border:1px solid rgba(190,145,80,.3)}
+.layer-brain .lchips li{background:rgba(255,255,255,.06);border-color:rgba(232,182,56,.4);color:#F4EDE2}
+.layer-brain .lchips li:before{content:"✓ ";color:var(--gold2)}
+.layer-out .lchips li{border-color:rgba(31,157,107,.4)}
+
+/* ---------- Truth is power ---------- */
+.truth{background:var(--dark);color:#F4EDE2;text-align:center;padding:160px 0;position:relative;overflow:hidden;background-image:radial-gradient(60% 70% at 50% 110%,rgba(224,122,16,.25),transparent 70%)}
+.truth h2{font-size:clamp(54px,10.5vw,150px);line-height:.96;color:#fff;margin:0 0 30px}
+.truth h2 span{display:block}
+.truth p{color:#C9BFB0;font-size:clamp(17px,2vw,21px);max-width:640px;margin:0 auto}
+
+/* ---------- security ---------- */
+.sec{text-align:center;padding:110px 0 60px}
+.secg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;text-align:left}
+.si{display:flex;flex-direction:column;gap:10px;border-radius:20px;padding:24px;background:var(--glass);-webkit-backdrop-filter:var(--gblur);backdrop-filter:var(--gblur);border:1px solid var(--gedge);box-shadow:var(--gshadow)}
+.si svg{width:24px;height:24px;color:var(--orange-ink)}
+.si h3{margin:0;font-size:18px}.si p{margin:0;color:var(--mute);font-size:15px}
+.textlink{display:inline-block;margin-top:26px;color:var(--orange-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:980px){.secg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.secg{grid-template-columns:1fr}}
+
+/* ---------- final CTA ---------- */
+#demo{padding:60px 0 100px}
+.final h2{font-size:clamp(38px,5.6vw,68px);line-height:1.04;margin:0 0 14px}
+.final .lede{margin-bottom:6px}
+form.demo{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:28px auto 0;max-width:680px}
+form.demo input{flex:1 1 190px;min-width:0;border:1px solid rgba(190,145,80,.35);border-radius:999px;padding:14px 20px;font:inherit;background:rgba(255,255,255,.8);color:var(--ink)}
+form.demo input:focus{border-color:var(--orange-ink);background:#fff}
+form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 auto}
+#ok{margin-top:14px;font-weight:600;color:#157A52;min-height:1.5em}
+
+/* ---------- motion off ---------- */
+.noanim *,.noanim *:before,.noanim *:after{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="ic-past" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="ic-present" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+  <symbol id="ic-future" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="ic-ask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.8c0 1.7-2.4 2.2-2.4 3.7"/><path d="M12 16.5h.01"/></symbol>
+  <symbol id="ic-read" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="ic-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="ic-log" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+</svg>
+
+<nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
+  <a href="#top"><img src="cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="120" height="30"></a>
+  <div class="links">{{#each nav.links}}<a href="{{attr href}}">{{label}}</a>{{/each}}</div>
+  <a class="btn btn-cta" href="#demo" data-track="cta_book_demo" data-loc="nav">{{nav.cta}}</a>
+</div></nav>
+
+<main id="main">
+<header class="hero" id="top"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
+  <h1 class="hero-h serif"><span class="vh">{{attr hero.resolve}}</span><span class="hang" id="hang" aria-hidden="true" data-lead="{{attr hero.lead}}" data-words="{{json hero.words}}" data-final="{{attr hero.resolve}}"><span class="hang-final gold">{{attr hero.resolve}}</span></span></h1>
+  <p class="sub">{{hero.sub}}</p>
+  <div class="cta-row"><a class="btn btn-cta" href="#demo" data-track="cta_book_demo" data-loc="hero">{{hero.cta}}</a><button class="replay" id="replay" type="button" hidden>{{hero.replay}}</button></div>
+</div></header>
+
+{{#if logos.items}}<section class="logos" aria-label="{{attr logos.title}}"><div class="wrap">
+  <p>{{logos.title}}</p>
+  <ul>{{#each logos.items}}<li><img src="{{attr src}}" alt="{{attr name}}" loading="lazy"></li>{{/each}}</ul>
+</div></section>{{/if}}
+
+<section id="problem" aria-labelledby="problemH"><div class="wrap">
+  <div class="prob-intro rv">
+    <span class="kicker">{{problem.eyebrow}}</span>
+    <h2 class="serif h2" id="problemH">{{problem.title}}</h2>
+    <p class="lede">{{problem.intro}}</p>
+  </div>
+  <div class="tenses">
+  {{#each problem.tenses}}<article class="tense" id="{{attr id}}" aria-labelledby="{{attr id}}H">
+    <div class="tense-txt rv">
+      <span class="tk"><b>0{{@n}}</b>{{tense}}</span>
+      <h3 id="{{attr id}}H">{{title}}</h3>
+      <p class="tense-body">{{body}}</p>
+      <ul class="pts">{{#each points}}<li>{{this}}</li>{{/each}}</ul>
+      <figure class="scn"><figcaption>{{problem.scenarioLabel}}</figcaption><p>{{scenario}}</p></figure>
+    </div>
+    <div class="tense-vis rv">
+      {{#if visual.files}}<div class="panel mess" id="mess" role="img" aria-label="{{attr visual.before}}, then {{attr visual.after}}">
+        <div class="mess-cap" aria-hidden="true"><span class="b">{{visual.before}}</span><span class="a">{{visual.after}}</span></div>
+        <ul class="mess-grid" aria-hidden="true">{{#each visual.files}}<li class="file" style="--i:{{@index}}"><div class="file-in"><span class="fk k-{{attr kind}}">{{kind}}</span><span class="fn">{{name}}</span></div></li>{{/each}}</ul>
+      </div>{{/if}}
+      {{#if visual.happening}}<div class="panel month" id="month" role="img" aria-label="{{attr visual.happening}} every day; {{attr visual.inBooks}}: {{attr visual.waiting}}">
+        <div class="mrow" aria-hidden="true"><span class="ml">{{visual.happening}}</span><div class="mtrack hap" id="mHap"></div></div>
+        <div class="mrow" aria-hidden="true"><span class="ml">{{visual.inBooks}}</span><div class="mtrack books" id="mBooks"></div></div>
+        <div class="mfoot" aria-hidden="true"><span>{{visual.start}}</span><span class="mstate"><em class="w">{{visual.waiting}}</em><em class="c">{{visual.caughtUp}}</em></span><span>{{visual.end}}</span></div>
+      </div>{{/if}}
+      {{#if visual.surprise}}<div class="panel fut" role="img" aria-label="{{attr visual.forecast}} versus {{attr visual.actual}}: {{attr visual.surprise}}">
+        <svg viewBox="0 0 400 240" aria-hidden="true">
+          <g stroke="rgba(190,145,80,.22)"><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="180" x2="400" y2="180"/></g>
+          <line x1="170" y1="24" x2="170" y2="214" stroke="#6B6359" stroke-width="1.5" stroke-dasharray="4 5"/>
+          <text x="170" y="14" text-anchor="middle" fill="#6B6359">{{visual.today}}</text>
+          <g class="f1"><polygon points="170,118 392,26 392,108" fill="#E8B638" fill-opacity=".16"/>
+            <path d="M170,118 L230,102 L300,86 L392,66" fill="none" stroke="#C98A0E" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+            <text x="392" y="20" text-anchor="end" fill="#A8520A">{{visual.forecast}}</text></g>
+          <path class="draw" pathLength="100" d="M8,152 L40,140 L72,146 L104,128 L136,134 L170,118" fill="none" stroke="#1C1915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="8" y="172" fill="#1C1915">{{visual.actual}}</text>
+          <path class="draw d2" pathLength="100" d="M170,118 L210,128 L250,152 L292,184 L330,176" fill="none" stroke="#D9473A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="f2"><circle cx="292" cy="184" r="7" fill="#fff" stroke="#D9473A" stroke-width="3"/><text x="292" y="214" text-anchor="middle" fill="#B93A2E">{{visual.surprise}}</text></g>
+        </svg>
+      </div>{{/if}}
+    </div>
+  </article>{{/each}}
+  </div>
+</div></section>
+
+<section class="fixes" id="fix" aria-labelledby="fixH"><div class="wrap">
+  <span class="kicker">{{fixes.eyebrow}}</span>
+  <h2 class="serif h2" id="fixH">{{fixes.title}}</h2>
+  <div class="tline rv" id="tline">
+    <div class="tl-track" aria-hidden="true"><i class="tl-fill"></i></div>
+    <ol class="stages">{{#each fixes.stages}}<li class="stage" style="--i:{{@index}}">
+      <span class="sdot" aria-hidden="true"></span>
+      <span class="sk">{{tense}}</span>
+      <div class="flip">
+        <div class="face pb"><small>{{fixes.problemLabel}}</small><p>{{problem}}</p></div>
+        <div class="face fx"><small>{{fixes.fixLabel}}</small><p>{{fix}}</p></div>
+      </div>
+    </li>{{/each}}</ol>
+  </div>
+</div></section>
+
+<section class="fibr" id="fibr" aria-labelledby="fibrH"><div class="wrap">
+  <span class="kicker">{{fibr.eyebrow}}</span>
+  <h2 class="serif h2" id="fibrH">{{fibr.title}}</h2>
+  <p class="lede">{{fibr.intro}}</p>
+  <div class="tiles">{{#each fibr.tiles}}<article class="tile rv" style="transition-delay:calc({{@index}} * 90ms)">
+    <svg class="ti" aria-hidden="true"><use href="#ic-{{attr icon}}"/></svg>
+    <span class="ttag">{{tag}}</span>
+    <h3>{{title}}</h3>
+    <p>{{text}}</p>
+    {{#if example}}<p class="ask">{{example}}</p>{{/if}}
+  </article>{{/each}}</div>
+</div></section>
+
+<section class="how" id="how" aria-labelledby="howH"><div class="wrap">
+  <span class="kicker">{{how.eyebrow}}</span>
+  <h2 class="serif h2" id="howH">{{how.title}}</h2>
+  <div class="arch rv">{{#each how.layers}}<div class="layer layer-{{attr kind}}">
+    <h3>{{label}}</h3>
+    <ul class="lchips">{{#each chips}}<li>{{this}}</li>{{/each}}</ul>
+  </div>{{/each}}</div>
+</div></section>
+
+<section class="truth" aria-labelledby="truthH"><div class="wrap rv">
+  <h2 class="serif" id="truthH"><span>{{truth.line1}}</span> <span class="gold">{{truth.line2}}</span></h2>
+  <p>{{truth.body}}</p>
+</div></section>
+
+<section class="sec" id="security" aria-labelledby="secH"><div class="wrap">
+  <span class="kicker">{{security.eyebrow}}</span>
+  <h2 class="serif h2" id="secH">{{security.title}}</h2>
+  <div class="secg">{{#each security.items}}<div class="si rv">
+    <svg aria-hidden="true"><use href="#ic-{{attr icon}}"/></svg>
+    <h3>{{title}}</h3>
+    <p>{{text}}</p>
+  </div>{{/each}}</div>
+  <a class="textlink" href="/security/">{{security.link}} →</a>
+</div></section>
+
+<section id="demo" aria-labelledby="demoTitle"><div class="wrap"><div class="final rv">
+  <h2 class="serif" id="demoTitle">{{cta.title}}</h2>
+  <p class="lede">{{cta.sub}}</p>
+  <form class="demo" id="demoForm" data-sending="{{attr cta.sending}}" data-thanks="{{attr cta.thanks}}" data-error="{{attr cta.error}}">
+    <label class="vh" for="fName">{{cta.name}}</label><input id="fName" name="name" placeholder="{{attr cta.name}}" autocomplete="name" required>
+    <label class="vh" for="fEmail">{{cta.email}}</label><input id="fEmail" name="email" type="email" placeholder="{{attr cta.email}}" autocomplete="email" required>
+    <label class="vh" for="fCo">{{cta.company}}</label><input id="fCo" name="company" placeholder="{{attr cta.company}}" autocomplete="organization">
+    <input type="hidden" name="intent" value="demo">
+    <button class="btn btn-cta" type="submit">{{cta.button}}</button>
+  </form>
+  <div id="ok" role="status"></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <div><img src="cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
+  <div>{{#each footer.links}}<a href="{{attr href}}">{{label}}</a>{{/each}}</div>
+  <div>{{footer.copyright}}</div>
+</div></footer>
+
+<script src="assets/midas.js"></script>
+<script src="assets/hero-fx.js"></script>
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+let RM=false;try{RM=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+const STATIC=/[?&]static/.test(location.search)||RM||!('IntersectionObserver' in window);
+if(STATIC)document.documentElement.classList.add('noanim');
+
+/* old service workers from earlier versions of the site */
+if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{})}
+
+/* reveal on scroll */
+const rvs=[...document.querySelectorAll('.rv')];
+if(STATIC)rvs.forEach(e=>e.classList.add('on'));
+else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.2,rootMargin:'0px 0px -5% 0px'});rvs.forEach(e=>io.observe(e))}
+
+/* 1. hero: fill in the blank, then resolve */
+const hang=$('hang'),replay=$('replay');
+if(hang&&!STATIC){
+ const words=JSON.parse(hang.dataset.words),lead=hang.dataset.lead,fin=hang.dataset.final;
+ let timers=[],token=0;
+ const wait=ms=>new Promise(r=>timers.push(setTimeout(r,ms)));
+ async function play(){
+  const my=++token;replay.hidden=true;hang.textContent='';
+  const row=el('span','hang-row'),wd=el('span','hang-word'),lb=el('span','hang-label'),sl=el('span','slots');
+  wd.append(lb,sl);row.append(el('span','hang-lead',lead),wd);hang.append(row);
+  document.documentElement.classList.remove('hang-pending');
+  for(const w of words){
+   lb.textContent=w.label;sl.textContent='';
+   const slots=[...w.word].map(ch=>{const s=el('span','slot'+(ch===' '?' sp':''));s.append(el('i','',ch===' '?'':ch));sl.append(s);return s});
+   wd.classList.remove('out');
+   await wait(500);if(my!==token)return;
+   const order=slots.map((s,k)=>k).filter(k=>w.word[k]!==' ').sort(()=>Math.random()-.5);
+   for(const k of order){slots[k].classList.add('on');await wait(150);if(my!==token)return}
+   await wait(1500);if(my!==token)return;
+   wd.classList.add('out');await wait(320);if(my!==token)return;
+  }
+  row.classList.add('out');await wait(330);if(my!==token)return;
+  hang.textContent='';const f=el('span','hang-final');
+  [...fin].forEach((ch,k)=>{const i=el('i','',ch);i.style.setProperty('--k',k);f.append(i)});hang.append(f);
+  await wait(fin.length*45+700);if(my!==token)return;
+  hang.textContent='';hang.append(el('span','hang-final gold',fin));replay.hidden=false;
+ }
+ replay.addEventListener('click',()=>{timers.forEach(clearTimeout);timers=[];play();hang.closest('h1').scrollIntoView({block:'center'})});
+ play();
+}
+
+/* 3. past: files snap into a grid as the section scrolls into view */
+const mess=$('mess');
+if(mess){
+ if(STATIC){mess.style.setProperty('--p',1);mess.classList.add('clean')}
+ else{let tick=false;
+  const upd=()=>{tick=false;const r=mess.getBoundingClientRect(),vh=innerHeight;let p=(vh*.92-r.top)/(vh*.55);p=Math.max(0,Math.min(1,p));p=p*p*(3-2*p);mess.style.setProperty('--p',p.toFixed(3));mess.classList.toggle('clean',p>.985)};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd()}
+}
+
+/* present: transactions all month, books only at month-end */
+const month=$('month');
+if(month){
+ const counts=Array.from({length:30},(_,d)=>1+((d*7+3)%5===0?2:(d*5+1)%3===0?1:0));
+ ['mHap','mBooks'].forEach(id=>{const t=$(id);counts.forEach((c,d)=>{const col=el('span');for(let k=0;k<c;k++){const i=el('i');i.style.setProperty('--d',d);i.style.setProperty('--k',k);col.append(i)}t.append(col)})});
+ if(STATIC)month.classList.add('done');
+ else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();month.classList.add('run');setTimeout(()=>month.classList.add('done'),3800)}},{threshold:.5}).observe(month);
+}
+
+/* demo form */
+const form=$('demoForm');
+form.addEventListener('submit',e=>{
+ e.preventDefault();const fd=new FormData(form),intent=fd.get('intent')||'demo',ok=$('ok');
+ fd.append('_subject',intent==='pilot'?'Midas pilot request':'Midas demo request');fd.append('page',location.href);
+ if(window.midasTrack)midasTrack(intent==='pilot'?'cta_start_pilot':'cta_book_demo',{location:'closing-form'});
+ ok.textContent=form.dataset.sending;
+ fetch('https://formsubmit.co/ajax/a74db2f5833568f84a0825ec24a15a8f',{method:'POST',body:fd,headers:{'Accept':'application/json'}})
+  .then(r=>{if(!r.ok)throw 0;ok.textContent=form.dataset.thanks;form.reset()})
+  .catch(()=>{ok.textContent=form.dataset.error});
+});
+})();
+</script>
+</body>
+</html>
