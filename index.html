@@ -188,9 +188,7 @@ section{padding:120px 0}
 .fut svg{display:block;width:100%;height:auto;overflow:visible}
 .fut text{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .draw{stroke-dasharray:100;stroke-dashoffset:0}
-.rv.on .fut .draw{animation:draw 1.4s ease both}.rv.on .fut .draw.d2{animation-delay:1.5s}
 @keyframes draw{from{stroke-dashoffset:100}}
-.rv.on .fut .f1{animation:fin .8s .9s both}.rv.on .fut .f2{animation:fin .5s 2.7s both}
 @keyframes fin{from{opacity:0}}
 @media(max-width:560px){.fut{padding:22px 12px 14px}.fut text{font-size:15px}}
 
@@ -311,6 +309,47 @@ section{padding:120px 0}
 .tense-vis[data-word]:before{content:attr(data-word);position:absolute;z-index:-1;left:50%;top:0;transform:translate(-50%,-74%) rotate(-4deg);font:italic 500 clamp(120px,14vw,210px)/1 "EB Garamond",Georgia,serif;color:transparent;-webkit-text-stroke:1.5px rgba(217,162,27,.28);white-space:nowrap;pointer-events:none}
 @media(max-width:900px){.tense-vis[data-word]:before{font-size:96px}}
 
+/* ===== the problem, dark and dramatic ===== */
+#problem{position:relative;background-color:var(--dark);color:#F4EDE2;padding:130px 0 60px;background-image:radial-gradient(50% 40% at 85% 8%,rgba(224,122,16,.16),transparent 70%),radial-gradient(45% 35% at 10% 55%,rgba(232,182,56,.1),transparent 70%),linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:auto,auto,56px 56px,56px 56px}
+#problem .kicker{color:var(--gold2)}
+#problem .h2{color:#fff;font-size:clamp(44px,6.6vw,86px)}
+#problem .lede,#problem .plead{color:#B9AE9E}
+#problem .pcard{background-color:rgba(255,255,255,.04);border:1px solid rgba(232,182,56,.28)}
+#problem .pcard:hover{border-color:rgba(232,182,56,.7)}
+#problem .tense{padding:120px 0;min-height:min(86vh,820px)}
+#problem .tense h3{color:#fff;font-size:clamp(46px,6.4vw,88px)}
+#problem .tense-body{color:#B9AE9E}
+#problem .tk{color:var(--gold2)}
+#problem .tnum{-webkit-text-stroke:1.5px rgba(232,182,56,.85)}
+#problem .tense-vis[data-word]:before{-webkit-text-stroke:1.5px rgba(232,182,56,.3)}
+#problem .panel{background:#FBF8F3;color:var(--ink);border-color:rgba(255,255,255,.2);box-shadow:0 60px 120px -50px rgba(0,0,0,.9),0 0 90px -30px rgba(232,182,56,.35)}
+#problem .tense{grid-template-columns:.8fr 1.2fr}#problem .tense:nth-child(even){grid-template-columns:1.2fr .8fr}
+@media(max-width:900px){#problem .tense,#problem .tense:nth-child(even){grid-template-columns:1fr;min-height:0;padding:72px 0}}
+/* bigger visuals */
+#problem .mess{padding:70px 28px 30px}#problem .file-in{padding:14px}#problem .fn{font-size:14px}
+#problem .mtrack{height:96px}#problem .mtrack i{height:13px}#problem .month{padding:36px 28px 26px}
+@media(max-width:560px){#problem .mess{padding:60px 12px 16px}#problem .file-in{padding:10px}#problem .fn{font-size:12px}#problem .month{padding:24px 16px 20px}#problem .mtrack{height:70px}#problem .mtrack i{height:9px}}
+/* past: red error tags while messy, a green tick once clean */
+.file-in{position:relative}
+.ferr{position:absolute;right:-8px;top:-10px;font:700 10.5px/1 var(--mono);font-style:normal;color:#fff;background:#D9473A;padding:5px 7px;border-radius:999px;box-shadow:0 6px 14px -6px rgba(217,71,58,.8);transition:opacity .35s,transform .35s}
+.mess.clean .ferr{opacity:0;transform:scale(.6)}
+.file-in:after{content:"✓";position:absolute;right:10px;top:10px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;color:#fff;background:var(--green);opacity:0;transform:scale(.4);transition:opacity .35s .15s,transform .35s cubic-bezier(.2,1.6,.4,1) .15s}
+.mess.clean .file-in:after{opacity:1;transform:none}
+@media(max-width:560px){.ferr{font-size:9.5px;right:-4px}.file-in:after{width:16px;height:16px;font-size:9px;right:6px;top:6px}}
+/* future: replays while on screen, the gap is called out */
+.fut .draw{stroke-dasharray:100;stroke-dashoffset:0}
+.fut.play .draw{animation:draw 1.4s ease both}.fut.play .draw.d2{animation-delay:1.5s}
+.fut.play .f1{animation:fin .8s .9s both}.fut.play .f2{animation:fin .5s 2.7s both}.fut.play .f3{animation:fin .5s 3.1s both}
+.fut.play .pulse{animation:pulseR 1.3s ease-in-out 3.2s infinite}
+@keyframes pulseR{50%{stroke-width:9;stroke-opacity:.35}}
+/* sticky Past / Present / Future tracker on wide screens */
+.prail{position:fixed;left:30px;top:50%;transform:translateY(-50%);list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px;z-index:20;opacity:0;transition:opacity .4s;pointer-events:none}
+.prail.show{opacity:1}
+.prail li{display:flex;align-items:center;gap:10px;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#7A7064;transition:color .3s}
+.prail li i{width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;transition:all .3s}
+.prail li.on{color:var(--gold2)}.prail li.on i{background:var(--gold2);box-shadow:0 0 0 5px rgba(232,182,56,.18)}
+@media(max-width:1340px){.prail{display:none}}
+
 /* ---------- security ---------- */
 .sec{text-align:center;padding:110px 0 60px}
 .secg{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:44px}
@@ -401,6 +440,7 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
     <p class="plead">Your finance data is</p>
     <ol class="pstrip"><li style="--i:0"><a class="pcard" href="#past"><svg class="pi" aria-hidden="true"><use href="#ic-past"/></svg><span class="pk">Past</span><span class="pw">messy</span></a></li><li style="--i:1"><a class="pcard" href="#present"><svg class="pi" aria-hidden="true"><use href="#ic-present"/></svg><span class="pk">Present</span><span class="pw">missing</span></a></li><li style="--i:2"><a class="pcard" href="#future"><svg class="pi" aria-hidden="true"><use href="#ic-future"/></svg><span class="pk">Future</span><span class="pw">a guess</span></a></li></ol>
   </div>
+  <ol class="prail" id="prail" aria-hidden="true"><li data-t="past"><i></i><span>Past</span></li><li data-t="present"><i></i><span>Present</span></li><li data-t="future"><i></i><span>Future</span></li></ol>
   <div class="tenses">
   <article class="tense" id="past" aria-labelledby="pastH">
     <div class="tense-txt rv">
@@ -411,7 +451,7 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
     <div class="tense-vis rv" data-word="messy">
       <div class="panel mess" id="mess" role="img" aria-label="Scattered across 9 places, then One clean ledger">
         <div class="mess-cap" aria-hidden="true"><span class="b">Scattered across 9 places</span><span class="a">One clean ledger</span></div>
-        <ul class="mess-grid" aria-hidden="true"><li class="file" style="--i:0"><div class="file-in"><span class="fk k-XLS">XLS</span><span class="fn">Group_PL_v7_FINAL.xlsx</span></div></li><li class="file" style="--i:1"><div class="file-in"><span class="fk k-PDF">PDF</span><span class="fn">Bank statement.pdf</span></div></li><li class="file" style="--i:2"><div class="file-in"><span class="fk k-BANK">BANK</span><span class="fn">Bank portal export</span></div></li><li class="file" style="--i:3"><div class="file-in"><span class="fk k-MAIL">MAIL</span><span class="fn">Remittance advice</span></div></li><li class="file" style="--i:4"><div class="file-in"><span class="fk k-CHAT">CHAT</span><span class="fn">Supplier invoice on WhatsApp</span></div></li><li class="file" style="--i:5"><div class="file-in"><span class="fk k-CSV">CSV</span><span class="fn">ERP_export_Oct.csv</span></div></li><li class="file" style="--i:6"><div class="file-in"><span class="fk k-XLS">XLS</span><span class="fn">Intercompany_check.xlsx</span></div></li><li class="file" style="--i:7"><div class="file-in"><span class="fk k-PDF">PDF</span><span class="fn">Card statement.pdf</span></div></li><li class="file" style="--i:8"><div class="file-in"><span class="fk k-MAIL">MAIL</span><span class="fn">Re: Re: Fwd: accruals</span></div></li></ul>
+        <ul class="mess-grid" aria-hidden="true"><li class="file" style="--i:0"><div class="file-in"><span class="fk k-XLS">XLS</span><span class="fn">Group_PL_v7_FINAL.xlsx</span><em class="ferr">#REF!</em></div></li><li class="file" style="--i:1"><div class="file-in"><span class="fk k-PDF">PDF</span><span class="fn">Bank statement.pdf</span><em class="ferr">Month missing</em></div></li><li class="file" style="--i:2"><div class="file-in"><span class="fk k-BANK">BANK</span><span class="fn">Bank portal export</span></div></li><li class="file" style="--i:3"><div class="file-in"><span class="fk k-MAIL">MAIL</span><span class="fn">Remittance advice</span><em class="ferr">Unmatched</em></div></li><li class="file" style="--i:4"><div class="file-in"><span class="fk k-CHAT">CHAT</span><span class="fn">Supplier invoice on WhatsApp</span><em class="ferr">Not booked</em></div></li><li class="file" style="--i:5"><div class="file-in"><span class="fk k-CSV">CSV</span><span class="fn">ERP_export_Oct.csv</span></div></li><li class="file" style="--i:6"><div class="file-in"><span class="fk k-XLS">XLS</span><span class="fn">Intercompany_check.xlsx</span><em class="ferr">Doesn&#39;t tie</em></div></li><li class="file" style="--i:7"><div class="file-in"><span class="fk k-PDF">PDF</span><span class="fn">Card statement.pdf</span></div></li><li class="file" style="--i:8"><div class="file-in"><span class="fk k-MAIL">MAIL</span><span class="fn">Re: Re: Fwd: accruals</span><em class="ferr">Which version?</em></div></li></ul>
       </div>
       
       
@@ -451,7 +491,8 @@ form.demo .btn{flex:1 1 100%;justify-content:center;max-width:260px;margin:0 aut
           <path class="draw" pathLength="100" d="M8,152 L40,140 L72,146 L104,128 L136,134 L170,118" fill="none" stroke="#1C1915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
           <text x="8" y="172" fill="#1C1915">Actual</text>
           <path class="draw d2" pathLength="100" d="M170,118 L210,128 L250,152 L292,184 L330,176" fill="none" stroke="#D9473A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <g class="f2"><circle cx="292" cy="184" r="7" fill="#fff" stroke="#D9473A" stroke-width="3"/><text x="292" y="214" text-anchor="middle" fill="#B93A2E">Cash surprise</text></g>
+          <g class="f3"><line x1="304" y1="88" x2="304" y2="178" stroke="#D9473A" stroke-width="2" stroke-dasharray="4 4"/><line x1="298" y1="88" x2="310" y2="88" stroke="#D9473A" stroke-width="2"/><line x1="298" y1="178" x2="310" y2="178" stroke="#D9473A" stroke-width="2"/><text x="314" y="138" fill="#B93A2E">The gap</text></g>
+          <g class="f2"><circle class="pulse" cx="292" cy="184" r="7" fill="#fff" stroke="#D9473A" stroke-width="3"/><text x="292" y="214" text-anchor="middle" fill="#B93A2E">Cash surprise</text></g>
         </svg>
       </div>
     </div>
@@ -662,7 +703,32 @@ if(month){
  const counts=Array.from({length:30},(_,d)=>1+((d*7+3)%5===0?2:(d*5+1)%3===0?1:0));
  ['mHap','mBooks'].forEach(id=>{const t=$(id);counts.forEach((c,d)=>{const col=el('span');for(let k=0;k<c;k++){const i=el('i');i.style.setProperty('--d',d);i.style.setProperty('--k',k);col.append(i)}t.append(col)})});
  if(STATIC)month.classList.add('done');
- else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();month.classList.add('run');setTimeout(()=>month.classList.add('done'),3800)}},{threshold:.5}).observe(month);
+ else{
+  /* replay the month while it is on screen: things happen all month, books catch up at the end */
+  let vis=false,t1=0,t2=0;
+  const cycle=()=>{clearTimeout(t1);clearTimeout(t2);month.classList.remove('run','done');void month.offsetWidth;month.classList.add('run');
+   t1=setTimeout(()=>{month.classList.add('done');t2=setTimeout(()=>{if(vis)cycle()},2600)},3800)};
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!month.classList.contains('run'))cycle()},{threshold:.5}).observe(month);
+ }
+}
+
+/* future: draw the forecast, then reality falling out of it; replay while on screen */
+const fut=document.querySelector('.fut');
+if(fut){
+ if(STATIC)fut.classList.add('play');
+ else{let vis=false,t=0;
+  const play=()=>{fut.classList.remove('play');void fut.getBoundingClientRect();fut.classList.add('play');clearTimeout(t);t=setTimeout(()=>{if(vis)play();else fut.dataset.idle='1'},7500)};
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&(!fut.classList.contains('play')||fut.dataset.idle)){delete fut.dataset.idle;play()}},{threshold:.5}).observe(fut)}
+}
+
+/* sticky Past / Present / Future tracker */
+const rail=$('prail');
+if(rail&&'IntersectionObserver' in window){
+ const items=[...rail.children],seen=new Map();
+ const io=new IntersectionObserver(es=>{es.forEach(e=>seen.set(e.target.id,e.intersectionRatio));
+  let best=null,r=0;seen.forEach((v,k)=>{if(v>r){r=v;best=k}});
+  rail.classList.toggle('show',r>0.15);items.forEach(li=>li.classList.toggle('on',li.dataset.t===best))},{threshold:[0,.15,.3,.5,.7,1]});
+ document.querySelectorAll('.tense').forEach(t=>io.observe(t));
 }
 
 /* demo form */

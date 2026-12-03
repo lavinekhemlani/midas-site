@@ -79,15 +79,15 @@
           "before": "Scattered across 9 places",
           "after": "One clean ledger",
           "files": [
-            { "kind": "XLS", "name": "Group_PL_v7_FINAL.xlsx" },
-            { "kind": "PDF", "name": "Bank statement.pdf" },
+            { "kind": "XLS", "name": "Group_PL_v7_FINAL.xlsx", "err": "#REF!" },
+            { "kind": "PDF", "name": "Bank statement.pdf", "err": "Month missing" },
             { "kind": "BANK", "name": "Bank portal export" },
-            { "kind": "MAIL", "name": "Remittance advice" },
-            { "kind": "CHAT", "name": "Supplier invoice on WhatsApp" },
+            { "kind": "MAIL", "name": "Remittance advice", "err": "Unmatched" },
+            { "kind": "CHAT", "name": "Supplier invoice on WhatsApp", "err": "Not booked" },
             { "kind": "CSV", "name": "ERP_export_Oct.csv" },
-            { "kind": "XLS", "name": "Intercompany_check.xlsx" },
+            { "kind": "XLS", "name": "Intercompany_check.xlsx", "err": "Doesn't tie" },
             { "kind": "PDF", "name": "Card statement.pdf" },
-            { "kind": "MAIL", "name": "Re: Re: Fwd: accruals" }
+            { "kind": "MAIL", "name": "Re: Re: Fwd: accruals", "err": "Which version?" }
           ]
         }
       },
@@ -116,6 +116,7 @@
           "actual": "Actual",
           "forecast": "Forecast",
           "surprise": "Cash surprise",
+          "gap": "The gap",
           "today": "Today"
         }
       }
