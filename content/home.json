@@ -14,8 +14,9 @@
     "logoAlt": "Midas",
     "links": [
       { "label": "The problem", "href": "#problem" },
-      { "label": "Fibr", "href": "#fibr" },
+      { "label": "Teammates", "href": "#teammates" },
       { "label": "How it works", "href": "#how" },
+      { "label": "Pricing", "href": "#buy" },
       { "label": "Security", "href": "#security" }
     ],
     "cta": "Book a demo"
@@ -160,11 +161,81 @@
     ]
   },
 
+  "ratio": {
+    "_note": "The 70/30 line, from Manoj.",
+    "eyebrow": "The 70/30 truth",
+    "title": "Your ERP holds *70% of the truth.*",
+    "sub": "Even the best one. The other 30% lives in WhatsApp, calls and people's heads.",
+    "erp": "Your ERP",
+    "erpPct": "70%",
+    "rest": "WhatsApp, calls and people's heads",
+    "restPct": "30%",
+    "sources": ["WhatsApp", "Calls", "Email", "People's heads"]
+  },
+
+  "teammates": {
+    "_note": "TODO: confirm the 10 teammate roles with Manoj. This list is a first pass built from the scope in his notes (AR/AP, payroll, tax, compliance, ops data, plus close, reconciliation, consolidation and cash).",
+    "eyebrow": "Your AI teammates",
+    "title": "*10 AI teammates.* One financial brain.",
+    "intro": "Fibr works as 10 AI teammates. They sit in on WhatsApp, calls, email and your ERP.",
+    "sitInLabel": "They sit in on",
+    "sitIn": ["WhatsApp", "Calls", "Email", "Your ERP"],
+    "roles": [
+      { "tag": "AR", "name": "Receivables" },
+      { "tag": "AP", "name": "Payables" },
+      { "tag": "PAY", "name": "Payroll" },
+      { "tag": "TAX", "name": "Tax" },
+      { "tag": "CMP", "name": "Compliance" },
+      { "tag": "CLS", "name": "Month-end close" },
+      { "tag": "REC", "name": "Reconciliation" },
+      { "tag": "CON", "name": "Consolidation" },
+      { "tag": "CSH", "name": "Cash and forecast" },
+      { "tag": "OPS", "name": "Operations data" }
+    ],
+    "interview": {
+      "title": "They interview your team.",
+      "text": "Short voice interviews with your staff, so the teammates learn how the business really runs.",
+      "label": "Voice interview · Payables lead",
+      "quote": "Port suppliers send their invoices on WhatsApp first. The PDF comes a week later.",
+      "note": "Illustrative"
+    }
+  },
+
+  "case": {
+    "_note": "Anonymous by agreement. TODO: replace the three TODO lines once Manoj confirms what we can say. Never name the group.",
+    "eyebrow": "Case study",
+    "title": "A group that spent *3 years and millions* on ERP.",
+    "who": "Anonymous group",
+    "erpLabel": "The ERP project",
+    "erpSpan": "3 years · millions spent",
+    "midasLabel": "Midas",
+    "midasSpan": "TODO: time to live",
+    "beforeLabel": "Before",
+    "before": "TODO: what three years of ERP work left them with",
+    "afterLabel": "With Midas",
+    "after": "TODO: what changed once the teammates were in",
+    "resultLabel": "Result",
+    "result": "TODO: the result, in their words"
+  },
+
+  "buy": {
+    "eyebrow": "Two ways to buy",
+    "title": "Keep your ERP. *Or make Midas your ERP.*",
+    "options": [
+      { "tag": "You have an ERP", "title": "Teammates on top", "text": "Fibr's AI teammates sit on top of the ERP you already run.",
+        "stack": ["Fibr · 10 AI teammates", "Your ERP"], "points": ["Nothing to migrate", "Your ERP stays"] },
+      { "tag": "$5–20M companies with no ERP", "title": "Midas as your ERP", "text": "No ERP yet? Midas becomes your ERP, with the teammates built in.",
+        "stack": ["Midas ERP + Fibr · 10 AI teammates"], "points": ["One live source of truth", "Teammates built in"] }
+    ],
+    "pricing": "Usage-based. No fixed contract.",
+    "cta": "Talk to us"
+  },
+
   "how": {
     "eyebrow": "How Fibr works",
     "title": "Your data in. *The truth out.*",
     "layers": [
-      { "kind": "in", "label": "Your data", "chips": ["ERP", "Excel", "Banks", "Invoices", "Email"] },
+      { "kind": "in", "label": "Your data", "chips": ["ERP", "Excel", "Banks", "Invoices", "Email", "WhatsApp", "Calls", "Staff interviews"] },
       { "kind": "brain", "label": "Fibr, the financial brain", "chips": ["Every number traced to source", "Human approves every posting", "Full audit trail"] },
       { "kind": "out", "label": "What you get", "chips": ["Clean books", "A live view of profit and cash", "A forecast you can trust"] }
     ]

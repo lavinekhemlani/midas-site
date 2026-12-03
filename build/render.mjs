@@ -12,7 +12,8 @@
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 const esc = s => String(s).replace(/[&<>"']/g, c => ESC[c]);
-const gold = s => esc(s).replace(/\*([^*]+)\*/g, '<span class="gold">$1</span>');
+/* *words* become gold; a value starting with "TODO" is shown as a yellow placeholder so it can't be missed */
+const gold = s => /^TODO\b/.test(String(s)) ? '<span class="todo">' + esc(s) + '</span>' : esc(s).replace(/\*([^*]+)\*/g, '<span class="gold">$1</span>');
 const plain = s => String(s).replace(/\*/g, '');
 
 function get(path, stack) {
