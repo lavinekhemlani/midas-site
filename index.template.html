@@ -274,7 +274,7 @@ section{padding:120px 0}
 /* ---------- Truth is power ---------- */
 .truth{background:var(--dark);color:#F4EDE2;text-align:center;padding:160px 0;position:relative;overflow:hidden;background-image:radial-gradient(60% 70% at 50% 110%,rgba(224,122,16,.25),transparent 70%)}
 .truth h2{font-size:clamp(54px,10.5vw,150px);line-height:.96;color:#fff;margin:0}
-.truth h2 span{display:block}
+.truth h2 > span{display:block}
 .truth p{color:#C9BFB0;font-size:clamp(17px,2vw,21px);max-width:640px;margin:0 auto}
 
 /* the quote + truth/power diagram */
@@ -349,6 +349,57 @@ section{padding:120px 0}
 .prail li i{width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;transition:all .3s}
 .prail li.on{color:var(--gold2)}.prail li.on i{background:var(--gold2);box-shadow:0 0 0 5px rgba(232,182,56,.18)}
 @media(max-width:1340px){.prail{display:none}}
+
+/* ===== motion pass ===== */
+/* scroll progress */
+.sprog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:left;transform:scaleX(var(--sp,0));background:linear-gradient(90deg,var(--gold2),var(--orange));z-index:60;pointer-events:none;box-shadow:0 0 12px rgba(232,182,56,.7)}
+/* headline letters act out the problem */
+.lt .l{display:inline-block;white-space:pre}
+.rv.on .lt-past .l{animation:scatterIn 1.1s cubic-bezier(.2,.9,.25,1) both;animation-delay:calc(var(--k)*45ms + 150ms)}
+@keyframes scatterIn{from{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--dr))}}
+.rv.on .lt-present .l{animation:typeIn .01s both;animation-delay:calc(var(--k)*75ms + 250ms)}
+@keyframes typeIn{from{opacity:0}}
+.lt-present:after{content:"";display:inline-block;width:.06em;height:.82em;margin-left:.06em;vertical-align:-.06em;background:var(--gold2);animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+.rv.on .lt-future .l{animation:droop 1.2s cubic-bezier(.5,0,.3,1.4) forwards;animation-delay:calc(var(--k)*70ms + 900ms)}
+@keyframes droop{to{transform:translateY(var(--dy)) rotate(var(--dr))}}
+/* "three tenses" glitches every few seconds */
+.prob-intro.on .h2 .gold{display:inline-block;animation:glitch 4.5s steps(1) 1s infinite}
+@keyframes glitch{0%,100%{transform:none;filter:none}2%{transform:translate(3px,-1px) skewX(-8deg);filter:drop-shadow(-4px 0 #D9473A) drop-shadow(4px 0 #5BD6A0)}4%{transform:translate(-3px,1px);filter:drop-shadow(3px 0 #D9473A)}6%{transform:none;filter:none}}
+/* messy / missing / a guess pop in letter by letter */
+.pw .l{display:inline-block;white-space:pre}
+.prob-intro.on .pw .l{animation:pop .5s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--i)*260ms + var(--k)*70ms + 500ms)}
+/* truth: words blur in, "Have both." shimmers */
+.tq .w{display:inline-block;white-space:pre}
+.tq.on .w{animation:blurIn 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--k)*140ms + 200ms)}
+@keyframes blurIn{from{opacity:0;filter:blur(14px);transform:translateY(18px)}}
+/* split gold text: each piece carries its own gradient so animated pieces never lose their colour */
+.gold.split{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:inherit}
+.gold.split .l,.gold.split .w{background-image:linear-gradient(90deg,var(--gold),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.truth h2 .gold.split .w{background-image:linear-gradient(100deg,var(--gold) 0%,var(--orange) 35%,#FFE7B0 50%,var(--gold2) 65%,var(--orange) 100%);background-size:220% auto;animation:shimmer 4s linear infinite}
+.tq.on .gold.split .w{animation:blurIn 1s cubic-bezier(.2,.7,.2,1) both,shimmer 4s linear infinite;animation-delay:calc(var(--k)*140ms + 200ms),0s}
+@keyframes shimmer{to{background-position:-220% 0}}
+.tile.tilt:hover,.pcard.tilt:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px)}
+.tq.on .qm{animation:qmIn 1s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes qmIn{from{opacity:0;transform:scale(.4) rotate(-20deg)}}
+/* truth: floating circles, rotating rings, pulsing Fibr, twinkling sky */
+.venn.on .vl{animation:floatA 7s ease-in-out 1.4s infinite alternate}
+.venn.on .vr{animation:floatB 7s ease-in-out 1.4s infinite alternate}
+@keyframes floatA{to{transform:translate(-8px,-10px)}}@keyframes floatB{to{transform:translate(8px,10px)}}
+.vc:before{content:"";position:absolute;inset:-14px;border-radius:50%;border:1.5px dashed rgba(232,182,56,.28);animation:spin 40s linear infinite}
+.vr:before{border-color:rgba(224,122,16,.3);animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.vx:before,.vx:after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid rgba(232,182,56,.7);animation:ring 2.4s ease-out 2s infinite}
+.vx:after{animation-delay:3.2s}
+@keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(2.6,3.4);opacity:0}}
+.truth{isolation:isolate}
+.stars{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.stars i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#F7C873;opacity:.15;animation:twinkle var(--t) ease-in-out var(--d) infinite}
+@keyframes twinkle{50%{opacity:.9;box-shadow:0 0 8px 2px rgba(247,200,115,.6)}}
+.truth:after{content:"";position:absolute;left:50%;top:0;width:min(900px,90vw);height:100%;transform:translateX(-50%);background:radial-gradient(40% 50% at 50% 0%,rgba(232,182,56,.18),transparent 70%);z-index:-1;animation:beam 6s ease-in-out infinite alternate;pointer-events:none}
+@keyframes beam{from{opacity:.4}to{opacity:1}}
+/* cards lean toward the pointer */
+.tilt{transition:transform .25s ease-out;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
 
 /* ---------- security ---------- */
 .sec{text-align:center;padding:110px 0 60px}
@@ -651,6 +702,43 @@ if(rail&&'IntersectionObserver' in window){
   let best=null,r=0;seen.forEach((v,k)=>{if(v>r){r=v;best=k}});
   rail.classList.toggle('show',r>0.15);items.forEach(li=>li.classList.toggle('on',li.dataset.t===best))},{threshold:[0,.15,.3,.5,.7,1]});
  document.querySelectorAll('.tense').forEach(t=>io.observe(t));
+}
+
+/* ===== motion pass ===== */
+/* split text into letters or words, keeping a hidden copy for screen readers */
+function split(node,unit,cls){
+ const text=node.textContent;node.textContent='';node.classList.add('split');
+ const vis=el('span',cls||'');vis.setAttribute('aria-hidden','true');
+ let k=0;
+ text.split(/(\s+)/).forEach(p=>{if(!p)return;
+  if(unit==='word'||/^\s+$/.test(p)){const s=el('span',unit==='word'?'w':'l',p);s.style.setProperty('--k',k++);vis.append(s);return}
+  /* letters of one word stay together so a word never breaks across lines */
+  const wd=el('span','wd');wd.style.cssText='display:inline-block;white-space:nowrap';
+  [...p].forEach(ch=>{const s=el('span','l',ch);s.style.setProperty('--k',k++);
+   s.style.setProperty('--dx',(Math.random()*120-60).toFixed(0)+'px');s.style.setProperty('--dy',(unit==='droop'?(6+Math.random()*16):(Math.random()*90-45)).toFixed(0)+'px');s.style.setProperty('--dr',(Math.random()*50-25).toFixed(0)+'deg');wd.append(s)});
+  vis.append(wd)});
+ node.append(vis,el('span','vh',text));
+}
+document.querySelectorAll('.tense').forEach(t=>{const g=t.querySelector('h3 .gold');if(g)split(g,t.id==='future'?'droop':'letter','lt lt-'+t.id)});
+document.querySelectorAll('.pw').forEach(w=>split(w,'letter'));
+document.querySelectorAll('.tq h2 > span').forEach((s,i)=>{const n=document.querySelectorAll('.tq .w').length;split(s,'word');s.querySelectorAll('.w').forEach((w,j)=>w.style.setProperty('--k',n+j))});
+
+/* twinkling sky behind the quote */
+const truth=document.querySelector('.truth');
+if(truth&&!STATIC){const sky=el('div','stars');sky.setAttribute('aria-hidden','true');
+ for(let i=0;i<60;i++){const s=el('i');s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;--s:${(1+Math.random()*2.5).toFixed(1)}px;--t:${(2.5+Math.random()*4).toFixed(1)}s;--d:${(-Math.random()*6).toFixed(1)}s`;sky.append(s)}
+ truth.prepend(sky)}
+
+/* scroll progress */
+if(!STATIC){const bar=el('div','sprog');bar.setAttribute('aria-hidden','true');document.body.append(bar);let tk=false;
+ const up=()=>{tk=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty('--sp',h>0?(scrollY/h).toFixed(4):0)};
+ addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(up)}},{passive:true});up()}
+
+/* cards lean toward the pointer (mouse only) */
+if(!STATIC&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+ document.querySelectorAll('.panel,.pcard,.tile,.mwin').forEach(c=>{c.classList.add('tilt');
+  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',(x*7).toFixed(2)+'deg');c.style.setProperty('--rx',(-y*7).toFixed(2)+'deg')});
+  c.addEventListener('pointerleave',()=>{c.style.setProperty('--ry','0deg');c.style.setProperty('--rx','0deg')})})
 }
 
 /* demo form */
