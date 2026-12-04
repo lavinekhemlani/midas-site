@@ -39,3 +39,10 @@ html[data-theme="light"] .sol-cases{border-color:rgba(150,105,30,.18)}
 .nav .sol+.sol .sol-btn{margin-left:22px}
 html[data-theme="light"] .prod-menu a small{color:#6B6359}
 @media(max-width:900px){.prod-in{grid-template-columns:1fr!important}.nav .sol+.sol .sol-btn{margin-left:14px}}
+
+/* Platform menu: one column, two across on wide screens */
+.plat-menu{width:min(560px,calc(100vw - 24px))}
+.plat-menu .prod-in{grid-template-columns:1fr!important}
+.plat-menu ul{grid-template-columns:1fr 1fr;column-gap:14px}
+@media(max-width:600px){.plat-menu ul{grid-template-columns:1fr}}
+@media(max-width:600px){.nav .links{display:none}.nav .sol:first-of-type .sol-btn{margin-left:0}}

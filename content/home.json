@@ -18,25 +18,35 @@
       {
         "label": "FiBr",
         "href": "#fibr"
-      },
-      {
-        "label": "Teammates",
-        "href": "teammates/"
-      },
-      {
-        "label": "Integrations",
-        "href": "integrations/"
-      },
-      {
-        "label": "Platform",
-        "href": "platform/"
-      },
-      {
-        "label": "Security",
-        "href": "#security"
       }
     ],
-    "cta": "Book a demo"
+    "cta": "Book a demo",
+    "platform": {
+      "label": "Platform",
+      "all": "See the platform",
+      "items": [
+        {
+          "name": "How it works",
+          "line": "Your systems, FiBr and you, in one picture",
+          "href": "platform/"
+        },
+        {
+          "name": "Teammates",
+          "line": "Five AI agents doing the financial engineering",
+          "href": "teammates/"
+        },
+        {
+          "name": "Integrations",
+          "line": "ERPs, Excel, mailboxes, WhatsApp and more",
+          "href": "integrations/"
+        },
+        {
+          "name": "Security",
+          "line": "Read-only, encrypted, every action logged",
+          "href": "security/"
+        }
+      ]
+    }
   },
   "hero": {
     "lead": "Your financial data is",
