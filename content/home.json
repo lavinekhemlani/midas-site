@@ -374,7 +374,7 @@
     "sub": "See your own books cleaned, captured and forecast.",
     "phone": "Phone number",
     "needs": "Your needs: what should FiBr help with?",
-    "sheetUrl": "",
+    "sheetUrl": "https://script.google.com/macros/s/AKfycbwSKrrl6pf12ymxRIwb_h5x9xiQZrH3g340vUXeqfqilfSTNWLLGXXufCX8GZ49SxjTKQ/exec",
     "_sheetUrl": "Paste the Google Apps Script web app URL here (see build/demo-sheet.gs). Leave empty to send email only."
   },
   "footer": {
