@@ -490,7 +490,9 @@ html:not(.motion) .cmq ul[aria-hidden],html:not(.motion) .cmq.rev{display:none}
 form.demo{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:32px auto 0;max-width:700px}
 form.demo input{flex:1 1 190px;min-width:0;border:1px solid rgba(232,182,56,.35);border-radius:999px;padding:15px 22px;font:inherit;background:rgba(12,10,8,.6);color:#fff;transition:border-color .2s,box-shadow .2s}
 form.demo input::placeholder{color:#9A8F80}
-form.demo input:focus{border-color:var(--gold2);box-shadow:0 0 0 4px rgba(232,182,56,.15);outline:none}
+form.demo textarea{flex:1 1 100%;min-width:0;border:1px solid rgba(232,182,56,.35);border-radius:22px;padding:15px 22px;font:inherit;background:rgba(12,10,8,.6);color:#fff;resize:vertical;min-height:96px;transition:border-color .2s,box-shadow .2s}
+form.demo textarea::placeholder{color:#9A8F80}
+form.demo textarea:focus,form.demo input:focus{border-color:var(--gold2);box-shadow:0 0 0 4px rgba(232,182,56,.15);outline:none}
 form.demo .btn{flex:1 1 100%;justify-content:center;max-width:280px;margin:6px auto 0;font-size:17px;padding:16px 30px}
 #ok{margin-top:16px;font-weight:600;color:#5BD6A0;min-height:1.5em}
 .burst{position:fixed;left:0;top:0;width:8px;height:8px;border-radius:2px;pointer-events:none;z-index:90;background:var(--c);animation:burst 1.4s cubic-bezier(.1,.7,.3,1) forwards}
@@ -709,10 +711,12 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 <section id="demo" aria-labelledby="demoTitle"><div class="wrap"><div class="final rv">
   <h2 class="serif split-h" id="demoTitle">{{cta.title}}</h2>
   <p class="lede">{{cta.sub}}</p>
-  <form class="demo" id="demoForm" data-sending="{{attr cta.sending}}" data-thanks="{{attr cta.thanks}}" data-error="{{attr cta.error}}">
+  <form class="demo" id="demoForm" data-sheet="{{attr cta.sheetUrl}}" data-sending="{{attr cta.sending}}" data-thanks="{{attr cta.thanks}}" data-error="{{attr cta.error}}">
     <label class="vh" for="fName">{{cta.name}}</label><input id="fName" name="name" placeholder="{{attr cta.name}}" autocomplete="name" required>
     <label class="vh" for="fEmail">{{cta.email}}</label><input id="fEmail" name="email" type="email" placeholder="{{attr cta.email}}" autocomplete="email" required>
+    <label class="vh" for="fPhone">{{cta.phone}}</label><input id="fPhone" name="phone" type="tel" placeholder="{{attr cta.phone}}" autocomplete="tel" inputmode="tel" pattern="[0-9+()\-\s]{7,}" required>
     <label class="vh" for="fCo">{{cta.company}}</label><input id="fCo" name="company" placeholder="{{attr cta.company}}" autocomplete="organization">
+    <label class="vh" for="fNeeds">{{cta.needs}}</label><textarea id="fNeeds" name="needs" rows="3" placeholder="{{attr cta.needs}}"></textarea>
     <input type="hidden" name="intent" value="demo">
     <button class="btn btn-cta mag" type="submit"><span>{{cta.button}}</span></button>
   </form>
@@ -941,8 +945,13 @@ form.addEventListener('submit',e=>{
  fd.append('_subject',intent==='pilot'?'Midas pilot request':'Midas demo request');fd.append('page',location.href);
  if(window.midasTrack)midasTrack(intent==='pilot'?'cta_start_pilot':'cta_book_demo',{location:'closing-form'});
  ok.textContent=form.dataset.sending;
- fetch('https://formsubmit.co/ajax/a74db2f5833568f84a0825ec24a15a8f',{method:'POST',body:fd,headers:{'Accept':'application/json'}})
-  .then(r=>{if(!r.ok)throw 0;ok.textContent=form.dataset.thanks;form.reset();const r2=btn.getBoundingClientRect();burst(r2.left+r2.width/2,r2.top+r2.height/2)})
+ /* every request goes to the Google Sheet (when its URL is set) and to the sales inbox; either one landing counts */
+ const sheet=form.dataset.sheet,row=new URLSearchParams();
+ ['name','email','phone','company','needs','intent','page'].forEach(k=>row.append(k,fd.get(k)||''));
+ const toSheet=sheet?fetch(sheet,{method:'POST',mode:'no-cors',body:row}):Promise.reject();
+ const toMail=fetch('https://formsubmit.co/ajax/a74db2f5833568f84a0825ec24a15a8f',{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(r=>{if(!r.ok)throw 0});
+ Promise.any([toSheet,toMail])
+  .then(()=>{ok.textContent=form.dataset.thanks;form.reset();const r2=btn.getBoundingClientRect();burst(r2.left+r2.width/2,r2.top+r2.height/2)})
   .catch(()=>{ok.textContent=form.dataset.error});
 });
 })();

@@ -371,7 +371,11 @@
     "sending": "Sending...",
     "thanks": "Thanks. We'll be in touch within one business day.",
     "error": "Something went wrong. Please try again in a minute.",
-    "sub": "See your own books cleaned, captured and forecast."
+    "sub": "See your own books cleaned, captured and forecast.",
+    "phone": "Phone number",
+    "needs": "Your needs: what should FiBr help with?",
+    "sheetUrl": "",
+    "_sheetUrl": "Paste the Google Apps Script web app URL here (see build/demo-sheet.gs). Leave empty to send email only."
   },
   "footer": {
     "tagline": "Financial infrastructure for the agentic world.",
