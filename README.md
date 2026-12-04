@@ -6,7 +6,7 @@ Static site on Netlify. Every push to `main` auto-deploys.
 
 All copy for the generated pages lives in two files. Edit the text there; nothing else needs to change.
 
-- **`content/home.json`** — the homepage (hero, works-with-your-stack, 70/30, the four agents, Stallion, founders video, pricing, security strip).
+- **`content/home.json`** — the homepage (hero, works-with-your-stack, 70/30, the four agents, Stallion, pricing, security strip).
 - **`content/pages.json`** — the shared nav and footer, and the Product, Customers, Resources and Security pages.
 
 Rules:
@@ -16,7 +16,6 @@ Rules:
 - Keys that start with `_` are notes and never appear on the page.
 - The product is spelled **FiBr**. Agent names are always lowercase: recorder, forecaster, analyst, auditor.
 - Customer logos: add entries to `logos.items` in `content/home.json`. The row stays hidden while it's empty.
-- Founders video: see `founders._howto` in `content/home.json`.
 
 Then rebuild:
 

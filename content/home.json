@@ -159,18 +159,6 @@
     "center": "FiBr"
   },
 
-  "founders": {
-    "_howto": "To add the video: put the file in /assets/video/ and set videoSrc (for example \"/assets/video/founders.mp4\"), or paste a YouTube or Vimeo embed link into embedUrl. Then set placeholder to false. Replace the poster with a real still from the video if you like.",
-    "eyebrow": "From the founders",
-    "title": "Why we're building *Midas.*",
-    "sub": "Why we started Midas, in our own words.",
-    "videoSrc": "",
-    "embedUrl": "",
-    "placeholder": true,
-    "poster": "/assets/founders-poster.svg",
-    "posterAlt": "Founders video, coming soon",
-    "soon": "Video coming soon"
-  },
 
   "buy": {
     "eyebrow": "Pricing",
