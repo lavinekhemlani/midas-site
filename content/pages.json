@@ -1,0 +1,125 @@
+{
+  "_readme": "Copy for the shared nav and footer and for the Product, Customers, Resources and Security pages. Homepage copy is in content/home.json. Same rules: *asterisks* make gold italic, a value starting with TODO shows as a yellow placeholder, keys starting with _ are notes.",
+
+  "site": {
+    "logoAlt": "Midas",
+    "menuLabel": "Menu",
+    "themeLabel": "Dark theme",
+    "cta": "Book a demo",
+    "tagline": "Financial infrastructure for the agentic era.",
+    "copyright": "© 2026 Midas",
+    "menu": [
+      { "label": "Product", "items": [
+        { "title": "FiBr", "desc": "Your financial brain", "href": "/product/" },
+        { "title": "recorder", "desc": "Captures every transaction", "href": "/product/#recorder" },
+        { "title": "forecaster", "desc": "Projects cash and P&L", "href": "/product/#forecaster" },
+        { "title": "analyst", "desc": "Answers in plain English", "href": "/product/#analyst" },
+        { "title": "auditor", "desc": "Checks every number", "href": "/product/#auditor" }
+      ] },
+      { "label": "Customers", "items": [
+        { "title": "Stallion", "desc": "All four agents, deployed first", "href": "/customers/#stallion" },
+        { "title": "All customer stories", "desc": "Case studies", "href": "/customers/" }
+      ] },
+      { "label": "Resources", "items": [
+        { "title": "Blog and guides", "desc": "Coming soon", "href": "/resources/" },
+        { "title": "Security and data privacy", "desc": "We don't touch your data", "href": "/security/" }
+      ] }
+    ],
+    "footerLinks": [
+      { "label": "Product", "href": "/product/" },
+      { "label": "Customers", "href": "/customers/" },
+      { "label": "Resources", "href": "/resources/" },
+      { "label": "Security", "href": "/security/" },
+      { "label": "Privacy", "href": "/tech/privacy/" },
+      { "label": "Terms", "href": "/tech/terms/" }
+    ]
+  },
+
+  "product": {
+    "seoTitle": "FiBr: your financial brain · Midas",
+    "seoDescription": "FiBr is the intelligence layer on top of your ERP, accounting software and Excel. Four agents: recorder, forecaster, analyst and auditor.",
+    "eyebrow": "Product",
+    "title": "FiBr. *Your financial brain.*",
+    "sub": "The intelligence layer on top of your ERP, accounting software and Excel. Four agents read from every tool you use, and never write back.",
+    "layerTitle": "Where FiBr sits",
+    "layerText": "Your bookkeepers keep entering data in QuickBooks or Xero. FiBr sits above that layer and turns it into real-time answers.",
+    "agentsTitle": "Four agents. *One financial brain.*",
+    "viewTitle": "One view of the business.",
+    "viewText": "FiBr connects the numbers that usually live apart.",
+    "view": ["Inventory", "Marketing", "Orders", "Tax", "Logistics", "Multi-entity reconciliation"],
+    "ctaTitle": "See FiBr *on your numbers.*",
+    "ctaSecurity": "How we protect your data"
+  },
+
+  "customers": {
+    "seoTitle": "Customers · Midas",
+    "seoDescription": "How finance teams use FiBr, the financial brain, on top of the tools they already have.",
+    "eyebrow": "Customers",
+    "title": "Customer *stories.*",
+    "sub": "How finance teams use FiBr on top of the tools they already have.",
+    "stallion": {
+      "situationLabel": "The situation",
+      "situation": "TODO: Stallion's setup before FiBr (businesses, entities, systems), in a sentence or two",
+      "deployedLabel": "What we deployed",
+      "deployed": "All four agents: recorder, forecaster, analyst and auditor. Stallion was the first company to run all four.",
+      "foundLabel": "What recorder found",
+      "found": "recorder surfaced hundreds of missing transactions that had never reached the books.",
+      "resultsLabel": "Results",
+      "results": "TODO: results Stallion has approved for publication"
+    },
+    "anon": {
+      "_note": "Anonymous by agreement. Never name the group.",
+      "eyebrow": "Customer story · Anonymous group",
+      "title": "A group that spent *3 years and millions* on ERP.",
+      "beforeLabel": "Before",
+      "before": "TODO: what three years of ERP work left them with",
+      "afterLabel": "With FiBr",
+      "after": "TODO: what changed once the agents were in",
+      "resultLabel": "Result",
+      "result": "TODO: the result, in their words"
+    },
+    "ctaTitle": "Be our *next story.*"
+  },
+
+  "resources": {
+    "seoTitle": "Resources · Midas",
+    "seoDescription": "Guides, articles and security documentation from Midas.",
+    "eyebrow": "Resources",
+    "title": "Guides, articles *and security.*",
+    "sub": "Everything finance and IT teams ask us before they connect FiBr.",
+    "cards": [
+      { "tag": "Blog and guides", "title": "Coming soon", "text": "TODO: first articles and guides", "href": "", "soon": true },
+      { "tag": "Security", "title": "Security and data privacy", "text": "Read-only access, human approval and calculations in code.", "href": "/security/" },
+      { "tag": "Customers", "title": "Customer stories", "text": "How Stallion deployed all four agents.", "href": "/customers/" },
+      { "tag": "Product", "title": "FiBr and the four agents", "text": "recorder, forecaster, analyst and auditor.", "href": "/product/" }
+    ],
+    "read": "Read",
+    "soon": "Coming soon"
+  },
+
+  "securityPage": {
+    "seoTitle": "Security and data privacy · Midas",
+    "seoDescription": "We don't touch your data. FiBr has read-only access, never writes back to your accounting system, a person approves every action, and calculations run in code.",
+    "eyebrow": "Security and data privacy",
+    "title": "We don't touch *your data.*",
+    "line": "TODO: Your financial data, not ___ (finish this line)",
+    "sub": "FiBr reads your data. It never writes back to your accounting system, a person approves every action it proposes, and every calculation runs in code.",
+    "principles": [
+      { "icon": "read", "title": "Read-only access", "text": "FiBr connects with read-only access. It never writes back to your accounting system, your ERP or your bank." },
+      { "icon": "user", "title": "A person approves every action", "text": "Nothing happens on its own. Every action FiBr proposes waits for someone on your team to approve it." },
+      { "icon": "code", "title": "Calculations run in code", "text": "Numbers are calculated by code, not generated by a language model, so the same inputs always give the same answer." }
+    ],
+    "detailsTitle": "The details",
+    "details": [
+      { "title": "Encryption", "text": "TODO: confirm encryption in transit (TLS version) and at rest (algorithm and key management) before publishing" },
+      { "title": "Access controls", "text": "TODO: confirm SSO or SAML, multi-factor authentication, role-based permissions, and how access by Midas staff is controlled and logged" },
+      { "title": "Data residency", "text": "TODO: confirm where data is stored and processed (cloud provider and regions) and whether customers can choose" },
+      { "title": "Compliance", "text": "TODO: confirm current status (for example SOC 2 or ISO 27001). Don't name a certification until it's in hand" },
+      { "title": "Model training", "text": "TODO: confirm whether customer data is ever used to train models, and say so plainly" },
+      { "title": "Audit trail", "text": "Every action FiBr takes is recorded, with who approved it and when." }
+    ],
+    "contactTitle": "Questions from your IT team?",
+    "contact": "TODO: security contact email",
+    "contactCta": "Book a security call"
+  }
+}

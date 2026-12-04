@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- GENERATED from templates/security.html + content/*.json by build/render.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{attr securityPage.seoTitle}}</title>
+<meta name="description" content="{{attr securityPage.seoDescription}}">
+<link rel="canonical" href="https://midascfo.com/security/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Midas">
+<meta property="og:title" content="{{attr securityPage.seoTitle}}"><meta property="og:description" content="{{attr securityPage.seoDescription}}">
+<meta property="og:url" content="https://midascfo.com/security/"><meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<meta name="twitter:card" content="summary_large_image">
+{{> headcommon}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
+{{> icons}}
+{{> nav}}
+
+<main id="main">
+<header class="phero"><div class="wrap">
+  <span class="kicker">{{securityPage.eyebrow}}</span>
+  <h1 class="serif">{{securityPage.title}}</h1>
+  <p class="pline">{{securityPage.line}}</p>
+  <p class="lede">{{securityPage.sub}}</p>
+</div></header>
+
+<section class="psec" style="padding-top:20px" aria-label="{{attr securityPage.eyebrow}}"><div class="wrap">
+  <div class="pcards">{{#each securityPage.principles}}<article class="pcard2">
+    <svg aria-hidden="true"><use href="#ic-{{attr icon}}"/></svg>
+    <h2>{{title}}</h2>
+    <p>{{text}}</p>
+  </article>{{/each}}</div>
+</div></section>
+
+<section class="psec" aria-labelledby="detailsH"><div class="wrap">
+  <h2 class="serif h2" id="detailsH" style="text-align:center">{{securityPage.detailsTitle}}</h2>
+  <div class="dlist">{{#each securityPage.details}}<div><h3>{{title}}</h3><p>{{text}}</p></div>{{/each}}</div>
+</div></section>
+
+<section class="psec"><div class="wrap"><div class="cta-band">
+  <h2 class="serif">{{securityPage.contactTitle}}</h2>
+  <p>{{securityPage.contact}}</p>
+  <div class="cta-row"><a class="btn btn-cta" href="/#demo" data-track="cta_book_demo" data-loc="security-cta">{{securityPage.contactCta}}</a></div>
+</div></div></section>
+</main>
+
+{{> footer}}
+{{> scripts}}
+</body>
+</html>

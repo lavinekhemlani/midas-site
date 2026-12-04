@@ -1,41 +1,29 @@
 {
-  "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
+  "_readme": "Homepage copy. Shared nav, footer and the other pages live in content/pages.json. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. A value that starts with TODO shows as a yellow placeholder on the page. Keys starting with _ are notes and never appear on the page. Agent names are always lowercase: recorder, forecaster, analyst, auditor.",
 
   "seo": {
-    "title": "Midas: Reinvent finance",
-    "description": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
-    "ogTitle": "Midas: Reinvent finance",
-    "ogDescription": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
-    "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
-    "orgDescription": "Midas is finance infrastructure for the business revolution. Fibr, the financial brain, cleans your past, captures your present and forecasts your future."
-  },
-
-  "nav": {
-    "logoAlt": "Midas",
-    "links": [
-      { "label": "The problem", "href": "#problem" },
-      { "label": "Teammates", "href": "#teammates" },
-      { "label": "How it works", "href": "#how" },
-      { "label": "Pricing", "href": "#buy" },
-      { "label": "Security", "href": "#security" }
-    ],
-    "cta": "Book a demo"
+    "title": "Midas: Financial infrastructure for the agentic era",
+    "description": "FiBr, your financial brain, is the intelligence layer on top of your ERP, accounting software and Excel. Real-time answers instead of month-old spreadsheets.",
+    "ogTitle": "Midas: Financial infrastructure for the agentic era",
+    "ogDescription": "FiBr, your financial brain: the intelligence layer on top of the tools you already use.",
+    "ogImageAlt": "Midas. Financial infrastructure for the agentic era.",
+    "orgDescription": "Midas builds financial infrastructure for the agentic era. FiBr, your financial brain, is the intelligence layer on top of a company's existing ERP, accounting software and Excel."
   },
 
   "hero": {
-    "lead": "Your finance data is",
+    "eyebrow": "Financial infrastructure for the agentic era",
+    "lead": "Your P&L is",
     "words": [
-      { "word": "messy", "label": "Past", "id": "past" },
-      { "word": "missing", "label": "Present", "id": "present" },
-      { "word": "a guess", "label": "Future", "id": "future" }
+      { "word": "late", "label": "" },
+      { "word": "a guess", "label": "" }
     ],
-    "resolve": "Reinvent finance.",
-    "sub": "Midas is finance infrastructure. Fibr is the financial brain that cleans your past, captures your present and forecasts your future.",
+    "resolve": "Your P&L is lying to you.",
+    "sub": "FiBr is your financial brain: the intelligence layer on top of your ERP, accounting software and Excel. Real-time answers instead of month-old spreadsheets.",
     "cta": "Book a demo",
     "replay": "Replay",
     "mock": {
       "_note": "Product mock-up under the hero. All figures are illustrative sample data, and the page says so.",
-      "title": "Fibr · Group finance",
+      "title": "FiBr · Group finance",
       "live": "Live",
       "kpis": [
         { "label": "Cash, all banks", "value": "$4.82M", "delta": "Updated 2 min ago" },
@@ -53,111 +41,31 @@
     }
   },
 
-  "connects": {
-    "_note": "Systems Fibr connects to. Text only, no third-party logos.",
-    "title": "Works with the systems you already use",
-    "items": ["NetSuite", "QuickBooks", "Xero", "Zoho Books", "Tally", "Excel", "Bank feeds", "Stripe", "Shopify", "Email", "WhatsApp"]
-  },
-
   "logos": {
-    "_todo": "TODO: add real customer logos here, e.g. { \"name\": \"Company\", \"src\": \"/assets/logos/company.svg\" }. The row stays hidden while this list is empty. Never add a logo without the customer's written permission.",
+    "_todo": "Customer logos. The row stays hidden while this list is empty. Never add a logo without the customer's written permission.",
     "title": "Finance teams running on Midas",
     "items": []
   },
 
-  "problem": {
-    "eyebrow": "The problem",
-    "title": "Finance is broken in *three tenses.*",
-    "intro": "Past, present and future. All three are broken.",
-    "tenses": [
-      {
-        "id": "past",
-        "tense": "Past",
-        "word": "messy",
-        "title": "Your data is *a mess.*",
-        "body": "Ten versions of the truth, rebuilt by hand every month.",
-        "visual": {
-          "before": "Scattered across 9 places",
-          "after": "One clean ledger",
-          "files": [
-            { "kind": "XLS", "name": "Group_PL_v7_FINAL.xlsx", "err": "#REF!" },
-            { "kind": "PDF", "name": "Bank statement.pdf", "err": "Month missing" },
-            { "kind": "BANK", "name": "Bank portal export" },
-            { "kind": "MAIL", "name": "Remittance advice", "err": "Unmatched" },
-            { "kind": "CHAT", "name": "Supplier invoice on WhatsApp", "err": "Not booked" },
-            { "kind": "CSV", "name": "ERP_export_Oct.csv" },
-            { "kind": "XLS", "name": "Intercompany_check.xlsx", "err": "Doesn't tie" },
-            { "kind": "PDF", "name": "Card statement.pdf" },
-            { "kind": "MAIL", "name": "Re: Re: Fwd: accruals", "err": "Which version?" }
-          ]
-        }
-      },
-      {
-        "id": "present",
-        "tense": "Present",
-        "word": "missing",
-        "title": "Your data isn't *being captured.*",
-        "body": "Things happen every minute. Your books catch up once a month.",
-        "visual": {
-          "happening": "Happening",
-          "inBooks": "In your books",
-          "waiting": "Waiting for month-end",
-          "caughtUp": "Month-end: catching up",
-          "start": "Day 1",
-          "end": "Day 30"
-        }
-      },
-      {
-        "id": "future",
-        "tense": "Future",
-        "word": "a guess",
-        "title": "Your forecasts *don't hold up.*",
-        "body": "Built on messy, late data, a forecast is just a guess.",
-        "visual": {
-          "actual": "Actual",
-          "forecast": "Forecast",
-          "surprise": "Cash surprise",
-          "gap": "The gap",
-          "today": "Today"
-        }
-      }
-    ]
-  },
-
-  "fixes": {
-    "eyebrow": "The fix",
-    "title": "Fibr fixes *all three.*",
-    "stages": [
-      { "tense": "Past", "problem": "Your data is a mess.", "fix": "Fibr cleans and reconciles everything that already happened." },
-      { "tense": "Present", "problem": "Your data isn't being captured.", "fix": "Fibr captures every transaction as it happens. Your books are always live." },
-      { "tense": "Future", "problem": "Your forecasts don't hold up.", "fix": "Fibr forecasts cash and P&L on data you can trust." }
-    ],
-    "problemLabel": "The problem",
-    "fixLabel": "With Fibr"
-  },
-
-  "fibr": {
-    "eyebrow": "Meet Fibr",
-    "title": "Fibr, the *Financial Brain.*",
-    "intro": "It cleans your data, captures it live and forecasts from it.",
-    "tiles": [
-      { "icon": "past", "tag": "Past", "title": "Clean the past", "text": "Bank, ledger and intercompany, reconciled.",
-        "rows": [
-          { "a": "Bank · 48,200.00", "b": "INV-2291", "ok": true },
-          { "a": "Bank · 12,750.00", "b": "INV-2304", "ok": true },
-          { "a": "Card · 3,118.40", "b": "EXP-0871", "ok": true },
-          { "a": "Bank · 21,900.00", "b": "No match", "flag": true }
-        ] },
-      { "icon": "present", "tag": "Present", "title": "Capture the present", "text": "Every transaction, the moment it happens.",
-        "feed": [
-          { "t": "Card payment · Stripe", "v": "+$1,240", "when": "now" },
-          { "t": "Supplier invoice · WhatsApp", "v": "−$3,900", "when": "2m" },
-          { "t": "Customer payment · Bank", "v": "+$18,500", "when": "6m" }
-        ] },
-      { "icon": "future", "tag": "Future", "title": "Forecast the future", "text": "Cash and P&L on numbers you can trust.",
-        "spark": "13-week cash" },
-      { "icon": "ask", "tag": "Anytime", "title": "Ask anything", "text": "Plain English. Live numbers.", "example": "Why did margin drop last month?",
-        "answer": "Freight costs rose 9%. Two entities changed carriers." }
+  "stack": {
+    "_todo": "TODO: NetSuite, Microsoft Dynamics 365, Excel and Outlook are not in simple-icons (Oracle and Microsoft asked for their removal). Add official SVGs from each vendor's brand kit to /assets/logos, then give those tools a \"logo\" and \"color\" and remove \"wordmark\". Also confirm we have a working connector for every tool listed before launch.",
+    "eyebrow": "Works with your stack",
+    "title": "FiBr sits *above the tools you already use.*",
+    "sub": "Your bookkeepers keep entering data in QuickBooks or Xero. FiBr sits above that layer, reads from every tool and never writes back.",
+    "layer": "FiBr",
+    "layerTag": "Your financial brain",
+    "base": "Your stack stays exactly as it is.",
+    "tools": [
+      { "name": "NetSuite", "wordmark": true },
+      { "name": "QuickBooks", "logo": "/assets/logos/quickbooks.svg", "color": "#2CA01C" },
+      { "name": "Xero", "logo": "/assets/logos/xero.svg", "color": "#13B5EA" },
+      { "name": "Microsoft Dynamics 365", "wordmark": true },
+      { "name": "SAP", "logo": "/assets/logos/sap.svg", "color": "#0FAAFF" },
+      { "name": "Odoo", "logo": "/assets/logos/odoo.svg", "color": "#714B67" },
+      { "name": "Excel", "wordmark": true },
+      { "name": "Google Sheets", "logo": "/assets/logos/googlesheets.svg", "color": "#34A853" },
+      { "name": "Gmail", "logo": "/assets/logos/gmail.svg", "color": "#EA4335" },
+      { "name": "Outlook", "wordmark": true }
     ]
   },
 
@@ -173,72 +81,75 @@
     "sources": ["WhatsApp", "Calls", "Email", "People's heads"]
   },
 
-  "teammates": {
-    "_note": "TODO: confirm the 10 teammate roles with Manoj. This list is a first pass built from the scope in his notes (AR/AP, payroll, tax, compliance, ops data, plus close, reconciliation, consolidation and cash).",
-    "eyebrow": "Your AI teammates",
-    "title": "*10 AI teammates.* One financial brain.",
-    "intro": "Fibr works as 10 AI teammates. They sit in on WhatsApp, calls, email and your ERP.",
+  "fibr": {
+    "eyebrow": "Meet FiBr",
+    "title": "FiBr. *Your financial brain.*",
+    "intro": "Four agents on top of your stack: recorder, forecaster, analyst and auditor."
+  },
+
+  "agents": {
+    "_note": "The four agents. Names stay lowercase everywhere, even at the start of a sentence. Used on the homepage, the product page, the nav and the Stallion case study.",
     "sitInLabel": "They sit in on",
-    "sitIn": ["WhatsApp", "Calls", "Email", "Your ERP"],
-    "roles": [
-      { "tag": "AR", "name": "Receivables" },
-      { "tag": "AP", "name": "Payables" },
-      { "tag": "PAY", "name": "Payroll" },
-      { "tag": "TAX", "name": "Tax" },
-      { "tag": "CMP", "name": "Compliance" },
-      { "tag": "CLS", "name": "Month-end close" },
-      { "tag": "REC", "name": "Reconciliation" },
-      { "tag": "CON", "name": "Consolidation" },
-      { "tag": "CSH", "name": "Cash and forecast" },
-      { "tag": "OPS", "name": "Operations data" }
-    ],
+    "sitIn": ["WhatsApp", "Calls", "Email", "Your accounting software"],
     "interview": {
       "title": "They interview your team.",
-      "text": "Short voice interviews with your staff, so the teammates learn how the business really runs.",
+      "text": "Short voice interviews with your staff, so the agents learn how the business really runs.",
       "label": "Voice interview · Payables lead",
       "quote": "Port suppliers send their invoices on WhatsApp first. The PDF comes a week later.",
       "note": "Illustrative"
-    }
-  },
-
-  "case": {
-    "_note": "Anonymous by agreement. TODO: replace the three TODO lines once Manoj confirms what we can say. Never name the group.",
-    "eyebrow": "Case study",
-    "title": "A group that spent *3 years and millions* on ERP.",
-    "who": "Anonymous group",
-    "erpLabel": "The ERP project",
-    "erpSpan": "3 years · millions spent",
-    "midasLabel": "Midas",
-    "midasSpan": "TODO: time to live",
-    "beforeLabel": "Before",
-    "before": "TODO: what three years of ERP work left them with",
-    "afterLabel": "With Midas",
-    "after": "TODO: what changed once the teammates were in",
-    "resultLabel": "Result",
-    "result": "TODO: the result, in their words"
-  },
-
-  "buy": {
-    "eyebrow": "Two ways to buy",
-    "title": "Keep your ERP. *Or make Midas your ERP.*",
-    "options": [
-      { "tag": "You have an ERP", "title": "Teammates on top", "text": "Fibr's AI teammates sit on top of the ERP you already run.",
-        "stack": ["Fibr · 10 AI teammates", "Your ERP"], "points": ["Nothing to migrate", "Your ERP stays"] },
-      { "tag": "$5–20M companies with no ERP", "title": "Midas as your ERP", "text": "No ERP yet? Midas becomes your ERP, with the teammates built in.",
-        "stack": ["Midas ERP + Fibr · 10 AI teammates"], "points": ["One live source of truth", "Teammates built in"] }
-    ],
-    "pricing": "Usage-based. No fixed contract.",
-    "cta": "Talk to us"
+    },
+    "items": [
+      { "id": "recorder", "name": "recorder", "role": "Captures", "icon": "present",
+        "text": "recorder captures every transaction as it happens, from bank feeds, invoices, email and WhatsApp.",
+        "points": ["Reads from your accounting software, banks, email and WhatsApp", "Flags transactions that never made it into the books", "Never writes back: your bookkeepers keep working as they do today"],
+        "feed": [
+          { "t": "Card payment · Stripe", "v": "+$1,240", "when": "now" },
+          { "t": "Supplier invoice · WhatsApp", "v": "−$3,900", "when": "2m" },
+          { "t": "Customer payment · Bank", "v": "+$18,500", "when": "6m" }
+        ] },
+      { "id": "forecaster", "name": "forecaster", "role": "Projects", "icon": "future",
+        "text": "forecaster projects cash and P&L on reconciled numbers, and updates as the business moves.",
+        "points": ["A rolling 13-week cash forecast across every bank and entity", "P&L outlook built on numbers recorder and auditor have checked", "Updates when the underlying numbers change"],
+        "spark": "13-week cash" },
+      { "id": "analyst", "name": "analyst", "role": "Explains", "icon": "ask",
+        "text": "analyst answers questions in plain English and explains what moved, and why.",
+        "points": ["Real-time answers instead of month-old spreadsheets", "Inventory, marketing, orders, tax and logistics in one view", "Every answer traced to its source"],
+        "example": "Why did margin drop last month?",
+        "answer": "Freight costs rose 9%. Two entities changed carriers." },
+      { "id": "auditor", "name": "auditor", "role": "Checks", "icon": "past",
+        "text": "auditor checks every number against its source and flags what doesn't tie.",
+        "points": ["Bank, ledger and intercompany reconciliation across every entity", "Exceptions go to a person for approval", "A full audit trail of every action"],
+        "rows": [
+          { "a": "Bank · 48,200.00", "b": "INV-2291", "ok": true },
+          { "a": "Bank · 12,750.00", "b": "INV-2304", "ok": true },
+          { "a": "Card · 3,118.40", "b": "EXP-0871", "ok": true },
+          { "a": "Bank · 21,900.00", "b": "No match", "flag": true }
+        ] }
+    ]
   },
 
   "how": {
-    "eyebrow": "How Fibr works",
-    "title": "Your data in. *The truth out.*",
+    "eyebrow": "How FiBr works",
+    "title": "Your stack in. *The truth out.*",
     "layers": [
-      { "kind": "in", "label": "Your data", "chips": ["ERP", "Excel", "Banks", "Invoices", "Email", "WhatsApp", "Calls", "Staff interviews"] },
-      { "kind": "brain", "label": "Fibr, the financial brain", "chips": ["Every number traced to source", "Human approves every posting", "Full audit trail"] },
-      { "kind": "out", "label": "What you get", "chips": ["Clean books", "A live view of profit and cash", "A forecast you can trust"] }
+      { "kind": "in", "label": "Your stack", "chips": ["NetSuite", "QuickBooks", "Xero", "Excel", "Banks", "Email", "WhatsApp", "Staff interviews"] },
+      { "kind": "brain", "label": "FiBr · your financial brain", "chips": ["Read-only. Never writes back", "A person approves every action", "Calculations run in code", "Every number traced to source"] },
+      { "kind": "out", "label": "What you get", "chips": ["Real-time answers", "Inventory, marketing, orders, tax and logistics in one view", "Multi-entity reconciliation"] }
     ]
+  },
+
+  "case": {
+    "_note": "Stallion: the first company to deploy all four agents. Fill in the TODOs only with numbers and quotes Stallion has approved.",
+    "eyebrow": "Customer story",
+    "who": "Stallion",
+    "title": "At Stallion, recorder surfaced *hundreds of missing transactions.*",
+    "sub": "Stallion was the first company to deploy all four agents.",
+    "stat": "Hundreds",
+    "statLabel": "of missing transactions surfaced by recorder",
+    "statTodo": "TODO: exact number of missing transactions, if Stallion agrees we can share it",
+    "quote": "TODO: quote from Stallion, approved by the person quoted",
+    "quoteBy": "TODO: name and role, Stallion",
+    "link": "Read the Stallion story"
   },
 
   "truth": {
@@ -248,23 +159,44 @@
     "leftSub": "Clean, live books",
     "right": "Power",
     "rightSub": "A forecast you can act on",
-    "center": "Fibr"
+    "center": "FiBr"
+  },
+
+  "founders": {
+    "_howto": "To add the video: put the file in /assets/video/ and set videoSrc (for example \"/assets/video/founders.mp4\"), or paste a YouTube or Vimeo embed link into embedUrl. Then set placeholder to false. Replace the poster with a real still from the video if you like.",
+    "eyebrow": "From the founders",
+    "title": "Why we're building *Midas.*",
+    "sub": "TODO: one line introducing the founders video",
+    "videoSrc": "",
+    "embedUrl": "",
+    "placeholder": true,
+    "poster": "/assets/founders-poster.svg",
+    "posterAlt": "Founders video, coming soon",
+    "soon": "Video coming soon"
+  },
+
+  "buy": {
+    "eyebrow": "Pricing",
+    "title": "Usage-based. *No fixed contract.*",
+    "sub": "FiBr sits on top of the tools you already use, so there's nothing to migrate.",
+    "points": ["Nothing to migrate", "Your tools stay", "No fixed contract"],
+    "cta": "Talk to us"
   },
 
   "security": {
-    "eyebrow": "Security",
-    "title": "Built to be trusted with *your books.*",
+    "eyebrow": "Security and data privacy",
+    "title": "We don't touch *your data.*",
     "items": [
-      { "icon": "read", "title": "Read-only" },
-      { "icon": "money", "title": "Can't move money" },
-      { "icon": "lock", "title": "Encrypted" },
-      { "icon": "log", "title": "Every action logged" }
+      { "icon": "read", "title": "Read-only access" },
+      { "icon": "lock", "title": "Never writes back" },
+      { "icon": "user", "title": "A person approves every action" },
+      { "icon": "code", "title": "Calculations run in code" }
     ],
-    "link": "Read the security overview"
+    "link": "How we protect your data"
   },
 
   "cta": {
-    "title": "*Reinvent finance.* Book a demo.",
+    "title": "*Financial infrastructure* for the agentic era. Book a demo.",
     "name": "Your name",
     "email": "Work email",
     "company": "Company",
@@ -272,15 +204,5 @@
     "sending": "Sending...",
     "thanks": "Thanks. We'll be in touch within one business day.",
     "error": "Something went wrong. Please try again in a minute."
-  },
-
-  "footer": {
-    "tagline": "Finance infrastructure for the business revolution.",
-    "links": [
-      { "label": "Security", "href": "/security/" },
-      { "label": "Privacy", "href": "/tech/privacy/" },
-      { "label": "Terms", "href": "/tech/terms/" }
-    ],
-    "copyright": "© 2026 Midas"
   }
 }

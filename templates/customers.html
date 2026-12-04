@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- GENERATED from templates/customers.html + content/*.json by build/render.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{attr customers.seoTitle}}</title>
+<meta name="description" content="{{attr customers.seoDescription}}">
+<link rel="canonical" href="https://midascfo.com/customers/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Midas">
+<meta property="og:title" content="{{attr customers.seoTitle}}"><meta property="og:description" content="{{attr customers.seoDescription}}">
+<meta property="og:url" content="https://midascfo.com/customers/"><meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<meta name="twitter:card" content="summary_large_image">
+{{> headcommon}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
+{{> icons}}
+{{> nav}}
+
+<main id="main">
+<header class="phero"><div class="wrap">
+  <span class="kicker">{{customers.eyebrow}}</span>
+  <h1 class="serif">{{customers.title}}</h1>
+  <p class="lede">{{customers.sub}}</p>
+</div></header>
+
+<section class="psec" style="padding-top:20px"><div class="wrap">
+  <article class="story" id="stallion" aria-labelledby="stallionH">
+    <span class="kicker">{{case.eyebrow}} · {{case.who}}</span>
+    <h2 class="serif" id="stallionH">{{case.title}}</h2>
+    <ul class="cdeploy">{{#each agents.items}}<li><b aria-hidden="true">✓</b>{{name}}</li>{{/each}}</ul>
+    <div class="sbig"><strong>{{case.stat}}</strong><span>{{case.statLabel}}</span></div>
+    <p>{{case.statTodo}}</p>
+    <dl class="sgrid">
+      <div><dt>{{customers.stallion.situationLabel}}</dt><dd>{{customers.stallion.situation}}</dd></div>
+      <div><dt>{{customers.stallion.deployedLabel}}</dt><dd>{{customers.stallion.deployed}}</dd></div>
+      <div><dt>{{customers.stallion.foundLabel}}</dt><dd>{{customers.stallion.found}}</dd></div>
+      <div><dt>{{customers.stallion.resultsLabel}}</dt><dd>{{customers.stallion.results}}</dd></div>
+    </dl>
+    <blockquote class="squote"><p>{{case.quote}}</p><footer>{{case.quoteBy}}</footer></blockquote>
+  </article>
+
+  <article class="story" id="anonymous-group" aria-labelledby="anonH">
+    <span class="kicker">{{customers.anon.eyebrow}}</span>
+    <h2 class="serif" id="anonH">{{customers.anon.title}}</h2>
+    <dl class="sgrid">
+      <div><dt>{{customers.anon.beforeLabel}}</dt><dd>{{customers.anon.before}}</dd></div>
+      <div><dt>{{customers.anon.afterLabel}}</dt><dd>{{customers.anon.after}}</dd></div>
+      <div><dt>{{customers.anon.resultLabel}}</dt><dd>{{customers.anon.result}}</dd></div>
+    </dl>
+  </article>
+</div></section>
+
+<section class="psec"><div class="wrap"><div class="cta-band">
+  <h2 class="serif">{{customers.ctaTitle}}</h2>
+  <div class="cta-row"><a class="btn btn-cta" href="/#demo" data-track="cta_book_demo" data-loc="customers-cta">{{site.cta}}</a></div>
+</div></div></section>
+</main>
+
+{{> footer}}
+{{> scripts}}
+</body>
+</html>

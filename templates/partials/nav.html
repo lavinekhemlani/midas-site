@@ -1,0 +1,12 @@
+<nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
+  <a class="brand" href="/"><img src="/cfo-preview/img/logo.svg" alt="{{attr site.logoAlt}}" width="120" height="30"></a>
+  <button class="navtog" type="button" aria-expanded="false" aria-controls="navmenu" aria-label="{{attr site.menuLabel}}"><span></span><span></span><span></span></button>
+  <div class="navmenu" id="navmenu">
+    <ul class="menu">{{#each site.menu}}<li class="dd">
+      <button class="ddbtn" type="button" aria-expanded="false">{{label}}</button>
+      <div class="ddpanel">{{#each items}}<a href="{{attr href}}"><b>{{title}}</b><span>{{desc}}</span></a>{{/each}}</div>
+    </li>{{/each}}</ul>
+    <button class="themetog" id="themeTog" type="button" aria-pressed="false" aria-label="{{attr site.themeLabel}}"><svg class="moon" aria-hidden="true"><use href="#ic-moon"/></svg><svg class="sun" aria-hidden="true"><use href="#ic-sun"/></svg></button>
+    <a class="btn btn-cta" href="/#demo" data-track="cta_book_demo" data-loc="nav">{{site.cta}}</a>
+  </div>
+</div></nav>

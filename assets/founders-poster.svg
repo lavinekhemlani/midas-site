@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Founders video, coming soon">
+  <!-- Placeholder poster for the founders video. Replace with a real still once the video exists. -->
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="110%" r="70%"><stop offset="0" stop-color="#E07A10" stop-opacity=".45"/><stop offset="1" stop-color="#E07A10" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="15%" cy="0%" r="55%"><stop offset="0" stop-color="#E8B638" stop-opacity=".25"/><stop offset="1" stop-color="#E8B638" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#14110E"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#g1)"/>
+  <rect width="1600" height="900" fill="url(#g2)"/>
+  <circle cx="620" cy="430" r="150" fill="#2A231C" stroke="#E8B638" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="980" cy="430" r="150" fill="#2A231C" stroke="#E07A10" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="620" cy="395" r="52" fill="#3A3026"/><path d="M530 540a90 90 0 0 1 180 0" fill="#3A3026"/>
+  <circle cx="980" cy="395" r="52" fill="#3A3026"/><path d="M890 540a90 90 0 0 1 180 0" fill="#3A3026"/>
+  <text x="800" y="160" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="26" font-weight="700" letter-spacing="5" fill="#E8B638">FROM THE FOUNDERS</text>
+  <text x="800" y="750" text-anchor="middle" font-family="'EB Garamond',Georgia,serif" font-size="64" fill="#F4EDE2">Why we're building <tspan font-style="italic" fill="#E8B638">Midas.</tspan></text>
+</svg>
