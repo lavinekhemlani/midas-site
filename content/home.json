@@ -139,16 +139,13 @@
   },
 
   "case": {
-    "_note": "Stallion: the first company to deploy all four agents. Fill in the TODOs only with numbers and quotes Stallion has approved.",
+    "_note": "Stallion: the first company to deploy all four agents. Only add numbers or quotes Stallion has approved for publication.",
     "eyebrow": "Customer story",
     "who": "Stallion",
     "title": "At Stallion, recorder surfaced *hundreds of missing transactions.*",
     "sub": "Stallion was the first company to deploy all four agents.",
     "stat": "Hundreds",
     "statLabel": "of missing transactions surfaced by recorder",
-    "statTodo": "TODO: exact number of missing transactions, if Stallion agrees we can share it",
-    "quote": "TODO: quote from Stallion, approved by the person quoted",
-    "quoteBy": "TODO: name and role, Stallion",
     "link": "Read the Stallion story"
   },
 
@@ -166,7 +163,7 @@
     "_howto": "To add the video: put the file in /assets/video/ and set videoSrc (for example \"/assets/video/founders.mp4\"), or paste a YouTube or Vimeo embed link into embedUrl. Then set placeholder to false. Replace the poster with a real still from the video if you like.",
     "eyebrow": "From the founders",
     "title": "Why we're building *Midas.*",
-    "sub": "TODO: one line introducing the founders video",
+    "sub": "Why we started Midas, in our own words.",
     "videoSrc": "",
     "embedUrl": "",
     "placeholder": true,

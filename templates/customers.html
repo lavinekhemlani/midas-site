@@ -32,23 +32,11 @@
     <h2 class="serif" id="stallionH">{{case.title}}</h2>
     <ul class="cdeploy">{{#each agents.items}}<li><b aria-hidden="true">✓</b>{{name}}</li>{{/each}}</ul>
     <div class="sbig"><strong>{{case.stat}}</strong><span>{{case.statLabel}}</span></div>
-    <p>{{case.statTodo}}</p>
     <dl class="sgrid">
       <div><dt>{{customers.stallion.situationLabel}}</dt><dd>{{customers.stallion.situation}}</dd></div>
       <div><dt>{{customers.stallion.deployedLabel}}</dt><dd>{{customers.stallion.deployed}}</dd></div>
       <div><dt>{{customers.stallion.foundLabel}}</dt><dd>{{customers.stallion.found}}</dd></div>
       <div><dt>{{customers.stallion.resultsLabel}}</dt><dd>{{customers.stallion.results}}</dd></div>
-    </dl>
-    <blockquote class="squote"><p>{{case.quote}}</p><footer>{{case.quoteBy}}</footer></blockquote>
-  </article>
-
-  <article class="story" id="anonymous-group" aria-labelledby="anonH">
-    <span class="kicker">{{customers.anon.eyebrow}}</span>
-    <h2 class="serif" id="anonH">{{customers.anon.title}}</h2>
-    <dl class="sgrid">
-      <div><dt>{{customers.anon.beforeLabel}}</dt><dd>{{customers.anon.before}}</dd></div>
-      <div><dt>{{customers.anon.afterLabel}}</dt><dd>{{customers.anon.after}}</dd></div>
-      <div><dt>{{customers.anon.resultLabel}}</dt><dd>{{customers.anon.result}}</dd></div>
     </dl>
   </article>
 </div></section>
