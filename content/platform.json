@@ -1,0 +1,38 @@
+{
+  "_readme": "Copy for /platform/. Name only what is real: no API or MCP until it exists. Rebuild with `node build/platform.mjs`.",
+  "seoTitle": "Platform: Midas",
+  "seoDescription": "How Midas works: your systems and business context feed FiBr, your financial brain, a coordinated team of finance AI agents you use on demand, on a schedule or always on.",
+  "kicker": "Platform",
+  "title": "One brain on *every number.*",
+  "sub": "Your systems and your rules go in. FiBr, a coordinated team of finance agents, does the work. You use it on demand, on a schedule or always on.",
+  "cta": "Book a demo",
+
+  "l1": "Source of truth",
+  "systems": { "title": "Your systems", "text": "Read-only. Nothing moved, nothing re-keyed.", "chips": ["ERPs", "Banks", "Excel", "Finance inbox", "WhatsApp", "Stripe", "Shopify"] },
+  "context": { "title": "Business context", "text": "How your group actually works.", "chips": ["Entities", "Currencies", "Chart of accounts", "Rules", "Policies"] },
+
+  "l2": "What FiBr is",
+  "engine": { "title": "FiBr, your financial brain", "text": "A coordinated team of finance-specialised AI agents." },
+  "matesTitle": "Teammates",
+  "primsTitle": "Engine",
+  "prims": ["Memory", "Context retrieval", "Orchestration", "Guardrails", "Human approvals", "Audit trail", "Traced to source"],
+
+  "l3": "How you use FiBr",
+  "modes": [
+    { "title": "Ask", "tag": "On demand", "text": "Plain-English questions, answered from your books and traced to source." },
+    { "title": "Agents", "tag": "On a schedule", "text": "Recurring work, like close and the weekly cash view, run on time." },
+    { "title": "Continuous", "tag": "Always on", "text": "Every transaction captured and reconciled the moment it lands." }
+  ],
+
+  "rail": { "title": "Trust layer", "items": ["Read-only", "Encrypted", "Audit trail", "Human sign-off"] },
+
+  "detailTitle": "Three layers. *One standard.*",
+  "details": [
+    { "n": "01", "title": "Your truth, untouched", "text": "FiBr reads your systems and learns your business context: entities, currencies, accounts and rules. It never writes back, and it cannot move money." },
+    { "n": "02", "title": "A team, not a tool", "text": "Five Teammates share memory and context, hand work to each other, and stay inside guardrails. Every action is logged and every number traces to source." },
+    { "n": "03", "title": "Work the way you work", "text": "Ask a question when you need an answer, schedule the work that repeats, and leave capture and reconciliation always on." }
+  ],
+
+  "closeTitle": "See the platform *on your books.*",
+  "closeSub": "A walkthrough on your own entities, systems and rules."
+}

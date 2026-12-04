@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- GENERATED from teammates.template.html + content/teammates.json by build/teammates.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="{{base}}brand/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}brand/icon-180.png">
+<meta name="theme-color" content="#0C0A08">
+<title>{{attr team.seoTitle}}</title>
+<meta name="description" content="{{attr team.seoDescription}}">
+<meta property="og:site_name" content="Midas">
+<meta property="og:title" content="{{attr team.seoTitle}}">
+<meta property="og:description" content="{{attr team.seoDescription}}">
+<meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('motion')}catch(e){}})(document.documentElement)</script>
+<script>(function(d){try{if(localStorage.getItem('midas-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{base}}assets/midas.css">
+<link rel="stylesheet" href="{{base}}assets/menu.css">
+<link rel="stylesheet" href="{{base}}assets/sol.css">
+<link rel="stylesheet" href="{{base}}assets/team.css">
+<link rel="stylesheet" href="{{base}}assets/light.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<!--NAV-->
+<main id="main">
+<header class="shero"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
+  <span class="kicker">{{team.kicker}}</span>
+  <h1 class="serif split-h">{{team.title}}</h1>
+  <div class="idea">{{#each team.lines}}<p>{{this}}</p>{{/each}}</div>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="teammates-hero"><span>{{team.cta}}</span></a>
+</div></header>
+
+<section class="center" aria-labelledby="teamH" style="padding-top:60px"><div class="wrap">
+  <h2 class="serif h2 split-h" id="teamH">{{team.teamTitle}}</h2>
+  <p class="lede rv">{{team.teamLede}}</p>
+  <ol class="team io">{{#each team.mates}}<li class="mate rv" id="{{attr id}}">
+    <div class="gyro" aria-hidden="true" style="--sp:calc(.8 + {{@index}} * .12)"><i></i><i></i><i></i><b>{{initial}}</b></div>
+    <div>
+      <span class="mate-k">{{tense}}</span>
+      <h3>{{name}}</h3>
+      <p class="line">{{line}}</p>
+      <span class="vh">{{team.doesLabel}}</span>
+      <ul class="does">{{#each does}}<li>{{this}}</li>{{/each}}</ul>
+    </div>
+  </li>{{/each}}</ol>
+</div></section>
+
+<section class="center" aria-labelledby="rulesH"><div class="wrap">
+  <h2 class="serif h2 split-h" id="rulesH">{{team.rulesTitle}}</h2>
+  <p class="lede rv">{{team.rulesLede}}</p>
+  <ul class="rules">{{#each team.rules}}<li class="rv" style="transition-delay:calc({{@index}} * 110ms)"><span class="n" aria-hidden="true">0{{@n}}</span><b>{{title}}</b><span>{{text}}</span></li>{{/each}}</ul>
+</div></section>
+
+<section style="padding-top:40px"><div class="wrap"><div class="final rv">
+  <h2 class="serif split-h">{{team.closeTitle}}</h2>
+  <p class="lede">{{team.closeSub}}</p>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="teammates-close"><span>{{team.cta}}</span></a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <div><img src="{{base}}cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
+  <div>{{#each footer.links}}<a href="{{#if url}}{{attr url}}{{/if}}{{#if href}}{{base}}{{attr href}}{{/if}}">{{label}}</a>{{/each}}</div>
+  <div>{{footer.copyright}}</div>
+</div></footer>
+
+<script src="{{base}}assets/midas.js"></script>
+<script src="{{base}}assets/menu.js"></script>
+<script src="{{base}}assets/theme.js"></script>
+<script src="{{base}}assets/hero-3d.js"></script>
+<script src="{{base}}assets/sol.js"></script>
+</body>
+</html>

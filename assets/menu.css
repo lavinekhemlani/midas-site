@@ -1,0 +1,41 @@
+/* Solutions mega menu in the top nav. The panel hangs from nav.top (sticky, so it is the containing block). */
+.sol{position:static}
+.sol-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:#DDD3C4;font:500 15px "DM Sans",system-ui,sans-serif;cursor:pointer;padding:8px 2px;margin-left:24px;transition:color .2s}
+.sol-btn:hover,.sol.open .sol-btn{color:#E8B638}
+.sol-btn svg{width:12px;height:12px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.sol.open .sol-btn svg{transform:rotate(180deg)}
+.sol-menu{position:absolute;left:50%;top:100%;width:min(1100px,calc(100vw - 24px));max-height:calc(100vh - 100px);overflow:auto;transform:translate(-50%,-12px) perspective(900px) rotateX(-8deg);transform-origin:top center;opacity:0;visibility:hidden;transition:opacity .3s,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s;background:rgba(16,13,10,.97);border:1px solid rgba(232,182,56,.28);border-radius:22px;box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 60px -20px rgba(232,182,56,.25);padding:26px 26px 20px;z-index:60;text-align:left}
+.sol.open .sol-menu{opacity:1;visibility:visible;transform:translate(-50%,10px);transition:opacity .3s,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.sol-in{display:grid;grid-template-columns:1fr 2fr 1.1fr;gap:26px}
+.sol-h{margin:0 0 10px 10px;font:700 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:#E8B638}
+.sol-menu ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.sol-ind ul{grid-template-columns:1fr 1fr;column-gap:14px}
+.sol-menu a{display:block;padding:9px 10px;border-radius:10px;color:#EDE4D5;font-size:15px;font-weight:500;transition:background .2s,color .2s,padding .25s}
+.sol-menu a:hover,.sol-menu a:focus-visible,.sol-menu a[aria-current]{background:rgba(232,182,56,.1);color:#fff;padding-left:15px}
+.sol-menu a[aria-current]{color:#E8B638}
+.sol-menu li{opacity:1}
+.sol.open .sol-menu li{animation:solIn .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*22ms + 60ms)}
+@keyframes solIn{from{opacity:0;transform:translateY(8px)}}
+.sol-all{display:inline-flex;gap:8px;margin:16px 0 0 10px;padding-top:14px;color:#E8B638;font-weight:600;font-size:14.5px}
+.sol-all:hover{color:#fff}
+@media(max-width:900px){.nav .links{order:3;width:auto;flex:1 1 0;min-width:0}.sol{order:4}.sol-btn{margin-left:14px;font-size:14px;padding:6px 0 10px}.sol-in{grid-template-columns:1fr;gap:18px}.sol-menu{padding:20px 14px 16px;max-height:calc(100vh - 140px)}}
+@media(max-width:420px){.sol-ind ul{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sol-menu,.sol.open .sol-menu li,.sol-btn svg{transition:none;animation:none}}
+
+.sol-cases{border-left:1px solid rgba(232,182,56,.16);padding-left:22px}
+.sol-foot{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(232,182,56,.14)}
+.sol-foot .sol-all{margin:0 0 0 10px;padding-top:0}
+html[data-theme="light"] .sol-foot{border-color:rgba(150,105,30,.16)}
+@media(max-width:1060px){.sol-in{grid-template-columns:1fr 2fr}.sol-cases{grid-column:1/-1;border-left:0;padding-left:0}}
+@media(max-width:900px){.sol-cases{border-top:1px solid rgba(232,182,56,.16);padding-top:16px}}
+html[data-theme="light"] .sol-cases{border-color:rgba(150,105,30,.18)}
+
+/* Product menu: two groups, each item with a one-line description */
+.prod-menu{width:min(720px,calc(100vw - 24px))}
+.prod-in{grid-template-columns:1fr 1fr!important}
+.prod-menu a{display:flex;flex-direction:column;gap:2px}
+.prod-menu a b{font-weight:600}
+.prod-menu a small{font-size:13px;color:#9A8F80;font-weight:400}
+.nav .sol+.sol .sol-btn{margin-left:22px}
+html[data-theme="light"] .prod-menu a small{color:#6B6359}
+@media(max-width:900px){.prod-in{grid-template-columns:1fr!important}.nav .sol+.sol .sol-btn{margin-left:14px}}

@@ -1,0 +1,524 @@
+{
+  "_readme": "Copy for the Solutions menu and the /solutions/ pages. Wrap words in *asterisks* for gold italic. Every page uses only claims the homepage already makes: no figures, customers, certifications or integrations that are not on the homepage. Rebuild with `node build/solutions.mjs` (Netlify runs it on every deploy).",
+  "menu": {
+    "label": "Solutions",
+    "byRole": "By role",
+    "byIndustry": "By industry",
+    "all": "See all solutions"
+  },
+  "index": {
+    "title": "FiBr for *every finance team.*",
+    "sub": "Whatever your role and whatever your industry, FiBr turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "seoTitle": "Solutions: Midas",
+    "seoDescription": "How FiBr, your financial brain, works for CFOs, controllers, accounting firms, private equity and finance transformation, across twelve industries."
+  },
+  "page": {
+    "tensesTitle": "Three blind spots, *cleared.*",
+    "problemLabel": "The problem",
+    "fixLabel": "With FiBr",
+    "getsTitle": "What you *get.*",
+    "moreRoles": "FiBr for other roles",
+    "moreIndustries": "FiBr in other industries",
+    "ctaTitle": "See it on *your own books.*",
+    "ctaSub": "A walkthrough on your data, not a slide deck.",
+    "cta": "Book a demo",
+    "back": "All solutions"
+  },
+  "roles": [
+    {
+      "slug": "cfo",
+      "name": "CFO",
+      "kicker": "For CFOs",
+      "title": "Run the business on *numbers you trust.*",
+      "sub": "Clean history, live books and a forecast you can defend to the board.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Board packs rebuilt by hand from ten spreadsheets.",
+          "fix": "FiBr reconciles every entity into one clean ledger."
+        },
+        {
+          "tense": "The lag",
+          "problem": "You see last month, not this week.",
+          "fix": "Every transaction is captured as it happens."
+        },
+        {
+          "tense": "The guess",
+          "problem": "A forecast you can't defend.",
+          "fix": "Cash and P&L forecasts built on reconciled data."
+        }
+      ],
+      "gets": [
+        "One view of every entity",
+        "Plain-English answers, traced to source",
+        "A forecast you can take to the board"
+      ]
+    },
+    {
+      "slug": "controller",
+      "name": "Controller",
+      "kicker": "For controllers",
+      "title": "Close the books *without the scramble.*",
+      "sub": "Reconciliation, intercompany and the audit trail, handled before month-end.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Bank and ledger matched line by line.",
+          "fix": "FiBr matches them and flags only what needs you."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Invoices arrive by email and WhatsApp and sit unbooked.",
+          "fix": "FiBr captures them as they arrive."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Close starts on day one of the next month.",
+          "fix": "Books stay current, so close is a review, not a rebuild."
+        }
+      ],
+      "gets": [
+        "A human approves every posting",
+        "A full audit trail",
+        "Exceptions in one place"
+      ]
+    },
+    {
+      "slug": "accounting-firms",
+      "name": "Accounting firms",
+      "kicker": "For accounting firms",
+      "title": "Serve more clients *with the same team.*",
+      "sub": "Clean, current books for every client, without the month-end pile-up.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Every client sends data in a different shape.",
+          "fix": "FiBr cleans and reconciles it the same way every time."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Records arrive late and all at once.",
+          "fix": "FiBr captures them as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Advisory work never gets the time.",
+          "fix": "Live numbers and forecasts give you something to advise on."
+        }
+      ],
+      "gets": [
+        "The same clean process for every client",
+        "Every number traced to source",
+        "Read-only, so client systems stay untouched"
+      ]
+    },
+    {
+      "slug": "private-equity",
+      "name": "Private equity",
+      "kicker": "For private equity",
+      "title": "See every portfolio company *the same way.*",
+      "sub": "Consistent, current numbers across the portfolio, without chasing each CFO.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Each company reports in its own format.",
+          "fix": "FiBr cleans each set of books into one consistent view."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Monthly packs arrive weeks late.",
+          "fix": "Numbers are captured as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Value-creation plans rest on stale data.",
+          "fix": "Forecasts built on reconciled, current numbers."
+        }
+      ],
+      "gets": [
+        "Comparable numbers across companies",
+        "Every number traced to source",
+        "Read-only access to each company's systems"
+      ]
+    },
+    {
+      "slug": "finance-transformation",
+      "name": "Finance transformation",
+      "kicker": "For finance transformation",
+      "title": "Modernise finance *without ripping anything out.*",
+      "sub": "FiBr works on the systems you already have and makes their data trustworthy.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Years of data spread across old systems.",
+          "fix": "FiBr cleans and reconciles what already happened."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Manual steps between every system.",
+          "fix": "FiBr captures transactions from each one as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Transformation plans stall on bad data.",
+          "fix": "Clean, live data becomes the base for everything after."
+        }
+      ],
+      "gets": [
+        "Works with the systems you already use",
+        "Read-only, so nothing breaks",
+        "A human approves every posting"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "slug": "tech-software",
+      "name": "Tech & Software",
+      "kicker": "Tech & Software",
+      "title": "Know your numbers *as fast as you ship.*",
+      "sub": "Subscriptions, payments and spend, reconciled and live.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Stripe payouts never quite match the bank.",
+          "fix": "FiBr matches payouts to the bank and flags the gaps."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Revenue lives in billing, costs in cards and invoices.",
+          "fix": "FiBr captures both as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Runway is a spreadsheet guess.",
+          "fix": "Cash forecasts on reconciled data."
+        }
+      ],
+      "gets": [
+        "Stripe, bank and ledger in one view",
+        "Ask why a number moved",
+        "A runway you can trust"
+      ]
+    },
+    {
+      "slug": "financial-services",
+      "name": "Financial Services",
+      "kicker": "Financial Services",
+      "title": "Books as precise as *the business you run.*",
+      "sub": "High volumes, many accounts, every line reconciled.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Bank lines matched by hand, account by account.",
+          "fix": "FiBr reconciles them and surfaces only the exceptions."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Positions known only at month-end.",
+          "fix": "Transactions captured as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Liquidity planning on old numbers.",
+          "fix": "Cash forecasts on current, reconciled data."
+        }
+      ],
+      "gets": [
+        "Every number traced to source",
+        "A full audit trail",
+        "Read-only: FiBr can't move money"
+      ]
+    },
+    {
+      "slug": "healthcare",
+      "name": "Healthcare",
+      "kicker": "Healthcare",
+      "title": "Run care, *not spreadsheets.*",
+      "sub": "Clinics, sites and suppliers in one clean set of books.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Each site keeps its own books.",
+          "fix": "FiBr reconciles every site into one view."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Supplier invoices pile up unbooked.",
+          "fix": "FiBr captures them as they arrive."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Expansion plans built on guesses.",
+          "fix": "Forecasts on data you can trust."
+        }
+      ],
+      "gets": [
+        "One view across every site",
+        "Read-only and encrypted",
+        "A human approves every posting"
+      ]
+    },
+    {
+      "slug": "logistics",
+      "name": "Logistics",
+      "kicker": "Logistics",
+      "title": "Track money like *you track freight.*",
+      "sub": "Carriers, fuel and customers, reconciled as they move.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Carrier invoices that never match the quotes.",
+          "fix": "FiBr matches invoices and flags the gaps."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Costs land weeks after the trip.",
+          "fix": "FiBr captures costs as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Margin is a guess until month-end.",
+          "fix": "Forecasts on clean, current data."
+        }
+      ],
+      "gets": [
+        "Ask why margin moved",
+        "Every cost traced to source",
+        "One cash view across entities"
+      ]
+    },
+    {
+      "slug": "professional-services",
+      "name": "Professional Services",
+      "kicker": "Professional Services",
+      "title": "See profit *before the month ends.*",
+      "sub": "Expenses, invoices and payments, captured and reconciled.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Expenses and invoices scattered across inboxes.",
+          "fix": "FiBr reconciles what already happened."
+        },
+        {
+          "tense": "The lag",
+          "problem": "You learn a project lost money after it closes.",
+          "fix": "Transactions captured as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Hiring plans built on hope.",
+          "fix": "Cash and P&L forecasts you can trust."
+        }
+      ],
+      "gets": [
+        "Plain-English answers",
+        "Clean books every month",
+        "A forecast you can plan hiring on"
+      ]
+    },
+    {
+      "slug": "media-entertainment",
+      "name": "Media & Entertainment",
+      "kicker": "Media & Entertainment",
+      "title": "Every production, *every payment, in view.*",
+      "sub": "Projects, vendors and receipts, reconciled in one place.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Each project tracked in its own spreadsheet.",
+          "fix": "FiBr reconciles every project into one ledger."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Vendor payments surface weeks late.",
+          "fix": "FiBr captures them as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Cash gaps between projects.",
+          "fix": "Cash forecasts on current data."
+        }
+      ],
+      "gets": [
+        "One ledger across projects",
+        "Every number traced to source",
+        "A cash forecast you can act on"
+      ]
+    },
+    {
+      "slug": "hospitality",
+      "name": "Hospitality",
+      "kicker": "Hospitality",
+      "title": "Every outlet, *one clear view.*",
+      "sub": "Outlets, suppliers and card takings in one set of books.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Card takings that don't tie to the bank.",
+          "fix": "FiBr matches them and flags the gaps."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Supplier invoices on WhatsApp, never booked.",
+          "fix": "FiBr captures them as they arrive."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Seasonal cash crunches.",
+          "fix": "Forecasts that see the season coming."
+        }
+      ],
+      "gets": [
+        "Every outlet in one view",
+        "Ask why a number moved",
+        "A forecast built on clean data"
+      ]
+    },
+    {
+      "slug": "real-estate",
+      "name": "Real Estate",
+      "kicker": "Real Estate",
+      "title": "Every property, *every entity, reconciled.*",
+      "sub": "Rent, service charges and intercompany across the portfolio.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Intercompany that never ties out.",
+          "fix": "FiBr reconciles every entity."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Rent receipts matched by hand.",
+          "fix": "FiBr captures and matches receipts as they land."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Portfolio cash flow on stale numbers.",
+          "fix": "Forecasts on reconciled, current data."
+        }
+      ],
+      "gets": [
+        "One view across properties and entities",
+        "Every number traced to source",
+        "A full audit trail"
+      ]
+    },
+    {
+      "slug": "manufacturing-hardware",
+      "name": "Manufacturing & Hardware",
+      "kicker": "Manufacturing & Hardware",
+      "title": "From purchase order *to cash, in one view.*",
+      "sub": "Suppliers, spend and customers, reconciled as they move.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Purchase orders, receipts and invoices that don't match.",
+          "fix": "FiBr matches them and flags the exceptions."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Costs known only after the batch ships.",
+          "fix": "Costs captured as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Working capital surprises.",
+          "fix": "Cash forecasts on data you can trust."
+        }
+      ],
+      "gets": [
+        "Purchase to payment in one view",
+        "Every cost traced to source",
+        "A cash forecast you can act on"
+      ]
+    },
+    {
+      "slug": "crypto",
+      "name": "Crypto",
+      "kicker": "Crypto",
+      "title": "Bring crypto into *clean books.*",
+      "sub": "Exchange exports, bank and ledger, reconciled with a full audit trail.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Exchange exports that never tie to the ledger.",
+          "fix": "FiBr reconciles exports, bank and ledger."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Activity moves faster than the books.",
+          "fix": "Transactions captured as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Treasury decisions on old numbers.",
+          "fix": "Cash forecasts on current data."
+        }
+      ],
+      "gets": [
+        "A full audit trail",
+        "Read-only: FiBr can't move money",
+        "Every number traced to source"
+      ]
+    },
+    {
+      "slug": "nonprofit",
+      "name": "Nonprofit",
+      "kicker": "Nonprofit",
+      "title": "Account for *every gift and grant.*",
+      "sub": "Donations, grants and programme spend, reconciled and traceable.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Grant spend tracked across spreadsheets.",
+          "fix": "FiBr reconciles it into one ledger."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Donations matched by hand.",
+          "fix": "FiBr captures them as they arrive."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Programme budgets built on guesswork.",
+          "fix": "Forecasts on clean data."
+        }
+      ],
+      "gets": [
+        "Every number traced to source",
+        "A full audit trail for funders",
+        "Plain-English answers for your board"
+      ]
+    },
+    {
+      "slug": "ecommerce",
+      "name": "Ecommerce & Marketplaces",
+      "kicker": "Ecommerce & Marketplaces",
+      "title": "Every order, *every payout, reconciled.*",
+      "sub": "Shopify, Stripe and the bank in one clean view.",
+      "pains": [
+        {
+          "tense": "The mess",
+          "problem": "Payouts, fees and refunds that never tie out.",
+          "fix": "FiBr matches payouts to orders and the bank."
+        },
+        {
+          "tense": "The lag",
+          "problem": "Margin known weeks after the sale.",
+          "fix": "Sales and costs captured as they happen."
+        },
+        {
+          "tense": "The guess",
+          "problem": "Stock and cash planning on guesses.",
+          "fix": "Cash forecasts on reconciled data."
+        }
+      ],
+      "gets": [
+        "Shopify, Stripe and bank in one view",
+        "Ask why margin moved",
+        "A cash forecast you can act on"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "_readme": "Copy for /case-studies/. No client names or quotes appear until a client has approved them in writing. Figures come only from Midas (stat fields); add none that have not been confirmed. Outcomes describe what FiBr does, not invented results. Rebuild with `node build/cases.mjs`.",
+  "seoTitle": "Case studies: Midas",
+  "seoDescription": "How Midas deployed FiBr for a multi-entity, multi-currency group, an ecommerce brand, an automotive group, a trading enterprise and a shipping and logistics group.",
+  "kicker": "Case studies",
+  "title": "Deployed where finance is *hardest.*",
+  "sub": "Many entities, many currencies, many locations. Here is how FiBr went live for the businesses that have all three.",
+  "note": "Client names are withheld.",
+  "read": "Read the case",
+  "cta": "Book a demo",
+  "labels": {
+    "challenge": "The challenge",
+    "challengeTitle": "Where it *hurt.*",
+    "connected": "What we connected",
+    "connectedTitle": "Their systems, *untouched.*",
+    "connectedLede": "Read-only access to what they already ran. Nothing was replaced and nothing was re-keyed.",
+    "team": "Teammates on the job",
+    "rollout": "How it went live",
+    "rolloutTitle": "From first connection to *live.*",
+    "changed": "What changed",
+    "changedTitle": "What they *have now.*",
+    "more": "More case studies",
+    "closeTitle": "Your group, *next.*",
+    "closeSub": "A walkthrough on your own entities, currencies and systems."
+  },
+  "home": {
+    "kicker": "Case studies",
+    "title": "Deployed where finance is *hardest.*",
+    "link": "See all case studies"
+  },
+  "cases": [
+    {
+      "slug": "multi-entity-group",
+      "flagship": true,
+      "name": "Diversified group",
+      "kicker": "Multi-entity, multi-currency, multi-location",
+      "title": "Every entity, every currency, *one view.*",
+      "summary": "A $4 billion diversified family group running automotive, trading and logistics businesses across several countries, each entity on its own books and in its own currency.",
+      "profile": [
+        "Many legal entities",
+        "Several currencies",
+        "Several countries",
+        "Mixed ERPs and Excel"
+      ],
+      "core": "Group ledger",
+      "nodes": [
+        "Automotive",
+        "Trading",
+        "Logistics",
+        "Property",
+        "Holding company",
+        "Bank feeds",
+        "Excel",
+        "Finance inbox"
+      ],
+      "challenge": [
+        "Every entity closed on its own books, in its own currency, on its own timetable.",
+        "Intercompany balances were matched by hand and rarely tied out the first time.",
+        "The group view arrived weeks after month-end, rebuilt in spreadsheets every cycle."
+      ],
+      "connected": [
+        "Each entity's ERP",
+        "Excel schedules and trackers",
+        "Bank feeds for every account",
+        "The finance inbox"
+      ],
+      "team": [
+        "reconciler",
+        "recorder",
+        "forecaster",
+        "auditor"
+      ],
+      "rollout": [
+        {
+          "title": "Connect",
+          "text": "Read-only access to every entity's books and bank accounts. Nothing in the existing setup changed."
+        },
+        {
+          "title": "Map",
+          "text": "Each entity's chart of accounts mapped into one group ledger, with every currency brought into one reporting view."
+        },
+        {
+          "title": "Clean the history",
+          "text": "Historical intercompany and bank lines reconciled, with every exception flagged for review."
+        },
+        {
+          "title": "Go live",
+          "text": "New transactions captured as they happen, so the group view stays current instead of waiting for month-end."
+        }
+      ],
+      "changed": [
+        "One consolidated view across every entity, currency and country",
+        "Intercompany matched and eliminated, with exceptions in one queue",
+        "Every group figure traced to the entity and entry behind it",
+        "A finance team that reviews and decides instead of compiling"
+      ],
+      "stat": {
+        "value": "$4B",
+        "label": "annual revenue"
+      }
+    },
+    {
+      "slug": "ecommerce",
+      "name": "Ecommerce brand",
+      "kicker": "Ecommerce",
+      "title": "From checkout to the bank, *without the gap.*",
+      "summary": "A $25M ARR direct-to-consumer brand selling through its own online store, with payments, payouts, fees and refunds landing every day.",
+      "profile": [
+        "Online store on Shopify",
+        "Card payments on Stripe",
+        "High daily order volume",
+        "Several bank accounts"
+      ],
+      "core": "Clean ledger",
+      "nodes": [
+        "Shopify",
+        "Stripe",
+        "Bank feeds",
+        "Finance inbox",
+        "WhatsApp",
+        "Excel"
+      ],
+      "challenge": [
+        "Payouts arrived net of fees and refunds, so they never matched orders line for line.",
+        "Margin was known weeks after the sale, once the books caught up.",
+        "Stock purchases were planned on a cash position nobody fully trusted."
+      ],
+      "connected": [
+        "Shopify orders and payouts",
+        "Stripe payments, fees and refunds",
+        "Bank feeds",
+        "Supplier invoices from email and WhatsApp"
+      ],
+      "team": [
+        "reconciler",
+        "recorder",
+        "forecaster",
+        "analyst"
+      ],
+      "rollout": [
+        {
+          "title": "Connect",
+          "text": "Read-only access to the store, the payment account and the bank."
+        },
+        {
+          "title": "Match",
+          "text": "Every payout broken back into its orders, fees and refunds, then matched to the bank."
+        },
+        {
+          "title": "Capture",
+          "text": "Sales, costs and supplier invoices captured as they happen."
+        },
+        {
+          "title": "Forecast",
+          "text": "A cash forecast built on reconciled data, ready for the next stock purchase."
+        }
+      ],
+      "changed": [
+        "Every payout matched to its orders, fees and refunds",
+        "Margin visible as sales happen, not at month-end",
+        "A cash forecast to plan stock purchases on",
+        "Plain-English answers to why a number moved"
+      ],
+      "stat": {
+        "value": "$25M",
+        "label": "ARR"
+      }
+    },
+    {
+      "slug": "automotive-group",
+      "name": "Automotive group",
+      "kicker": "Automotive",
+      "title": "Every showroom and workshop, *one set of numbers.*",
+      "summary": "A multi-brand automotive group with dealerships, service centres and parts operations across several locations and legal entities.",
+      "profile": [
+        "Several dealerships",
+        "Sales, service and parts",
+        "Several legal entities",
+        "Several locations"
+      ],
+      "core": "Group view",
+      "nodes": [
+        "Vehicle sales",
+        "Service",
+        "Parts",
+        "Branch ERPs",
+        "Bank feeds",
+        "Finance inbox",
+        "Excel"
+      ],
+      "challenge": [
+        "Vehicle sales, service and parts each kept their numbers in different places.",
+        "Transfers of vehicles and parts between branches and entities were hard to tie out.",
+        "Management saw branch performance only after month-end."
+      ],
+      "connected": [
+        "Each branch's ERP",
+        "Bank feeds for every entity",
+        "Excel trackers kept by each branch",
+        "The finance inbox for supplier invoices"
+      ],
+      "team": [
+        "reconciler",
+        "recorder",
+        "analyst",
+        "auditor"
+      ],
+      "rollout": [
+        {
+          "title": "Connect",
+          "text": "Read-only access to each branch's books and every entity's bank accounts."
+        },
+        {
+          "title": "Map",
+          "text": "Every branch and business line, from sales to service to parts, mapped into one structure."
+        },
+        {
+          "title": "Clean the history",
+          "text": "Inter-branch transfers and bank lines reconciled, with mismatches flagged and explained."
+        },
+        {
+          "title": "Go live",
+          "text": "Transactions captured as they happen, so every branch is visible the same day."
+        }
+      ],
+      "changed": [
+        "One view across every branch, brand and entity",
+        "Sales, service and parts side by side",
+        "Transfers between branches and entities matched",
+        "Every answer traced to the invoice behind it"
+      ]
+    },
+    {
+      "slug": "trading-enterprise",
+      "name": "Trading enterprise",
+      "kicker": "Trading",
+      "title": "Buy in one currency, sell in another, *see it all.*",
+      "summary": "An import and distribution business buying from overseas suppliers and selling across several markets, with credit running both ways.",
+      "profile": [
+        "Import and distribution",
+        "Several currencies",
+        "Several entities",
+        "Supplier and customer credit"
+      ],
+      "core": "One view",
+      "nodes": [
+        "Accounting books",
+        "Bank feeds",
+        "Finance inbox",
+        "WhatsApp",
+        "Excel"
+      ],
+      "challenge": [
+        "Purchases, sales and payments sat in different currencies, so margin moved with every rate.",
+        "Supplier invoices arrived by email and WhatsApp and waited to be booked.",
+        "Receivables and payables lived in spreadsheets that were never quite current."
+      ],
+      "connected": [
+        "The accounting books",
+        "Bank feeds in every currency",
+        "The finance inbox",
+        "WhatsApp",
+        "Excel"
+      ],
+      "team": [
+        "reconciler",
+        "recorder",
+        "forecaster",
+        "analyst"
+      ],
+      "rollout": [
+        {
+          "title": "Connect",
+          "text": "Read-only access to the books, every bank account, the finance inbox and WhatsApp."
+        },
+        {
+          "title": "Clean the history",
+          "text": "Payments matched to invoices across currencies, with every gap flagged."
+        },
+        {
+          "title": "Capture",
+          "text": "Supplier and customer invoices captured the moment they arrive."
+        },
+        {
+          "title": "Forecast",
+          "text": "A cash forecast across every currency, built on reconciled data."
+        }
+      ],
+      "changed": [
+        "Margin in one reporting currency, as trades happen",
+        "Every supplier invoice captured as it arrives",
+        "Receivables and payables in one current view",
+        "A cash forecast across currencies"
+      ]
+    },
+    {
+      "slug": "shipping-logistics",
+      "name": "Shipping and logistics group",
+      "kicker": "Shipping & logistics",
+      "title": "Track money like *you track cargo.*",
+      "summary": "A freight and logistics group operating across several ports and countries, where costs arrive long after each shipment has moved.",
+      "profile": [
+        "Several countries",
+        "Several currencies",
+        "Carriers, agents and ports",
+        "Several entities"
+      ],
+      "core": "Group ledger",
+      "nodes": [
+        "Carrier invoices",
+        "Agent invoices",
+        "Finance inbox",
+        "WhatsApp",
+        "Bank feeds",
+        "Entity books",
+        "Excel"
+      ],
+      "challenge": [
+        "Carrier and agent invoices arrived weeks after the shipment, in different currencies.",
+        "Costs could not be matched to shipments until month-end.",
+        "Disputed charges were hard to trace back to the original quote."
+      ],
+      "connected": [
+        "Each entity's books",
+        "The finance inbox for carrier and agent invoices",
+        "WhatsApp for invoices from the field",
+        "Bank feeds in every currency",
+        "Excel job trackers"
+      ],
+      "team": [
+        "recorder",
+        "reconciler",
+        "forecaster",
+        "auditor"
+      ],
+      "rollout": [
+        {
+          "title": "Connect",
+          "text": "Read-only access to every entity's books and bank accounts, the finance inbox and WhatsApp."
+        },
+        {
+          "title": "Capture",
+          "text": "Carrier and agent invoices captured as they land, in whatever currency they arrive."
+        },
+        {
+          "title": "Reconcile",
+          "text": "Invoices matched to quotes and to the bank, with every gap flagged and explained."
+        },
+        {
+          "title": "Forecast",
+          "text": "One cash view across entities and currencies, kept current."
+        }
+      ],
+      "changed": [
+        "Costs captured as invoices land, not weeks later",
+        "Invoices matched, with gaps flagged and explained",
+        "One cash view across entities and currencies",
+        "Every charge traced to its source document"
+      ]
+    }
+  ]
+}

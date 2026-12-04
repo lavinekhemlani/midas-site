@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- GENERATED from product.template.html + content/product.json by build/product.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="{{base}}brand/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}brand/icon-180.png">
+<meta name="theme-color" content="#0C0A08">
+{{#if isIndex}}<title>{{attr prod.index.seoTitle}}</title>
+<meta name="description" content="{{attr prod.index.seoDescription}}">{{/if}}{{#if p}}<title>{{attr p.name}}: Midas</title>
+<meta name="description" content="{{attr p.sub}}">{{/if}}
+<meta property="og:site_name" content="Midas">
+<meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('motion')}catch(e){}})(document.documentElement)</script>
+<script>(function(d){try{if(localStorage.getItem('midas-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{base}}assets/midas.css">
+<link rel="stylesheet" href="{{base}}assets/menu.css">
+<link rel="stylesheet" href="{{base}}assets/sol.css">
+<link rel="stylesheet" href="{{base}}assets/team.css">
+<link rel="stylesheet" href="{{base}}assets/cases.css">
+<link rel="stylesheet" href="{{base}}assets/product.css">
+<link rel="stylesheet" href="{{base}}assets/light.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<!--NAV-->
+<main id="main">
+<header class="shero"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
+  {{#if p}}<a class="crumb" href="../">← {{prod.page.back}}</a><br>
+  <span class="kicker">{{p.groupLabel}}</span>
+  <h1 class="serif split-h">{{p.title}}</h1>
+  <p class="sub">{{p.sub}}</p>{{/if}}
+  {{#if isIndex}}<span class="kicker">{{prod.index.kicker}}</span>
+  <h1 class="serif split-h">{{prod.index.title}}</h1>
+  <p class="sub">{{prod.index.sub}}</p>{{/if}}
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="product-hero"><span>{{prod.page.cta}}</span></a>
+</div></header>
+
+{{#if isIndex}}
+<section class="center" style="padding-top:40px"><div class="wrap">
+  {{#each prod.cols}}<div class="pgroup"><span class="kicker">{{label}}</span>
+  <div class="sgrid roles" style="grid-template-columns:repeat(4,1fr)">{{#each items}}<a class="scard rv" href="{{attr slug}}/" style="transition-delay:calc({{@index}} * 80ms)"><b>{{name}}</b><span>{{line}}</span><i aria-hidden="true">→</i></a>{{/each}}</div></div>{{/each}}
+</div></section>
+{{/if}}
+
+{{#if p}}
+<section class="center" aria-labelledby="dH" style="padding-top:60px"><div class="wrap">
+  <h2 class="serif h2 split-h" id="dH">{{prod.page.doesTitle}}</h2>
+  <ol class="psteps io">{{#each p.does}}<li class="rv" style="transition-delay:calc({{@index}} * 140ms)"><span class="n" aria-hidden="true">{{@n}}</span><b>{{title}}</b><span>{{text}}</span></li>{{/each}}</ol>
+  <span class="kicker sub-k">{{prod.page.teamTitle}}</span>
+  <ul class="crew">{{#each p.crew}}<li class="rv" style="transition-delay:calc({{@index}} * 90ms)"><a href="{{base}}teammates/#{{attr id}}"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + {{@index}} * .15)"><i></i><i></i><i></i><b>{{initial}}</b></div><b>{{name}}</b></a></li>{{/each}}</ul>
+</div></section>
+
+<section class="center" aria-labelledby="gH" style="padding-top:40px"><div class="wrap">
+  <h2 class="serif h2 split-h" id="gH">{{prod.page.getsTitle}}</h2>
+  <ul class="gets">{{#each p.gets}}<li class="rv" style="transition-delay:calc({{@index}} * 120ms)"><span class="tick" aria-hidden="true">✓</span>{{this}}</li>{{/each}}</ul>
+</div></section>
+
+<section class="center" style="padding-top:30px" aria-label="{{attr prod.page.more}}"><div class="wrap">
+  <span class="kicker">{{prod.page.more}}</span>
+  <div class="pills">{{#each others}}<a href="{{base}}product/{{attr slug}}/">{{name}}</a>{{/each}}</div>
+</div></section>
+{{/if}}
+
+<section style="padding-top:40px"><div class="wrap"><div class="final rv">
+  <h2 class="serif split-h">{{prod.page.closeTitle}}</h2>
+  <p class="lede">{{prod.page.closeSub}}</p>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="product-close"><span>{{prod.page.cta}}</span></a>
+</div></div></section>
+</main>
+<footer><div class="wrap foot">
+  <div><img src="{{base}}cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
+  <div>{{#each footer.links}}<a href="{{#if url}}{{attr url}}{{/if}}{{#if href}}{{base}}{{attr href}}{{/if}}">{{label}}</a>{{/each}}</div>
+  <div>{{footer.copyright}}</div>
+</div></footer>
+
+<script src="{{base}}assets/midas.js"></script>
+<script src="{{base}}assets/menu.js"></script>
+<script src="{{base}}assets/theme.js"></script>
+<script src="{{base}}assets/hero-3d.js"></script>
+<script src="{{base}}assets/sol.js"></script>
+</body>
+</html>

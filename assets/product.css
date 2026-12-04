@@ -1,0 +1,17 @@
+/* Product pages: three steps joined by a flowing line. */
+.psteps{list-style:none;margin:56px auto 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;position:relative;text-align:left}
+.psteps:before{content:"";position:absolute;left:12%;right:12%;top:44px;height:2px;background:linear-gradient(90deg,rgba(232,182,56,.15),rgba(232,182,56,.6),rgba(232,182,56,.15))}
+.psteps:after{content:"";position:absolute;left:12%;top:40px;width:70px;height:10px;border-radius:999px;background:radial-gradient(closest-side,#FFE7B0,rgba(232,182,56,.5),transparent);opacity:0}
+.motion .psteps.in:after{animation:pRun 3.6s cubic-bezier(.6,0,.4,1) .8s infinite}
+@keyframes pRun{0%{left:12%;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:calc(88% - 70px);opacity:0}}
+.psteps li{position:relative;z-index:1;padding:28px 24px;border-radius:24px;background:#15110D;border:1px solid var(--line2);transition:transform .3s var(--ease),border-color .3s}
+.psteps li:hover{transform:translateY(-5px);border-color:rgba(232,182,56,.55)}
+.psteps .n{position:relative;z-index:1;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;margin-bottom:20px;font:700 14px var(--mono);color:#1C1915;background:linear-gradient(140deg,var(--gold2),var(--orange));box-shadow:0 0 0 7px rgba(232,182,56,.1),0 0 24px rgba(232,182,56,.45)}
+.psteps b{display:block;font:500 28px/1.1 "EB Garamond",Georgia,serif;color:#fff;margin-bottom:8px}
+.psteps span{color:var(--mute2);font-size:16px;line-height:1.55}
+.motion .psteps li.rv:not(.in){transform:rotateY(-45deg) translateZ(-40px);transform-origin:left center}
+@media(max-width:820px){.psteps{grid-template-columns:1fr;max-width:460px}.psteps:before,.psteps:after{display:none}}
+.pgroup{margin-top:64px}.pgroup:first-child{margin-top:20px}
+html[data-theme="light"] .psteps li{background:#fff;border-color:rgba(150,105,30,.2);box-shadow:0 18px 40px -28px rgba(80,55,15,.35)}
+html[data-theme="light"] .psteps b{color:#1C1915}
+@media(prefers-reduced-motion:reduce){.psteps:after{animation:none!important}}

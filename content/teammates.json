@@ -1,0 +1,104 @@
+{
+  "_readme": "Copy for the Teammates page and the Teammates section on the homepage. Wrap words in *asterisks* for gold italic. Capabilities stay within what the homepage already claims. Rebuild with `node build/render.mjs && node build/teammates.mjs`.",
+  "seoTitle": "Teammates: Midas",
+  "seoDescription": "Midas builds financial infrastructure and does the financial engineering on top of it. Teammates are the AI agents who do that engineering, beside your finance team.",
+  "kicker": "Teammates",
+  "title": "Meet your *Teammates.*",
+  "lines": [
+    "Midas builds financial infrastructure and does the financial engineering on top of it.",
+    "Teammates are the AI agents who do that engineering, working beside your finance team."
+  ],
+  "cta": "Book a demo",
+  "teamTitle": "Five specialists. *One standard.*",
+  "teamLede": "Each Teammate owns one part of the work and hands it to the next. All of them answer to you.",
+  "doesLabel": "What they do",
+  "mates": [
+    {
+      "id": "reconciler",
+      "initial": "I",
+      "tense": "Clean",
+      "name": "Reconciler",
+      "line": "Turns everything that already happened into one clean ledger.",
+      "does": [
+        "Matches bank, ledger and card lines",
+        "Ties out intercompany across entities",
+        "Flags what doesn't match, and says why"
+      ]
+    },
+    {
+      "id": "recorder",
+      "initial": "II",
+      "tense": "Live",
+      "name": "Recorder",
+      "line": "Captures every transaction the moment it happens.",
+      "does": [
+        "Reads invoices from email and WhatsApp",
+        "Picks up payments from Stripe, Shopify and the bank",
+        "Prepares each entry for your approval"
+      ]
+    },
+    {
+      "id": "forecaster",
+      "initial": "III",
+      "tense": "Foreseen",
+      "name": "Forecaster",
+      "line": "Models cash and P&L on numbers you can trust.",
+      "does": [
+        "Keeps a rolling cash and P&L forecast",
+        "Sets actuals against forecast as they land",
+        "Explains what changed, and why"
+      ]
+    },
+    {
+      "id": "analyst",
+      "initial": "IV",
+      "tense": "Ask",
+      "name": "Analyst",
+      "line": "Answers in plain English, traced to source.",
+      "does": [
+        "Answers questions about any number",
+        "Opens the transactions behind every answer",
+        "Explains a variance in a sentence"
+      ]
+    },
+    {
+      "id": "auditor",
+      "initial": "V",
+      "tense": "Proof",
+      "name": "Auditor",
+      "line": "Keeps the record straight, so you never have to reconstruct it.",
+      "does": [
+        "Logs every action every Teammate takes",
+        "Routes every posting to a person for sign-off",
+        "Keeps the full audit trail ready"
+      ]
+    }
+  ],
+  "rulesTitle": "Engineered for *trust.*",
+  "rulesLede": "Teammates are capable. They are also accountable.",
+  "rules": [
+    {
+      "title": "Read-only by design",
+      "text": "They read your systems. They cannot move money."
+    },
+    {
+      "title": "A person signs off",
+      "text": "Nothing reaches your books without a human approval."
+    },
+    {
+      "title": "Traced to source",
+      "text": "Every figure opens to the documents behind it."
+    },
+    {
+      "title": "Every action logged",
+      "text": "A complete record of who did what, and when."
+    }
+  ],
+  "closeTitle": "Put Teammates *on your books.*",
+  "closeSub": "A walkthrough on your own data, with your Teammates at work.",
+  "home": {
+    "kicker": "Teammates",
+    "title": "Meet your *Teammates.*",
+    "link": "Meet the Teammates"
+  }
+}

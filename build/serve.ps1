@@ -1,6 +1,6 @@
 # Minimal local dev server for the static site (no Node needed).
 # Usage:  powershell -ExecutionPolicy Bypass -File build\serve.ps1 [-Port 8080]
-# Then open http://localhost:8080/  (Ctrl+C to stop). Rebuild with build\build.ps1 after editing content/home.json.
+# Then open http://localhost:8080/  (Ctrl+C to stop). Rebuild with the node commands in README.md after editing content/*.json.
 param([int]$Port = 8080)
 $root = Split-Path -Parent $PSScriptRoot
 $types = @{ '.html'='text/html; charset=utf-8'; '.css'='text/css; charset=utf-8'; '.js'='text/javascript; charset=utf-8'; '.mjs'='text/javascript; charset=utf-8';

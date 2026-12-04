@@ -1,44 +1,33 @@
-# Midas — midascfo.com
+# Midas website
 
-Static site on Netlify. Every push to `main` auto-deploys.
+Static site published with GitHub Pages from `main` at https://midascfo.com (domain set in `CNAME`).
 
 ## Editing copy
 
-All copy for the generated pages lives in two files. Edit the text there; nothing else needs to change.
+All wording lives in `content/*.json`. Wrap words in `*asterisks*` to make them gold italic; keys starting with `_` are notes.
 
-- **`content/home.json`** — the homepage (hero, works-with-your-stack, 70/30, the four agents, Stallion, pricing, security strip).
-- **`content/pages.json`** — the shared nav and footer, and the Product, Customers, Resources and Security pages.
+| Page | Copy | Template | Builder |
+| --- | --- | --- | --- |
+| Homepage | `content/home.json` | `index.template.html` | `build/render.mjs` |
+| Solutions (`/solutions/`) | `content/solutions.json` | `solutions.template.html` | `build/solutions.mjs` |
+| Teammates (`/teammates/`) | `content/teammates.json` | `teammates.template.html` | `build/teammates.mjs` |
+| Integrations (`/integrations/`) | `content/integrations.json` | `integrations.template.html` | `build/integrations.mjs` |
+| Case studies (`/case-studies/`) | `content/cases.json` | `cases.template.html` | `build/cases.mjs` |
+| Product (`/product/`) | `content/product.json` | `product.template.html` | `build/product.mjs` |
+| Platform (`/platform/`) | `content/platform.json` | `platform.template.html` | `build/platform.mjs` |
+| Security (`/security/`) | `content/security.json` | `security.template.html` | `build/security.mjs` |
 
-Rules:
+The top nav and Solutions menu are shared: `build/partials/nav.html`.
 
-- Wrap words in `*asterisks*` to make them gold italic, e.g. `"FiBr. *Your financial brain.*"`.
-- A value that starts with `TODO` shows on the page as a yellow placeholder, so it can't be missed.
-- Keys that start with `_` are notes and never appear on the page.
-- The product is spelled **FiBr**. Agent names are always lowercase: recorder, forecaster, analyst, auditor.
-- Customer logos: add entries to `logos.items` in `content/home.json`. The row stays hidden while it's empty.
+## Rebuilding
 
-Then rebuild:
+```
+node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs && node build/security.mjs && node build/platform.mjs && node build/product.mjs
+```
 
-- **On Netlify:** automatic. The build runs `node build/render.mjs` on every deploy.
-- **With Node:** `node build/render.mjs`
-- **On Windows without Node:** `powershell -ExecutionPolicy Bypass -File build\build.ps1` (uses Chrome or Edge).
+Then commit the generated HTML. A missing or misspelt key stops the build and names it.
+Add `?static` to any URL to see every animation in its final state.
 
-If a key is missing or misspelled, the build stops and names it, so a broken page never ships.
+## Pages kept from the earlier site
 
-## Files
-
-| File | What it is |
-| --- | --- |
-| `content/home.json`, `content/pages.json` | All copy |
-| `index.template.html` | Homepage layout, styles and animations |
-| `templates/*.html` | Product, Customers, Resources and Security page layouts |
-| `templates/partials/*.html` | Shared head, icons, nav, footer and scripts |
-| `index.html`, `product/`, `customers/`, `resources/`, `security/` | Generated. Don't edit by hand |
-| `assets/site.css`, `assets/site.js` | Shared nav, dropdowns, light/dark theme and page styles |
-| `assets/logos/` | Tool logos (official SVGs from simple-icons) |
-| `build/render.mjs` | The renderer (Node and browser) |
-| `build/serve.ps1` | Local dev server: `powershell -ExecutionPolicy Bypass -File build\serve.ps1`, then open http://localhost:8080/ |
-| `build/lint.ps1` | HTML and accessibility checks (needs the dev server running) |
-| `build/og.html` | Source of the link-preview image `assets/og-reinvent.png` |
-
-Add `?static` to any URL to see every animation in its final state, and `?theme=dark` or `?theme=light` to force a theme.
+`customers/` (with the Stallion story), `resources/`, `tech/` (Privacy and Terms) and the private pitch pages are pre-built HTML kept as they were. `templates/` and `content/pages.json` were their source; the current `build/render.mjs` no longer rebuilds them.

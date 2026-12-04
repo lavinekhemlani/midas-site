@@ -1,0 +1,36 @@
+{
+  "_readme": "Copy for /security/. Every claim here was already on the old security page; add nothing (certifications, hosting region, residency) until it is confirmed. Rebuild with `node build/security.mjs`.",
+  "seoTitle": "Security: Midas",
+  "seoDescription": "Read-only access, encryption in transit and at rest, a full audit trail and a person approving every posting. How Midas keeps your numbers yours.",
+  "kicker": "Security",
+  "title": "Your numbers *stay yours.*",
+  "sub": "Midas reads your financial data to do the work. It cannot move money, and a person approves anything that gets posted or filed.",
+  "cta": "Book a demo",
+
+  "flowTitle": "How your data *moves.*",
+  "flowLede": "One direction in, and nothing out without a person saying yes.",
+  "flow": [
+    { "title": "Your systems", "text": "Banks, accounting, ERP and POS" },
+    { "title": "Read-only", "text": "Nothing written back, no money moved" },
+    { "title": "FiBr prepares", "text": "Reconciled, traced to source" },
+    { "title": "You approve", "text": "A person signs off every posting" }
+  ],
+
+  "pillarsTitle": "Five commitments. *No exceptions.*",
+  "pillars": [
+    { "id": "read", "title": "Read-only access", "text": "Connections to your banks, accounting system, ERP and POS are read-only. Midas cannot make payments or move money." },
+    { "id": "lock", "title": "Encrypted", "text": "Data is encrypted in transit and at rest." },
+    { "id": "log", "title": "A full audit trail", "text": "Every change is logged with who or what made it, and when. Every figure links back to the invoice, bank line or entry behind it." },
+    { "id": "sign", "title": "A person approves", "text": "Midas prepares the work. A person approves every posting and filing." },
+    { "id": "key", "title": "Permissions", "text": "Each team member only sees what their permissions allow." }
+  ],
+
+  "contactKicker": "Security contact",
+  "contactTitle": "Questions from *your IT team?*",
+  "contactText": "For hosting, data residency and our data-handling policy, ask us on a call and we will walk your IT team through it.",
+  "contactCta": "Get in touch",
+
+  "closeTitle": "Start *read-only.*",
+  "closeSub": "See it on your own data. Walk away if it doesn't prove itself.",
+  "closeCta": "Discuss a pilot"
+}

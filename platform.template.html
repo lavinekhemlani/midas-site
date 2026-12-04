@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- GENERATED from platform.template.html + content/platform.json by build/platform.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="{{base}}brand/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}brand/icon-180.png">
+<meta name="theme-color" content="#0C0A08">
+<title>{{attr pf.seoTitle}}</title>
+<meta name="description" content="{{attr pf.seoDescription}}">
+<meta property="og:site_name" content="Midas">
+<meta property="og:title" content="{{attr pf.seoTitle}}">
+<meta property="og:description" content="{{attr pf.seoDescription}}">
+<meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('motion')}catch(e){}})(document.documentElement)</script>
+<script>(function(d){try{if(localStorage.getItem('midas-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{base}}assets/midas.css">
+<link rel="stylesheet" href="{{base}}assets/menu.css">
+<link rel="stylesheet" href="{{base}}assets/sol.css">
+<link rel="stylesheet" href="{{base}}assets/team.css">
+<link rel="stylesheet" href="{{base}}assets/platform.css">
+<link rel="stylesheet" href="{{base}}assets/light.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<!--NAV-->
+<main id="main">
+<header class="shero sec"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
+  <span class="kicker">{{pf.kicker}}</span>
+  <h1 class="serif split-h">{{pf.title}}</h1>
+  <p class="sub">{{pf.sub}}</p>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="platform-hero"><span>{{pf.cta}}</span></a>
+</div></header>
+
+<section style="padding-top:40px" aria-label="{{attr pf.kicker}}"><div class="wrap">
+  <div class="arch2 io">
+    <span class="mk" aria-hidden="true"><img src="{{base}}brand/mark.svg" alt=""></span>
+    <div class="stack">
+      <div class="lyr s1"><p class="lh">{{pf.l1}}</p>
+        <div class="row2">
+          <div class="blk"><h3>{{pf.systems.title}}</h3><p>{{pf.systems.text}}</p><ul class="chips2">{{#each pf.systems.chips}}<li style="--i:{{@index}}">{{this}}</li>{{/each}}</ul></div>
+          <div class="blk"><h3>{{pf.context.title}}</h3><p>{{pf.context.text}}</p><ul class="chips2">{{#each pf.context.chips}}<li style="--i:{{@index}}">{{this}}</li>{{/each}}</ul></div>
+        </div></div>
+      <div class="join j1"><svg viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><path class="w" d="M250,0 V24 Q250,32 258,32 H742 Q750,32 750,24 V0 M500,32 V64" vector-effect="non-scaling-stroke"/><path class="f" d="M250,0 V24 Q250,32 258,32 H500 V64" vector-effect="non-scaling-stroke"/><path class="f" d="M750,0 V24 Q750,32 742,32 H500 V64" vector-effect="non-scaling-stroke"/></svg></div>
+      <div class="lyr s2"><p class="lh">{{pf.l2}}</p>
+        <div class="blk engine"><h3>{{pf.engine.title}}</h3><p>{{pf.engine.text}}</p>
+          <div class="eng-in">
+            <div><h4>{{pf.matesTitle}}</h4><ul class="chips2 mates">{{#each mates}}<li style="--i:{{@index}}"><a href="{{base}}teammates/#{{attr id}}" style="display:contents"><i>{{initial}}</i>{{name}}</a></li>{{/each}}</ul></div>
+            <div><h4>{{pf.primsTitle}}</h4><ul class="chips2 prim">{{#each pf.prims}}<li style="--i:{{@index}}">{{this}}</li>{{/each}}</ul></div>
+          </div></div></div>
+      <div class="join j2"><svg viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><path class="w" d="M500,0 V32 M167,64 V40 Q167,32 175,32 H825 Q833,32 833,40 V64 M500,32 V64" vector-effect="non-scaling-stroke"/><path class="f" d="M500,0 V32 H175 Q167,32 167,40 V64" vector-effect="non-scaling-stroke"/><path class="f" d="M500,0 V64" vector-effect="non-scaling-stroke"/><path class="f" d="M500,0 V32 H825 Q833,32 833,40 V64" vector-effect="non-scaling-stroke"/></svg></div>
+      <div class="lyr s3"><p class="lh">{{pf.l3}}</p>
+        <div class="row3">{{#each pf.modes}}<div class="blk mode"><div class="mt"><b>{{title}}</b><em>{{tag}}</em></div><p>{{text}}</p></div>{{/each}}</div></div>
+    </div>
+    <aside class="rail2" aria-label="{{attr pf.rail.title}}"><b>{{pf.rail.title}}</b><ul>{{#each pf.rail.items}}<li>{{this}}</li>{{/each}}</ul></aside>
+  </div>
+</div></section>
+
+<section class="center" aria-labelledby="dtH"><div class="wrap">
+  <h2 class="serif h2 split-h" id="dtH">{{pf.detailTitle}}</h2>
+  <ol class="det">{{#each pf.details}}<li class="rv" style="transition-delay:calc({{@index}} * 120ms)"><span class="n" aria-hidden="true">{{n}}</span><b>{{title}}</b><span>{{text}}</span></li>{{/each}}</ol>
+</div></section>
+
+<section style="padding-top:40px"><div class="wrap"><div class="final rv">
+  <h2 class="serif split-h">{{pf.closeTitle}}</h2>
+  <p class="lede">{{pf.closeSub}}</p>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="platform-close"><span>{{pf.cta}}</span></a>
+</div></div></section>
+</main>
+<footer><div class="wrap foot">
+  <div><img src="{{base}}cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
+  <div>{{#each footer.links}}<a href="{{#if url}}{{attr url}}{{/if}}{{#if href}}{{base}}{{attr href}}{{/if}}">{{label}}</a>{{/each}}</div>
+  <div>{{footer.copyright}}</div>
+</div></footer>
+
+<script src="{{base}}assets/midas.js"></script>
+<script src="{{base}}assets/menu.js"></script>
+<script src="{{base}}assets/theme.js"></script>
+<script src="{{base}}assets/hero-3d.js"></script>
+<script src="{{base}}assets/sol.js"></script>
+</body>
+</html>

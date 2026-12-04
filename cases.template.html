@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- GENERATED from cases.template.html + content/cases.json by build/cases.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="{{base}}brand/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}brand/icon-180.png">
+<meta name="theme-color" content="#0C0A08">
+{{#if isIndex}}<title>{{attr cs.seoTitle}}</title>
+<meta name="description" content="{{attr cs.seoDescription}}">{{/if}}{{#if c}}<title>Case study: {{attr c.name}}. Midas</title>
+<meta name="description" content="{{attr c.summary}}">{{/if}}
+<meta property="og:site_name" content="Midas">
+<meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('motion')}catch(e){}})(document.documentElement)</script>
+<script>(function(d){try{if(localStorage.getItem('midas-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{base}}assets/midas.css">
+<link rel="stylesheet" href="{{base}}assets/menu.css">
+<link rel="stylesheet" href="{{base}}assets/sol.css">
+<link rel="stylesheet" href="{{base}}assets/team.css">
+<link rel="stylesheet" href="{{base}}assets/cases.css">
+<link rel="stylesheet" href="{{base}}assets/light.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<!--NAV-->
+<main id="main">
+{{#if isIndex}}
+<header class="shero"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
+  <span class="kicker">{{cs.kicker}}</span>
+  <h1 class="serif split-h">{{cs.title}}</h1>
+  <p class="sub">{{cs.sub}}</p>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="cases-hero"><span>{{cs.cta}}</span></a>
+  <p class="cnote">{{cs.note}}</p>
+</div></header>
+<section style="padding-top:30px"><div class="wrap">
+  <div class="cgrid">{{#each cs.cases}}<a class="ccard rv{{#if flagship}} flag{{/if}}" href="{{attr slug}}/" style="transition-delay:calc({{@index}} * 80ms)">
+    {{#if stat}}<span class="cstat"><b>{{stat.value}}</b>{{stat.label}}</span>{{/if}}
+    <span class="k">{{kicker}}</span>
+    <h3>{{title}}</h3>
+    <p>{{summary}}</p>
+    <ul>{{#each profile}}<li>{{this}}</li>{{/each}}</ul>
+    <i>{{cs.read}} →</i>
+  </a>{{/each}}</div>
+</div></section>
+{{/if}}
+
+{{#if c}}
+<header class="chero"><div class="wrap">
+  <a class="crumb" href="../">← {{cs.kicker}}</a><br>
+  <span class="kicker">{{c.kicker}}</span>
+  <h1 class="serif split-h">{{c.title}}</h1>
+  <p class="sub">{{c.summary}}</p>
+  {{#if c.stat}}<div class="bigstat rv"><b>{{c.stat.value}}</b><span>{{c.stat.label}}</span></div>{{/if}}
+  <ul class="chips-row">{{#each c.profile}}<li>{{this}}</li>{{/each}}</ul>
+  <div class="net" id="net" data-nodes="{{json c.nodes}}" data-core="{{attr c.core}}">
+    <div class="net-list" aria-hidden="true"><div class="net-core">{{c.core}}</div><ul>{{#each c.nodes}}<li>{{this}}</li>{{/each}}</ul></div>
+  </div>
+  <p class="cnote">{{cs.note}}</p>
+</div></header>
+
+<section class="center" aria-labelledby="chH" style="padding-top:90px"><div class="wrap">
+  <span class="kicker">{{cs.labels.challenge}}</span>
+  <h2 class="serif h2 split-h" id="chH">{{cs.labels.challengeTitle}}</h2>
+  <ol class="pain">{{#each c.challenge}}<li class="rv" style="transition-delay:calc({{@index}} * 120ms)"><span class="n" aria-hidden="true">0{{@n}}</span><p>{{this}}</p></li>{{/each}}</ol>
+</div></section>
+
+<section class="center" aria-labelledby="cnH"><div class="wrap">
+  <span class="kicker">{{cs.labels.connected}}</span>
+  <h2 class="serif h2 split-h" id="cnH">{{cs.labels.connectedTitle}}</h2>
+  <p class="lede rv">{{cs.labels.connectedLede}}</p>
+  <ul class="conn">{{#each c.connected}}<li class="rv" style="transition-delay:calc({{@index}} * 70ms)">{{this}}</li>{{/each}}</ul>
+  <span class="kicker sub-k">{{cs.labels.team}}</span>
+  <ul class="crew">{{#each c.crew}}<li class="rv" style="transition-delay:calc({{@index}} * 90ms)"><a href="{{base}}teammates/#{{attr id}}"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + {{@index}} * .15)"><i></i><i></i><i></i><b>{{initial}}</b></div><b>{{name}}</b></a></li>{{/each}}</ul>
+</div></section>
+
+<section class="center" aria-labelledby="roH"><div class="wrap">
+  <span class="kicker">{{cs.labels.rollout}}</span>
+  <h2 class="serif h2 split-h" id="roH">{{cs.labels.rolloutTitle}}</h2>
+  <ol class="roll">{{#each c.rollout}}<li><span class="n" aria-hidden="true">{{@n}}</span><div class="rbody"><b>{{title}}</b><span>{{text}}</span></div></li>{{/each}}</ol>
+</div></section>
+
+<section class="center" aria-labelledby="wiH"><div class="wrap">
+  <span class="kicker">{{cs.labels.changed}}</span>
+  <h2 class="serif h2 split-h" id="wiH">{{cs.labels.changedTitle}}</h2>
+  <ul class="wins">{{#each c.changed}}<li class="rv" style="transition-delay:calc({{@index}} * 110ms)"><span class="ok" aria-hidden="true">✓</span>{{this}}</li>{{/each}}</ul>
+</div></section>
+
+<section class="center" style="padding-top:30px" aria-label="{{attr cs.labels.more}}"><div class="wrap">
+  <span class="kicker">{{cs.labels.more}}</span>
+  <div class="pills">{{#each others}}<a href="{{base}}case-studies/{{attr slug}}/">{{name}}</a>{{/each}}</div>
+</div></section>
+{{/if}}
+
+<section style="padding-top:40px"><div class="wrap"><div class="final rv">
+  <h2 class="serif split-h">{{cs.labels.closeTitle}}</h2>
+  <p class="lede">{{cs.labels.closeSub}}</p>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="cases-close"><span>{{cs.cta}}</span></a>
+</div></div></section>
+</main>
+<footer><div class="wrap foot">
+  <div><img src="{{base}}cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
+  <div>{{#each footer.links}}<a href="{{#if url}}{{attr url}}{{/if}}{{#if href}}{{base}}{{attr href}}{{/if}}">{{label}}</a>{{/each}}</div>
+  <div>{{footer.copyright}}</div>
+</div></footer>
+
+<script src="{{base}}assets/midas.js"></script>
+<script src="{{base}}assets/menu.js"></script>
+<script src="{{base}}assets/theme.js"></script>
+<script src="{{base}}assets/hero-3d.js"></script>
+<script src="{{base}}assets/sol.js"></script>
+<script src="{{base}}assets/cases.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+{
+  "_readme": "Copy for /integrations/. List only sources Midas actually reads today: the homepage list plus Business Central (live in the app). Logos: Simple Icons (brand colours) or the official file from the app; items without a verified logo keep a monogram. Rebuild with `node build/integrations.mjs`.",
+  "seoTitle": "Integrations: Midas",
+  "seoDescription": "FiBr reads the systems your financial data already lives in: ERPs and accounting software, Excel, your finance inbox, WhatsApp, bank feeds, Stripe and Shopify.",
+  "kicker": "Integrations",
+  "title": "Works with *everything you already use.*",
+  "sub": "ERPs, spreadsheets, mailboxes and messages. FiBr reads them all, read-only, and brings every transaction into one view.",
+  "cta": "Book a demo",
+  "core": "FiBr",
+  "allLabel": "All",
+  "searchLabel": "Search integrations",
+  "searchPlaceholder": "Search",
+  "emptyText": "Nothing by that name yet. Bring it to the walkthrough.",
+  "groups": [
+    {
+      "id": "erp",
+      "label": "ERP & accounting"
+    },
+    {
+      "id": "files",
+      "label": "Spreadsheets"
+    },
+    {
+      "id": "mail",
+      "label": "Mailboxes"
+    },
+    {
+      "id": "chat",
+      "label": "Messaging"
+    },
+    {
+      "id": "bank",
+      "label": "Banks"
+    },
+    {
+      "id": "pay",
+      "label": "Payments & commerce"
+    }
+  ],
+  "items": [
+    {
+      "name": "NetSuite",
+      "mono": "Ns",
+      "group": "erp",
+      "groupLabel": "ERP & accounting",
+      "text": "Ledger, invoices and bills, read across every subsidiary.",
+      "logo": "assets/logos/oracle.svg"
+    },
+    {
+      "name": "Business Central",
+      "mono": "Bc",
+      "group": "erp",
+      "groupLabel": "ERP & accounting",
+      "text": "Ledger, customers, vendors and inventory, entity by entity."
+    },
+    {
+      "name": "QuickBooks Online",
+      "mono": "Qb",
+      "group": "erp",
+      "groupLabel": "ERP & accounting",
+      "text": "Ledger, invoices and bills, read without changing a thing.",
+      "logo": "assets/logos/quickbooks.svg"
+    },
+    {
+      "name": "Xero",
+      "mono": "Xe",
+      "group": "erp",
+      "groupLabel": "ERP & accounting",
+      "text": "Ledger, bank lines and contacts, captured as they change.",
+      "logo": "assets/logos/xero.svg"
+    },
+    {
+      "name": "Zoho Books",
+      "mono": "Zb",
+      "group": "erp",
+      "groupLabel": "ERP & accounting",
+      "text": "Invoices, bills and the ledger, captured as they change.",
+      "logo": "assets/logos/zoho-books.svg"
+    },
+    {
+      "name": "Tally",
+      "mono": "Ta",
+      "group": "erp",
+      "groupLabel": "ERP & accounting",
+      "text": "Vouchers and ledgers, read straight from your books."
+    },
+    {
+      "name": "Excel",
+      "mono": "Xl",
+      "group": "files",
+      "groupLabel": "Spreadsheets",
+      "text": "Schedules, trackers and exports, read as they are."
+    },
+    {
+      "name": "Finance inbox",
+      "mono": "@",
+      "group": "mail",
+      "groupLabel": "Mailboxes",
+      "text": "Invoices, receipts and remittance advice, read from email.",
+      "logo": "assets/logos/inbox.svg"
+    },
+    {
+      "name": "WhatsApp",
+      "mono": "Wa",
+      "group": "chat",
+      "groupLabel": "Messaging",
+      "text": "Supplier invoices and receipts sent on WhatsApp, captured.",
+      "logo": "assets/logos/whatsapp.svg"
+    },
+    {
+      "name": "Bank feeds",
+      "mono": "Bk",
+      "group": "bank",
+      "groupLabel": "Banks",
+      "text": "Every bank line, matched against the ledger.",
+      "logo": "assets/logos/bank.svg"
+    },
+    {
+      "name": "Stripe",
+      "mono": "St",
+      "group": "pay",
+      "groupLabel": "Payments & commerce",
+      "text": "Payments, payouts, fees and refunds, matched to the bank.",
+      "logo": "assets/logos/stripe.svg"
+    },
+    {
+      "name": "Shopify",
+      "mono": "Sh",
+      "group": "pay",
+      "groupLabel": "Payments & commerce",
+      "text": "Orders, payouts and refunds, matched to the bank.",
+      "logo": "assets/logos/shopify.svg"
+    }
+  ],
+  "stepsTitle": "Connected in *three steps.*",
+  "steps": [
+    {
+      "title": "Connect",
+      "text": "Grant read-only access. FiBr never writes to your systems and cannot move money."
+    },
+    {
+      "title": "Capture",
+      "text": "Teammates pick up every transaction, invoice and receipt as it happens."
+    },
+    {
+      "title": "Check",
+      "text": "Everything is reconciled and traced to source, and a person signs off before anything posts."
+    }
+  ],
+  "closeTitle": "Run something else? *Tell us.*",
+  "closeSub": "If your financial data lives somewhere we haven't listed, bring it to the walkthrough.",
+  "home": {
+    "link": "See all integrations"
+  },
+  "trademarks": "Product names and logos are trademarks of their respective owners."
+}
