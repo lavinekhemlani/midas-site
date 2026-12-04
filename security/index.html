@@ -1,59 +1,107 @@
 <!doctype html>
+<!-- GENERATED from templates/security.html + content/*.json by build/render.mjs. Edit those, not this file. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Midas security overview: read-only access, audit trail, human approval</title>
-<meta name="description" content="How Midas handles your financial data: read-only connections, encryption, per-person permissions, a full audit trail and human approval on postings and filings.">
+<title>Security and data privacy · Midas</title>
+<meta name="description" content="We don&#39;t touch your data. FiBr has read-only access, never writes back to your accounting system, a person approves every action, and calculations run in code.">
 <link rel="canonical" href="https://midascfo.com/security/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Midas">
-<meta property="og:title" content="Midas security overview">
-<meta property="og:description" content="Read-only connections, encryption, per-person permissions, a full audit trail and human approval on postings and filings.">
-<meta property="og:url" content="https://midascfo.com/security/">
-<meta property="og:image" content="https://midascfo.com/assets/og-four-roles.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Midas">
+<meta property="og:title" content="Security and data privacy · Midas"><meta property="og:description" content="We don&#39;t touch your data. FiBr has read-only access, never writes back to your accounting system, a person approves every action, and calculations run in code.">
+<meta property="og:url" content="https://midascfo.com/security/"><meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var q=/[?&]theme=(dark|light)/.exec(location.search);if(q?q[1]==="dark":localStorage.getItem("midasTheme")==="dark")document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
+<link rel="icon" href="/cfo-preview/img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/midas.css">
+<link rel="stylesheet" href="/assets/site.css">
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
-<nav class="top" aria-label="Main"><div class="wrap nav">
-  <a href="/"><img src="/cfo-preview/img/logo.svg" alt="Midas home"></a>
-  <div class="links"><a href="/#product">Product</a><a href="/retail/">Retail groups</a><a href="/groups/">Family groups</a><a href="/#who">Who it's for</a><a href="/from-tally/">From Tally</a><a href="/vs-power-bi/">vs Power BI</a><a href="/benchmark/">Benchmark</a><a href="/#pricing">Pricing</a></div>
-  <a class="btn btn-orange" href="/#demo" data-track="cta_book_demo" data-loc="security-nav">Book a demo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="ic-past" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="ic-present" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+  <symbol id="ic-future" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="ic-ask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.8c0 1.7-2.4 2.2-2.4 3.7"/><path d="M12 16.5h.01"/></symbol>
+  <symbol id="ic-read" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="ic-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="ic-log" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="ic-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="ic-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></symbol>
+  <symbol id="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
+  <a class="brand" href="/"><img src="/cfo-preview/img/logo.svg" alt="Midas" width="120" height="30"></a>
+  <button class="navtog" type="button" aria-expanded="false" aria-controls="navmenu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="navmenu" id="navmenu">
+    <ul class="menu"><li class="dd">
+      <button class="ddbtn" type="button" aria-expanded="false">Product</button>
+      <div class="ddpanel"><a href="/product/"><b>FiBr</b><span>Your financial brain</span></a><a href="/product/#recorder"><b>recorder</b><span>Captures every transaction</span></a><a href="/product/#forecaster"><b>forecaster</b><span>Projects cash and P&amp;L</span></a><a href="/product/#analyst"><b>analyst</b><span>Answers in plain English</span></a><a href="/product/#auditor"><b>auditor</b><span>Checks every number</span></a></div>
+    </li><li class="dd">
+      <button class="ddbtn" type="button" aria-expanded="false">Customers</button>
+      <div class="ddpanel"><a href="/customers/#stallion"><b>Stallion</b><span>All four agents, deployed first</span></a><a href="/customers/"><b>All customer stories</b><span>Case studies</span></a></div>
+    </li><li class="dd">
+      <button class="ddbtn" type="button" aria-expanded="false">Resources</button>
+      <div class="ddpanel"><a href="/resources/"><b>Blog and guides</b><span>Coming soon</span></a><a href="/security/"><b>Security and data privacy</b><span>We don&#39;t touch your data</span></a></div>
+    </li></ul>
+    <button class="themetog" id="themeTog" type="button" aria-pressed="false" aria-label="Dark theme"><svg class="moon" aria-hidden="true"><use href="#ic-moon"/></svg><svg class="sun" aria-hidden="true"><use href="#ic-sun"/></svg></button>
+    <a class="btn btn-cta" href="/#demo" data-track="cta_book_demo" data-loc="nav">Book a demo</a>
+  </div>
 </div></nav>
 
+
 <main id="main">
-<header class="hero"><div class="wrap">
-  <span class="pill">Security overview</span>
-  <h1 class="serif">Your numbers stay <span class="gold">yours.</span></h1>
-  <p class="sub">Midas reads your financial data to do the work. It cannot move money, and people approve anything that gets posted or filed.</p>
+<header class="phero"><div class="wrap">
+  <span class="kicker">Security and data privacy</span>
+  <h1 class="serif">We don&#39;t touch <span class="gold">your data.</span></h1>
+  <p class="pline"><span class="todo">TODO: Your financial data, not ___ (finish this line)</span></p>
+  <p class="lede">FiBr reads your data. It never writes back to your accounting system, a person approves every action it proposes, and every calculation runs in code.</p>
 </div></header>
 
-<section style="padding-top:30px"><div class="wrap">
-  <div class="grid g2">
-    <div class="card"><div class="ic" aria-hidden="true">🔒</div><h2 style="font-size:22px;margin:0 0 8px">Access model</h2><p>Connections to your banks, accounting system, ERP and POS are read-only. Midas cannot make payments or move money.</p></div>
-    <div class="card"><div class="ic" aria-hidden="true">🛡️</div><h2 style="font-size:22px;margin:0 0 8px">Encryption</h2><p>Data is encrypted in transit and at rest.</p></div>
-            <div class="card"><div class="ic" aria-hidden="true">🧾</div><h2 style="font-size:22px;margin:0 0 8px">Audit trail</h2><p>Every change is logged with who or what made it and when. Every figure links back to the invoice, bank line or entry behind it.</p></div>
-    <div class="card"><div class="ic" aria-hidden="true">✅</div><h2 style="font-size:22px;margin:0 0 8px">Human-in-the-loop controls</h2><p>Midas prepares the work. A person approves every posting and filing, and each team member only sees what their permissions allow.</p></div>
-        <div class="card"><div class="ic" aria-hidden="true">✉️</div><h2 style="font-size:22px;margin:0 0 8px">Security contact</h2><p>For hosting, data residency and our data-handling policy, ask us on a call and we will walk your IT team through it. <a href="/#demo" style="color:var(--orange-ink);font-weight:600;text-decoration:underline">Get in touch →</a></p></div>
-  </div>
+<section class="psec" style="padding-top:20px" aria-label="Security and data privacy"><div class="wrap">
+  <div class="pcards"><article class="pcard2">
+    <svg aria-hidden="true"><use href="#ic-read"/></svg>
+    <h2>Read-only access</h2>
+    <p>FiBr connects with read-only access. It never writes back to your accounting system, your ERP or your bank.</p>
+  </article><article class="pcard2">
+    <svg aria-hidden="true"><use href="#ic-user"/></svg>
+    <h2>A person approves every action</h2>
+    <p>Nothing happens on its own. Every action FiBr proposes waits for someone on your team to approve it.</p>
+  </article><article class="pcard2">
+    <svg aria-hidden="true"><use href="#ic-code"/></svg>
+    <h2>Calculations run in code</h2>
+    <p>Numbers are calculated by code, not generated by a language model, so the same inputs always give the same answer.</p>
+  </article></div>
 </div></section>
 
-<section style="padding-top:20px"><div class="wrap"><div class="final">
-  <span class="eyebrow">See it on your own data</span>
-  <h2 class="serif">Start read-only. <span class="gold">Walk away if it doesn't prove itself.</span></h2>
-  <div class="cta-row" style="margin-top:22px"><a class="btn btn-dark" href="/?intent=pilot#demo" data-intent="pilot" data-loc="security-closing">Discuss a pilot →</a></div>
+<section class="psec" aria-labelledby="detailsH"><div class="wrap">
+  <h2 class="serif h2" id="detailsH" style="text-align:center">The details</h2>
+  <div class="dlist"><div><h3>Encryption</h3><p><span class="todo">TODO: confirm encryption in transit (TLS version) and at rest (algorithm and key management) before publishing</span></p></div><div><h3>Access controls</h3><p><span class="todo">TODO: confirm SSO or SAML, multi-factor authentication, role-based permissions, and how access by Midas staff is controlled and logged</span></p></div><div><h3>Data residency</h3><p><span class="todo">TODO: confirm where data is stored and processed (cloud provider and regions) and whether customers can choose</span></p></div><div><h3>Compliance</h3><p><span class="todo">TODO: confirm current status (for example SOC 2 or ISO 27001). Don&#39;t name a certification until it&#39;s in hand</span></p></div><div><h3>Model training</h3><p><span class="todo">TODO: confirm whether customer data is ever used to train models, and say so plainly</span></p></div><div><h3>Audit trail</h3><p>Every action FiBr takes is recorded, with who approved it and when.</p></div></div>
+</div></section>
+
+<section class="psec"><div class="wrap"><div class="cta-band">
+  <h2 class="serif">Questions from your IT team?</h2>
+  <p><span class="todo">TODO: security contact email</span></p>
+  <div class="cta-row"><a class="btn btn-cta" href="/#demo" data-track="cta_book_demo" data-loc="security-cta">Book a security call</a></div>
 </div></div></section>
 </main>
 
 <footer><div class="wrap foot">
-  <div><img src="/cfo-preview/img/logo.svg" alt="Midas" style="height:26px"><p style="margin:10px 0 0">Finance infrastructure for the business revolution.</p></div>
-  <div><a href="/">Home</a><a href="/retail/">Retail</a><a href="/groups/">Family groups</a><a href="/benchmark/">Benchmark</a><a href="/#pricing">Pricing</a><a href="/security/">Security</a><a href="/tech/privacy/">Privacy</a><a href="/tech/terms/">Terms</a></div>
+  <div><img src="/cfo-preview/img/logo.svg" alt="Midas" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">Financial infrastructure for the agentic era.</p></div>
+  <div><a href="/product/">Product</a><a href="/customers/">Customers</a><a href="/resources/">Resources</a><a href="/security/">Security</a><a href="/tech/privacy/">Privacy</a><a href="/tech/terms/">Terms</a></div>
   <div>© 2026 Midas</div>
 </div></footer>
+
 <script src="/assets/midas.js"></script>
+<script src="/assets/site.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- GENERATED from templates/product.html + content/*.json by build/render.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{attr product.seoTitle}}</title>
+<meta name="description" content="{{attr product.seoDescription}}">
+<link rel="canonical" href="https://midascfo.com/product/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Midas">
+<meta property="og:title" content="{{attr product.seoTitle}}"><meta property="og:description" content="{{attr product.seoDescription}}">
+<meta property="og:url" content="https://midascfo.com/product/"><meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<meta name="twitter:card" content="summary_large_image">
+{{> headcommon}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
+{{> icons}}
+{{> nav}}
+
+<main id="main">
+<header class="phero"><div class="wrap">
+  <span class="kicker">{{product.eyebrow}}</span>
+  <h1 class="serif">{{product.title}}</h1>
+  <p class="lede">{{product.sub}}</p>
+  <div class="cta-row"><a class="btn btn-cta" href="/#demo" data-track="cta_book_demo" data-loc="product-hero">{{site.cta}}</a></div>
+</div></header>
+
+<section class="psec center" aria-labelledby="sitsH"><div class="wrap">
+  <h2 class="serif h2" id="sitsH">{{product.layerTitle}}</h2>
+  <p class="lede">{{product.layerText}}</p>
+  <div class="sitsbox" aria-hidden="true">
+    <div class="sits-top"><b>{{stack.layer}}</b><div class="sits-row">{{#each agents.items}}<span>{{name}}</span>{{/each}}</div></div>
+    <div class="sits-arrow"></div>
+    <div class="sits-base"><div class="sits-row">{{#each stack.tools}}<span>{{name}}</span>{{/each}}</div></div>
+  </div>
+</div></section>
+
+<section class="psec" aria-labelledby="agentsH"><div class="wrap">
+  <h2 class="serif h2" id="agentsH" style="text-align:center">{{product.agentsTitle}}</h2>
+  {{#each agents.items}}<article class="arow" id="{{attr id}}" aria-labelledby="{{attr id}}H">
+    <div>
+      <span class="kicker">{{role}}</span>
+      <h2 class="serif" id="{{attr id}}H">{{name}}</h2>
+      <p>{{text}}</p>
+      <ul>{{#each points}}<li>{{this}}</li>{{/each}}</ul>
+    </div>
+    <div class="aglyph" aria-hidden="true"><svg><use href="#ic-{{attr icon}}"/></svg></div>
+  </article>{{/each}}
+</div></section>
+
+<section class="psec center" aria-labelledby="viewH"><div class="wrap">
+  <h2 class="serif h2" id="viewH">{{product.viewTitle}}</h2>
+  <p class="lede">{{product.viewText}}</p>
+  <ul class="vchips">{{#each product.view}}<li>{{this}}</li>{{/each}}</ul>
+</div></section>
+
+<section class="psec"><div class="wrap"><div class="cta-band">
+  <h2 class="serif">{{product.ctaTitle}}</h2>
+  <div class="cta-row"><a class="btn btn-cta" href="/#demo" data-track="cta_book_demo" data-loc="product-cta">{{site.cta}}</a><a class="textlink" href="/security/">{{product.ctaSecurity}}</a></div>
+</div></div></section>
+</main>
+
+{{> footer}}
+{{> scripts}}
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- GENERATED from templates/resources.html + content/*.json by build/render.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{attr resources.seoTitle}}</title>
+<meta name="description" content="{{attr resources.seoDescription}}">
+<link rel="canonical" href="https://midascfo.com/resources/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Midas">
+<meta property="og:title" content="{{attr resources.seoTitle}}"><meta property="og:description" content="{{attr resources.seoDescription}}">
+<meta property="og:url" content="https://midascfo.com/resources/"><meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<meta name="twitter:card" content="summary_large_image">
+{{> headcommon}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
+{{> icons}}
+{{> nav}}
+
+<main id="main">
+<header class="phero"><div class="wrap">
+  <span class="kicker">{{resources.eyebrow}}</span>
+  <h1 class="serif">{{resources.title}}</h1>
+  <p class="lede">{{resources.sub}}</p>
+</div></header>
+
+<section class="psec" style="padding-top:20px"><div class="wrap">
+  <div class="rcards">{{#each resources.cards}}{{#if href}}<a class="rcard" href="{{attr href}}">{{/if}}{{#if soon}}<div class="rcard">{{/if}}
+    <span class="kicker">{{tag}}</span>
+    <h2>{{title}}</h2>
+    <p>{{text}}</p>
+    {{#if href}}<span class="go">{{resources.read}} →</span></a>{{/if}}{{#if soon}}<span class="go">{{resources.soon}}</span></div>{{/if}}
+  {{/each}}</div>
+</div></section>
+</main>
+
+{{> footer}}
+{{> scripts}}
+</body>
+</html>

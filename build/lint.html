@@ -5,7 +5,7 @@
 <pre id="out">PENDING</pre>
 <script type="module">
 const q = new URLSearchParams(location.search).get('pages');
-const PAGES = q ? q.split(',') : ['/', '/retail/', '/groups/', '/vs-power-bi/', '/from-tally/', '/security/', '/benchmark/'];
+const PAGES = q ? q.split(',') : ['/', '/product/', '/customers/', '/resources/', '/security/', '/retail/', '/groups/', '/vs-power-bi/', '/from-tally/', '/benchmark/'];
 const problems = [];
 const add = (page, msg) => problems.push(page + ': ' + msg);
 const name = el => (el.getAttribute('aria-label') || el.textContent || el.getAttribute('title') || (el.querySelector('img[alt]') || {}).alt || '').trim();

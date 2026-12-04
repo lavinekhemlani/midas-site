@@ -1,20 +1,16 @@
 <!doctype html>
-<!-- Used by build/build.ps1: runs build/render.mjs in headless Chrome and prints the result as base64. -->
+<!-- Used by build/build.ps1: runs build/render.mjs in headless Chrome and prints every page as "path<TAB>base64" lines. -->
 <meta charset="utf-8">
 <title>Midas build</title>
 <pre id="out">PENDING</pre>
 <script type="module">
-import { render } from './render.mjs';
+import { renderAll } from './render.mjs';
 const out = document.getElementById('out');
+const read = p => fetch('../' + p).then(r => { if (!r.ok) throw new Error('cannot read ' + p); return r.text(); });
+const b64 = s => { const bytes = new TextEncoder().encode(s); let bin = ''; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(bin); };
 try {
-  const [tpl, content] = await Promise.all([
-    fetch('../index.template.html').then(r => r.text()),
-    fetch('../content/home.json').then(r => r.text()).then(t => { try { return JSON.parse(t); } catch (e) { throw new Error('content/home.json is not valid JSON: ' + e.message); } })
-  ]);
-  const bytes = new TextEncoder().encode(render(tpl, content));
-  let bin = '';
-  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
-  out.textContent = 'OK:' + btoa(bin);
+  const pages = await renderAll(read);
+  out.textContent = 'OK\n' + Object.entries(pages).map(([p, html]) => p + '\t' + b64(html)).join('\n');
 } catch (e) {
   out.textContent = 'ERROR:' + e.message;
 }
