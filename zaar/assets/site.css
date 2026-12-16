@@ -539,3 +539,4 @@ html,body{overflow-x:hidden}
 
 .page-hero{padding:clamp(110px,11vw,150px) 0 clamp(24px,3vw,40px)}.page-hero h1{font-size:clamp(40px,5.2vw,80px);margin-top:16px}.page-hero .rule{margin-top:24px}.page-hero + section.paper{padding-top:24px!important}
 .team.bw .ph img,.team.bw .ph img:hover{filter:grayscale(1) contrast(1.05)}
+.page-hero + section.paper .cases,.page-hero + section.paper .tiles{margin-top:8px}
