@@ -533,3 +533,6 @@ html,body{overflow-x:hidden}
 .crewpics img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:1000px){.gallery{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.crewpics{grid-template-columns:1fr}}
+.cases .case video,.tile video{width:100%;height:100%;object-fit:cover;display:block}
+.tile video{filter:brightness(.72)}
+.cases.reel .case .img{aspect-ratio:4/5}
