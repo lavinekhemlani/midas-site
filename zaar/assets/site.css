@@ -536,3 +536,6 @@ html,body{overflow-x:hidden}
 .cases .case video,.tile video{width:100%;height:100%;object-fit:cover;display:block}
 .tile video{filter:brightness(.72)}
 .cases.reel .case .img{aspect-ratio:4/5}
+
+.page-hero{padding:clamp(110px,11vw,150px) 0 clamp(24px,3vw,40px)}.page-hero h1{font-size:clamp(40px,5.2vw,80px);margin-top:16px}.page-hero .rule{margin-top:24px}.page-hero + section.paper{padding-top:24px!important}
+.team.bw .ph img,.team.bw .ph img:hover{filter:grayscale(1) contrast(1.05)}
