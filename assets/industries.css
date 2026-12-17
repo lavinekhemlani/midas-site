@@ -28,13 +28,14 @@ html[data-theme="light"] .in-dark{--i-bg:#0A0A0A;--i-su:#111;--i-fg:#FFF;--i-mu:
 
 /* dark image surfaces: a photo (desaturated, overlaid) or a fine line pattern until there is one */
 .in-img{position:relative;overflow:hidden;isolation:isolate;background:#0A0A0A;color:#FFF}
-.in-img>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:grayscale(1) brightness(.7) contrast(1.05)}
+.in-img>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;object-position:60% 40%;filter:grayscale(1) brightness(.7) contrast(1.05)}
 .in-img:before{content:"";position:absolute;inset:0;z-index:-1;--l:rgba(255,255,255,.085);background-image:linear-gradient(var(--l) 1px,transparent 1px),linear-gradient(90deg,var(--l) 1px,transparent 1px);background-size:64px 64px}
 .in-img[data-pat="ecommerce"]:before{background-image:linear-gradient(90deg,var(--l) 1px,transparent 1px);background-size:24px 24px}
 .in-img[data-pat="hospitality"]:before,.in-img[data-pat="trading-enterprise"]:before{background-image:linear-gradient(var(--l) 1px,transparent 1px);background-size:24px 24px}
 .in-img[data-pat="logistics"]:before{background-image:repeating-linear-gradient(135deg,var(--l) 0 1px,transparent 1px 22px)}
 .in-img[data-pat="manufacturing"]:before,.in-img[data-pat="multi-entity-group"]:before{background-size:32px 32px}
-.in-img:has(>img):before{background:rgba(10,10,10,.6)}
+.in-img:has(>img):before{background:rgba(10,10,10,.62)}
+.ind .in-img:has(>img) .in-eye{color:#D6D6D6}.in-img:has(>img) .isw-body p{color:#E0E0E0}
 
 /* tabs: panels share one cell and crossfade */
 .in-stack{display:grid}

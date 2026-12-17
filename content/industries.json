@@ -6,7 +6,7 @@
     "tabsLabel": "Choose an industry",
     "explore": "Explore more",
     "items": [
-      { "id": "retail", "name": "Retail", "title": "Every store. Every brand. One set of books.", "tagline": "Takings, suppliers and stock across the whole group, reconciled into one live view.", "href": "industries/retail/", "photo": "", "first": true },
+      { "id": "retail", "name": "Retail", "title": "Every store. Every brand. One set of books.", "tagline": "Takings, suppliers and stock across the whole group, reconciled into one live view.", "href": "industries/retail/", "photo": "assets/industries/retail-hero.jpg", "first": true },
       { "id": "ecommerce", "name": "Ecommerce", "title": "Every order, every payout, reconciled.", "tagline": "Shopify, Stripe and the bank in one clean view.", "href": "solutions/ecommerce/", "photo": "" },
       { "id": "hospitality", "name": "Hospitality", "title": "Every outlet, one clear view.", "tagline": "Outlets, suppliers and card takings in one set of books.", "href": "solutions/hospitality/", "photo": "" },
       { "id": "logistics", "name": "Logistics", "title": "Track money like you track freight.", "tagline": "Carriers, fuel and customers, reconciled as they move.", "href": "solutions/logistics/", "photo": "" },
@@ -21,7 +21,8 @@
     "sub": "Where a retail group's hardest finance work turns into live numbers across every brand, store and country, end to end.",
     "cta": "Book a demo",
     "cta2": "See the workflows",
-    "heroPhoto": "",
+    "_photoCredit": "retail-hero.jpg: Hannah Morgan, Unsplash, CC0 (commons.wikimedia.org, Women's clothes store (Unsplash))",
+    "heroPhoto": "assets/industries/retail-hero.jpg",
     "ctaPhoto": "",
     "tilesTitle": "Works with what you already run",
     "tiles": ["NetSuite", "Business Central", "Excel", "Shopify", "Stripe", "Bank feeds", "WhatsApp", "Finance inbox"],
