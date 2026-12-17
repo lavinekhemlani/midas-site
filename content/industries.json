@@ -1,5 +1,5 @@
 {
-  "_readme": "Copy for the homepage industry switcher and /industries/retail/. Claims stay within what the site already says: no invented customers, logos or figures. Story cards come from content/cases.json. Photos: put a path such as assets/industries/store.jpg in any photo field (switcher items, heroPhoto, stories, ctaPhoto); it is desaturated and darkened automatically. Empty shows a fine line pattern. Rebuild with `node build/render.mjs && node build/industries.mjs`.",
+  "_readme": "Copy for the homepage industry switcher and /industries/retail/. Claims stay within what the site already says: no invented customers, logos or figures. Story cards come from content/cases.json. Photos: put a path such as assets/industries/store.jpg in any photo field (switcher items); the homepage switcher shows it desaturated; empty shows a fine line pattern. Rebuild with `node build/render.mjs && node build/industries.mjs`.",
   "switcher": {
     "kicker": "Industries",
     "title": "Built for your industry.",
@@ -15,53 +15,59 @@
   },
   "retail": {
     "seoTitle": "FiBr for multi-brand retail groups: Midas",
-    "seoDescription": "FiBr, your financial brain, brings every store, brand and entity into one live set of books, on top of the ERP and POS systems you already run.",
-    "kicker": "Every store. Every brand. One set of books.",
+    "seoDescription": "FiBr, your financial brain, brings every store, brand and entity into one live set of books, on top of the systems retail groups already run.",
     "title": "Retail",
     "sub": "Where a retail group's hardest finance work turns into live numbers across every brand, store and country, end to end.",
-    "cta": "Book a demo",
-    "cta2": "See the workflows",
-    "_photoCredit": "retail-hero.jpg: Hannah Morgan, Unsplash, CC0 (commons.wikimedia.org, Women's clothes store (Unsplash))",
+    "_photoCredit": "retail-hero.jpg: Hannah Morgan, Unsplash, CC0 (commons.wikimedia.org, Women's clothes store (Unsplash)). The story and why images are original 3D renders made for Midas.",
     "heroPhoto": "assets/industries/retail-hero.jpg",
-    "ctaPhoto": "",
-    "tilesTitle": "Works with what you already run",
-    "tiles": ["NetSuite", "Business Central", "Excel", "Shopify", "Stripe", "Bank feeds", "WhatsApp", "Finance inbox"],
-    "tilesNote": "Running an enterprise ERP or POS? Tell us which, and we will confirm the connector.",
-    "storiesTitle": "Already at work where finance is hardest.",
+    "cta": "Book a demo",
+    "tilesTitle": "Connects read-only to the systems retail groups already run",
+    "tiles": [
+      { "name": "Oracle ERP Cloud", "logo": "assets/logos/oracle.svg" },
+      { "name": "Microsoft Dynamics 365" },
+      { "name": "SAP", "wordmark": "assets/logos/sap.svg" },
+      { "name": "NetSuite" }
+    ],
+    "storiesTitle": "Customer stories",
     "stories": [
-      { "slug": "multi-entity-group", "photo": "" },
-      { "slug": "ecommerce", "photo": "" },
-      { "slug": "trading-enterprise", "photo": "" }
+      { "slug": "multi-entity-group", "tag": "Retail & Multi-entity", "image": "story-group.jpg" },
+      { "slug": "ecommerce", "tag": "Ecommerce", "image": "story-ecommerce.jpg" },
+      { "slug": "trading-enterprise", "tag": "Trading", "image": "story-trading.jpg" }
     ],
-    "storiesLink": "Read",
     "storiesNote": "Client names are withheld.",
-    "outcomesTitle": "What changes for your finance team.",
-    "outcomes": [
-      { "title": "See the group any day", "text": "Every store, brand and entity in one P&L, with intercompany eliminated. No waiting for the slowest set of books." },
-      { "title": "Find margin leaks sooner", "text": "Markdowns, freight and shrinkage show up store by store while there is still time to act." },
-      { "title": "Trust every number", "text": "Each figure opens to the sale, invoice or bank line behind it, so reviews are about decisions." }
+    "pillarsTitle": "Transform retail finance with AI",
+    "pillars": [
+      { "title": "One connected ledger", "text": "Every store, brand, JV and country entity in one group P&L, with intercompany and FX handled automatically." },
+      { "title": "Margin protection", "text": "Markdowns, freight, rent and shrinkage show up store by store while there is still time to act." },
+      { "title": "Cash confidence", "text": "Forecast cash by brand and country across store openings, rent cycles, royalties and seasonal stock." }
     ],
-    "flowTitle": "From the till to the board pack.",
-    "flowSub": "Six jobs your team does by hand today. FiBr prepares each one, and a person approves it.",
-    "flowLabel": "Retail finance workflows",
-    "tableHeads": { "a": "Record", "b": "Matched to", "s": "Status" },
+    "flowTitle": "Connect every step of retail finance",
+    "live": "Live",
     "illustrative": "Illustrative",
     "flow": [
-      { "id": "sales", "first": true, "title": "Match sales to the bank", "text": "Takings, card settlements and refunds, tied out for every store.", "panel": "Store takings", "by": "Reconciler",
-        "rows": [ { "a": "Card settlement", "b": "Bank credit", "s": "Matched", "ok": true }, { "a": "Cash deposit", "b": "Bank credit", "s": "Matched", "ok": true }, { "a": "Online payout", "b": "Orders less fees", "s": "Matched", "ok": true }, { "a": "Customer refund", "b": "No match yet", "s": "Needs you", "flag": true } ] },
-      { "id": "margin", "title": "Rank stores and brands by margin", "text": "One league table across the group, with the reason behind each move.", "panel": "Margin by store", "by": "Analyst",
-        "bars": [ { "n": "Mall flagship", "w": "92%" }, { "n": "High street", "w": "78%" }, { "n": "Online", "w": "70%" }, { "n": "Airport", "w": "55%" }, { "n": "Outlet", "w": "34%", "low": true } ] },
-      { "id": "suppliers", "title": "Track suppliers and rebates", "text": "What you owe, when it is due, and the rebates nobody has claimed yet.", "panel": "Supplier tracker", "by": "Recorder",
-        "rows": [ { "a": "Invoice by email", "b": "Purchase order", "s": "Ready to approve", "ok": true }, { "a": "Invoice on WhatsApp", "b": "Purchase order", "s": "Ready to approve", "ok": true }, { "a": "Volume rebate", "b": "Earned", "s": "Not claimed", "flag": true }, { "a": "Credit note", "b": "Supplier statement", "s": "Matched", "ok": true } ] },
-      { "id": "group", "title": "Consolidate every entity", "text": "Countries, currencies and intercompany stock transfers, in one group view.", "panel": "Group consolidation", "by": "Reconciler",
-        "rows": [ { "a": "Brand entities", "b": "Group ledger", "s": "Mapped", "ok": true }, { "a": "Country entities", "b": "Reporting currency", "s": "Mapped", "ok": true }, { "a": "Stock transfers", "b": "Intercompany", "s": "Eliminated", "ok": true }, { "a": "Shared costs", "b": "Intercompany", "s": "Needs you", "flag": true } ] },
-      { "id": "cash", "title": "Forecast cash by entity", "text": "A rolling view across every bank, built on reconciled numbers.", "panel": "Cash forecast", "by": "Forecaster", "spark": true, "actual": "Actual", "forecast": "Forecast" },
-      { "id": "qa", "title": "Finance Q&A", "text": "Ask FiBr any question in plain English, and open the records behind the answer.", "panel": "Finance Q&A", "by": "Analyst",
-        "qa": { "q": "Why is the outlet store behind?", "a": "Deeper markdowns this month.", "label": "Sources", "sources": [ { "n": "Store ledger", "s": "Traced" }, { "n": "Markdown journal", "s": "Traced" }, { "n": "POS takings", "s": "Traced" } ] } }
+      { "id": "reconciliation", "first": true, "title": "Store & Payment Reconciliation", "text": "Takings, card settlements, refunds and online payouts tied out for every store.", "panel": "Store takings", "by": "Reconciler", "chips": ["All stores", "This week"],
+        "heads": { "a": "Record", "b": "Matched to", "s": "Status" },
+        "rows": [ { "a": "Card settlement", "b": "Bank credit", "s": "Matched" }, { "a": "Cash deposit", "b": "Bank credit", "s": "Matched" }, { "a": "Online payout", "b": "Orders less fees", "s": "Matched" }, { "a": "Marketplace payout", "b": "Orders less commission", "s": "Matched" }, { "a": "Customer refund", "b": "No match yet", "s": "Needs you", "flag": true } ] },
+      { "id": "margin", "title": "Brand & Store Margin", "text": "One league table across the group, with the reason behind each move.", "panel": "Margin league table", "by": "Analyst", "chips": ["All brands", "This month"],
+        "bars": [ { "n": "Mall flagship", "w": "92%", "why": "Full-price sell-through" }, { "n": "High street", "w": "78%", "why": "Better product mix" }, { "n": "Online", "w": "70%", "why": "Lower freight" }, { "n": "Airport", "w": "55%", "why": "Rent step-up" }, { "n": "Outlet", "w": "34%", "why": "Deeper markdowns", "low": true } ] },
+      { "id": "royalties", "title": "Royalties & Franchise Fees", "text": "Accruals to brand principals prepared every period and sent for approval.", "panel": "Royalty accruals", "by": "Recorder", "chips": ["All principals", "This period"],
+        "heads": { "a": "Agreement", "b": "Based on", "s": "Status" },
+        "rows": [ { "a": "Sales royalty", "b": "Net sales by store", "s": "Approved" }, { "a": "Franchise fee", "b": "Stores open", "s": "Approved" }, { "a": "Marketing fund", "b": "Net sales by brand", "s": "Approved" }, { "a": "Minimum guarantee", "b": "Sales to date", "s": "Awaiting approval", "flag": true }, { "a": "New store fee", "b": "Opening date", "s": "Awaiting approval", "flag": true } ] },
+      { "id": "consolidation", "title": "Multi-entity Consolidation", "text": "Countries, currencies, JVs and intercompany stock transfers in one group view.", "panel": "Group consolidation", "by": "Reconciler", "chips": ["All entities", "Group currency"],
+        "heads": { "a": "Layer", "b": "Treatment", "s": "Status" },
+        "rows": [ { "a": "Country entities", "b": "Translated to group currency", "s": "Done" }, { "a": "Brand entities", "b": "Mapped to group ledger", "s": "Done" }, { "a": "Joint ventures", "b": "Ownership share applied", "s": "Done" }, { "a": "Stock transfers", "b": "Intercompany eliminated", "s": "Done" }, { "a": "Shared costs", "b": "Allocation to review", "s": "Needs you", "flag": true } ] },
+      { "id": "cash", "title": "Cash Forecasting", "text": "A rolling 13-week view across every bank, built on reconciled numbers.", "panel": "13-week cash forecast", "by": "Forecaster", "chips": ["All banks", "13 weeks"], "chart": { "actual": "Actual", "forecast": "Forecast", "floor": "Minimum cash", "start": "Week 1", "end": "Week 13" } },
+      { "id": "qa", "title": "Finance Q&A", "text": "Ask FiBr in plain English and open the records behind the answer.", "panel": "Finance Q&A", "by": "Analyst", "chips": ["Ask FiBr"],
+        "qa": { "q": "Why is the outlet store behind?", "a": "Deeper markdowns this month, on older stock.", "label": "Records behind this answer", "sources": [ { "n": "Store ledger", "s": "Open" }, { "n": "Markdown journal", "s": "Open" }, { "n": "Stock ageing report", "s": "Open" } ] } }
     ],
-    "statement": "Your stores move every hour. Your books should keep up.",
-    "ctaTitle": "Prove it on three brands in 30 days.",
-    "ctaSub": "A walkthrough on your own stores, brands and entities.",
-    "ctaLink2": "See all case studies"
+    "whyTitle": "Why retail groups choose Midas",
+    "whyText": "We don't bolt a dashboard onto your ERP. We put a team of finance agents on top of it, with a person approving every posting.",
+    "why": [
+      { "title": "Agents, not dashboards", "text": "Reconciler, Recorder, Forecaster, Analyst and Auditor do the work. Reporting is the bonus layer.", "image": "why-agents.jpg" },
+      { "title": "Built on your ERP", "text": "Connects read-only to Oracle, Dynamics, SAP and more. No rip-and-replace, no disruption to stores.", "image": "why-platform.jpg" },
+      { "title": "Enterprise-grade by default", "text": "Read-only, can't move money, encrypted, every action logged, deployed in your own cloud.", "image": "why-shield.jpg" },
+      { "title": "A partner, not a vendor", "text": "A forward-deployed Midas engineer sets up the finance stack with your team, then hands it over.", "image": "why-partner.jpg" }
+    ],
+    "ctaTitle": "Prove it on three brands in 30 days."
   }
 }

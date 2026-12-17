@@ -17,67 +17,71 @@
 <script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('motion')}catch(e){}})(document.documentElement)</script>
 <script>(function(d){try{if(localStorage.getItem('midas-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{base}}assets/midas.css">
 <link rel="stylesheet" href="{{base}}assets/menu.css">
 <link rel="stylesheet" href="{{base}}assets/light.css">
 <link rel="stylesheet" href="{{base}}assets/industries.css">
+<link rel="stylesheet" href="{{base}}assets/retail.css">
 </head>
-<body class="ind-page">
+<body class="rt-page">
 <a class="skip" href="#main">Skip to content</a>
 <!--NAV-->
-<main id="main" class="ind">
-<header class="in-hero in-img in-dark" data-pat="retail">{{#if r.heroPhoto}}<img src="{{base}}{{attr r.heroPhoto}}" alt="" fetchpriority="high">{{/if}}<div class="wrap">
-  <div><p class="in-eye">{{r.kicker}}</p><h1>{{r.title}}</h1></div>
-  <div class="in-sub"><p>{{r.sub}}</p><div class="in-ctas"><a class="in-btn" href="{{base}}#demo" data-track="cta_book_demo" data-loc="retail-hero">{{r.cta}}<i aria-hidden="true">→</i></a><a class="in-btn in-line" href="#workflows">{{r.cta2}}</a></div></div>
+<main id="main" class="rt">
+<header class="rt-hero"><img src="{{base}}{{attr r.heroPhoto}}" alt="" fetchpriority="high" width="2000" height="1333"><div class="wrap">
+  <h1>{{r.title}}</h1>
+  <p>{{r.sub}}</p>
 </div></header>
 
-<section aria-labelledby="tilesH"><div class="wrap">
-  <h2 class="in-eye" id="tilesH">{{r.tilesTitle}}</h2>
-  <ul class="in-tiles in-dark">{{#each r.tiles}}<li>{{#if logo}}<img src="{{base}}{{attr logo}}" alt="" width="22" height="22">{{/if}}{{name}}</li>{{/each}}</ul>
-  <p class="in-note">{{r.tilesNote}}</p>
+<section class="rt-sys" aria-labelledby="syH"><div class="wrap">
+  <h2 id="syH">{{r.tilesTitle}}</h2>
+  <ul>{{#each r.tiles}}<li>{{#if wordmark}}<img class="wm" src="{{base}}{{attr wordmark}}" alt="{{attr name}}" width="64" height="64">{{/if}}{{#if logo}}<img src="{{base}}{{attr logo}}" alt="" width="26" height="26">{{/if}}<span{{#if wordmark}} class="vh" aria-hidden="true"{{/if}}>{{name}}</span></li>{{/each}}</ul>
 </div></section>
 
 <section aria-labelledby="stH"><div class="wrap">
-  <h2 class="in-h2 in-r" id="stH">{{r.storiesTitle}}</h2>
-  <ul class="in-stories">{{#each r.stories}}<li class="in-r"><a href="{{base}}case-studies/{{attr slug}}/">
-    <span class="in-ph in-img in-dark" data-pat="{{attr pat}}">{{#if photo}}<img src="{{base}}{{attr photo}}" alt="" loading="lazy">{{/if}}</span>
-    <span class="in-eye">{{name}}</span><h3>{{attr title}}</h3><span class="in-read">{{r.storiesLink}} <i aria-hidden="true">→</i></span></a></li>{{/each}}</ul>
-  <p class="in-note">{{r.storiesNote}}</p>
+  <h2 class="rt-h2" id="stH">{{r.storiesTitle}}</h2>
+  <ul class="rt-stories">{{#each r.stories}}<li class="rt-f"><a href="{{base}}case-studies/{{attr slug}}/">
+    <img src="{{base}}assets/industries/{{attr image}}" alt="" width="1600" height="900" loading="lazy">
+    <span class="rt-tag">{{tag}}</span>
+    <span class="rt-cap"><span class="rt-who">{{name}}{{#if stat}}<i aria-hidden="true"></i>{{stat.value}} {{stat.label}}{{/if}}</span><h3>{{attr title}}</h3></span></a></li>{{/each}}</ul>
+  <p class="rt-note">{{r.storiesNote}}</p>
 </div></section>
 
-<section aria-labelledby="ouH"><div class="wrap">
-  <h2 class="in-h2 in-r" id="ouH">{{r.outcomesTitle}}</h2>
-  <ol class="in-out">{{#each r.outcomes}}<li class="in-r"><span class="in-eye" aria-hidden="true">0{{@n}}</span><h3>{{title}}</h3><p>{{text}}</p></li>{{/each}}</ol>
+<section aria-labelledby="plH"><div class="wrap">
+  <h2 class="rt-h2 rt-c" id="plH">{{r.pillarsTitle}}</h2>
+  <ul class="rt-pillars">{{#each r.pillars}}<li class="rt-f"><h3>{{title}}</h3><p>{{text}}</p></li>{{/each}}</ul>
 </div></section>
 
 <section id="workflows" aria-labelledby="flH"><div class="wrap">
-  <div class="in-head in-r"><h2 class="in-h2" id="flH">{{r.flowTitle}}</h2><p>{{r.flowSub}}</p></div>
-  <div class="in-flow" data-tabs>
-    <div class="in-tabs" role="tablist" aria-label="{{attr r.flowLabel}}" aria-orientation="vertical">{{#each r.flow}}<button type="button" role="tab" id="t-{{attr id}}" aria-controls="p-{{attr id}}" {{#if first}}aria-selected="true"{{/if}}><b>{{title}}</b><span>{{text}}</span></button>{{/each}}</div>
-    <div class="in-stack">{{#each r.flow}}<div class="in-panel{{#if first}} on{{/if}}" role="tabpanel" id="p-{{attr id}}" aria-labelledby="t-{{attr id}}" tabindex="0">
-      <div class="ip-h"><span>{{panel}}</span><small>{{r.illustrative}}</small></div>
-      <div class="ip-b">
-      {{#if rows}}<table><thead><tr><th scope="col">{{r.tableHeads.a}}</th><th scope="col">{{r.tableHeads.b}}</th><th scope="col">{{r.tableHeads.s}}</th></tr></thead><tbody>{{#each rows}}<tr{{#if flag}} class="fl"{{/if}}><td>{{a}}</td><td>{{b}}</td><td>{{s}}</td></tr>{{/each}}</tbody></table>{{/if}}
-      {{#if bars}}<ol class="ip-bars">{{#each bars}}<li{{#if low}} class="fl"{{/if}}><small>{{@n}}</small><span>{{n}}</span><i aria-hidden="true"><b style="width:{{attr w}}"></b></i></li>{{/each}}</ol>{{/if}}
-      {{#if spark}}<svg class="ip-spark" viewBox="0 0 560 206" preserveAspectRatio="none" role="img" aria-label="{{attr actual}}, {{attr forecast}}"><path class="g" d="M0 40.5H560M0 95.5H560M0 150.5H560M0 205.5H560"/><path class="ax" d="M270.5 20V205"/><path class="ln" d="M0 178L45 160 90 170 135 138 180 150 225 118 270 128"/><path class="fc" d="M270 128L340 118 410 104 480 98 560 84"/></svg><p class="ip-ax" aria-hidden="true"><span>{{actual}}</span><span>{{forecast}}</span></p>{{/if}}
-      {{#if qa}}<div class="ip-qa"><p>{{qa.q}}</p><p>{{qa.a}}</p><table><thead><tr><th scope="col">{{qa.label}}</th><th scope="col">{{r.tableHeads.s}}</th></tr></thead><tbody>{{#each qa.sources}}<tr><td>{{n}}</td><td>{{s}}</td></tr>{{/each}}</tbody></table></div>{{/if}}
+  <h2 class="rt-h2" id="flH">{{r.flowTitle}}</h2>
+  <div class="rt-flow" data-tabs>
+    <div class="rt-tabs" role="tablist" aria-labelledby="flH" aria-orientation="vertical">{{#each r.flow}}<button type="button" role="tab" id="t-{{attr id}}" aria-controls="p-{{attr id}}" {{#if first}}aria-selected="true"{{/if}}><b>{{title}}</b><span><span>{{text}}</span></span></button>{{/each}}</div>
+    <div class="in-stack">{{#each r.flow}}<div class="rt-panel{{#if first}} on{{/if}}" role="tabpanel" id="p-{{attr id}}" aria-labelledby="t-{{attr id}}" tabindex="0">
+      <div class="rp-win">
+        <div class="rp-h"><b>{{panel}}</b><span class="rp-live"><i aria-hidden="true"></i>{{r.live}}</span></div>
+        <div class="rp-chips" aria-hidden="true">{{#each chips}}<span>{{this}}</span>{{/each}}</div>
+        {{#if rows}}<table><thead><tr><th scope="col">{{heads.a}}</th><th scope="col">{{heads.b}}</th><th scope="col">{{heads.s}}</th></tr></thead><tbody>{{#each rows}}<tr{{#if flag}} class="fl"{{/if}}><td>{{a}}</td><td>{{b}}</td><td><span>{{s}}</span></td></tr>{{/each}}</tbody></table>{{/if}}
+        {{#if bars}}<ol class="rp-bars">{{#each bars}}<li{{#if low}} class="low"{{/if}}><span>{{n}}</span><i aria-hidden="true"><b style="width:{{attr w}}"></b></i><small>{{why}}</small></li>{{/each}}</ol>{{/if}}
+        {{#if chart}}<figure class="rp-chart"><figcaption><span><i class="a"></i>{{chart.actual}}</span><span><i class="f"></i>{{chart.forecast}}</span><span><i class="m"></i>{{chart.floor}}</span></figcaption><svg viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8B638" stop-opacity=".28"/><stop offset="1" stop-color="#E8B638" stop-opacity="0"/></linearGradient></defs><path class="g" d="M0 40H600M0 100H600M0 160H600M0 220H600"/><path fill="url(#cg)" stroke="none" d="M0 150C30 140 40 118 75 122S120 152 150 138 200 96 225 104L225 260H0Z"/><path class="b" d="M225 104C270 108 290 138 330 126S400 76 450 66 560 26 600 14V116C560 122 500 150 450 152S380 178 330 176 270 130 225 104Z"/><path class="m" d="M0 206H600"/><path class="a" d="M0 150C30 140 40 118 75 122S120 152 150 138 200 96 225 104"/><path class="f" d="M225 104C270 118 290 158 330 150S400 118 450 108 560 72 600 62"/></svg><p><span>{{chart.start}}</span><span>{{chart.end}}</span></p></figure>{{/if}}
+        {{#if qa}}<div class="rp-qa"><p class="q">{{qa.q}}</p><div class="an"><b>FiBr</b><p>{{qa.a}}</p></div><p class="l">{{qa.label}}</p><ul>{{#each qa.sources}}<li><span>{{n}}</span><span>{{s}} <i aria-hidden="true">→</i></span></li>{{/each}}</ul></div>{{/if}}
+        <div class="rp-f"><span>{{by}}</span><span>{{r.illustrative}}</span></div>
       </div>
-      <p class="ip-f">{{by}}</p>
     </div>{{/each}}</div>
   </div>
 </div></section>
 
-<section aria-labelledby="sgH"><div class="wrap">
-  <h2 class="in-state in-r" id="sgH">{{r.statement}}</h2>
-  <ul class="in-four">{{#each team.rules}}<li class="in-r"><h3>{{title}}</h3><p>{{text}}</p></li>{{/each}}</ul>
+<section aria-labelledby="whH"><div class="wrap">
+  <h2 class="rt-sm" id="whH">{{r.whyTitle}}</h2>
+  <p class="rt-state">{{r.whyText}}</p>
+  <ul class="rt-why">{{#each r.why}}<li class="rt-f"><img src="{{base}}assets/industries/{{attr image}}" alt="" width="1200" height="900" loading="lazy"><h3>{{title}}</h3><p>{{text}}</p></li>{{/each}}</ul>
 </div></section>
 
-<section class="in-band in-img in-dark" data-pat="retail" aria-labelledby="ctH">{{#if r.ctaPhoto}}<img src="{{base}}{{attr r.ctaPhoto}}" alt="" loading="lazy">{{/if}}<div class="wrap">
-  <h2 class="in-h2" id="ctH">{{r.ctaTitle}}</h2>
-  <div><p>{{r.ctaSub}}</p><div class="in-ctas"><a class="in-btn" href="{{base}}#demo" data-track="cta_book_demo" data-loc="retail-close">{{r.cta}}<i aria-hidden="true">→</i></a><a class="in-btn in-line" href="{{base}}case-studies/">{{r.ctaLink2}}</a></div></div>
+<section class="rt-end" aria-labelledby="ctH"><div class="wrap">
+  <h2 id="ctH">{{r.ctaTitle}}</h2>
+  <a class="in-btn" href="{{base}}#demo" data-track="cta_book_demo" data-loc="retail-close">{{r.cta}}<i aria-hidden="true">→</i></a>
 </div></section>
 </main>
+
 
 
 <footer><div class="wrap foot">

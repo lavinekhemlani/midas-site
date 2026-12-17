@@ -35,8 +35,9 @@
     select(start, false);
   });
 
-  /* one quiet fade as content arrives; nothing moves under reduced motion or ?static */
-  var rs = document.querySelectorAll('.in-r');
-  if (!document.documentElement.classList.contains('motion')) rs.forEach(function (e) { e.classList.add('in'); });
-  else { var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .15 }); rs.forEach(function (e) { io.observe(e); }); }
+  /* a short fade as blocks scroll in. Content is visible without it: the class only plays an animation on entry */
+  if (document.documentElement.classList.contains('motion')) {
+    var io = new IntersectionObserver(function (es, o) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('go'); o.unobserve(e.target); } }); });
+    document.querySelectorAll('.rt-f').forEach(function (e) { if (e.getBoundingClientRect().top > innerHeight) io.observe(e); });
+  }
 })();
