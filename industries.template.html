@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- GENERATED from industries.template.html + content/industries.json by build/industries.mjs. Edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="{{base}}brand/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}brand/icon-180.png">
+<meta name="theme-color" content="#0C0A08">
+<title>{{attr r.seoTitle}}</title>
+<meta name="description" content="{{attr r.seoDescription}}">
+<link rel="canonical" href="https://midascfo.com/industries/retail/">
+<meta property="og:title" content="{{attr r.seoTitle}}">
+<meta property="og:description" content="{{attr r.seoDescription}}">
+<meta property="og:site_name" content="Midas">
+<meta property="og:image" content="https://midascfo.com/assets/og-reinvent.png">
+<script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('motion')}catch(e){}})(document.documentElement)</script>
+<script>(function(d){try{if(localStorage.getItem('midas-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{base}}assets/midas.css">
+<link rel="stylesheet" href="{{base}}assets/menu.css">
+<link rel="stylesheet" href="{{base}}assets/sol.css">
+<link rel="stylesheet" href="{{base}}assets/industries.css">
+<link rel="stylesheet" href="{{base}}assets/light.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<!--NAV-->
+<main id="main">
+<header class="ihero"><img class="ihero-bg" src="{{base}}assets/industries/retail-hero.svg" alt="" fetchpriority="high"><div class="wrap">
+  <div><span class="kicker">{{r.kicker}}</span>
+  <h1 class="serif">{{r.title}}</h1></div>
+  <div class="ihero-sub"><p>{{r.sub}}</p><a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="retail-hero"><span>{{r.cta}}</span></a></div>
+</div></header>
+
+<section class="itiles" aria-labelledby="tilesH"><div class="wrap">
+  <h2 class="itiles-h" id="tilesH">{{r.tilesTitle}}</h2>
+  <ul>{{#each r.tiles}}<li>{{#if logo}}<img src="{{base}}{{attr logo}}" alt="" width="20" height="20">{{/if}}{{name}}</li>{{/each}}</ul>
+  <p>{{r.tilesNote}}</p>
+</div></section>
+
+<section aria-labelledby="stH"><div class="wrap">
+  <h2 class="serif h2 split-h ileft" id="stH">{{r.storiesTitle}}</h2>
+  <ul class="istories">{{#each r.stories}}<li class="rv" style="transition-delay:calc({{@index}} * 90ms)"><a href="{{base}}case-studies/{{attr slug}}/">
+    <span class="ist-img"><img src="{{base}}assets/industries/{{attr image}}.svg" alt="" loading="lazy"></span>
+    <span class="ist-tag">{{name}}</span><h3>{{attr title}}</h3><span class="ist-go">{{r.storiesLink}} <i aria-hidden="true">→</i></span></a></li>{{/each}}</ul>
+  <p class="inote">{{r.storiesNote}}</p>
+</div></section>
+
+<section class="iout" aria-labelledby="ouH"><div class="wrap">
+  <h2 class="serif h2 split-h ileft" id="ouH">{{r.outcomesTitle}}</h2>
+  <ol class="ipillars">{{#each r.outcomes}}<li class="rv" style="transition-delay:calc({{@index}} * 90ms)"><span aria-hidden="true">0{{@n}}</span><h3>{{title}}</h3><p>{{text}}</p></li>{{/each}}</ol>
+</div></section>
+
+<section aria-labelledby="flH"><div class="wrap">
+  <h2 class="serif h2 split-h ileft" id="flH">{{r.flowTitle}}</h2>
+  <p class="lede ileft">{{r.flowSub}}</p>
+  <div class="iflow" data-tabs>
+    <div class="iflow-tabs" role="tablist" aria-label="{{attr r.flowLabel}}" aria-orientation="vertical">{{#each r.flow}}<button type="button" role="tab" id="t-{{attr id}}" aria-controls="p-{{attr id}}" {{#if first}}aria-selected="true"{{/if}}><b>{{title}}</b><span>{{text}}</span></button>{{/each}}</div>
+    <div class="iflow-panels">{{#each r.flow}}<div class="ipanel" role="tabpanel" id="p-{{attr id}}" aria-labelledby="t-{{attr id}}" tabindex="0">
+      <div class="ip-h"><b>{{panel}}</b><small>{{r.illustrative}}</small></div>
+      {{#if rows}}<ul class="ip-rows">{{#each rows}}<li{{#if flag}} class="fl"{{/if}} style="--i:{{@index}}"><span>{{a}}</span><i aria-hidden="true">→</i><span>{{b}}</span><em>{{s}}</em></li>{{/each}}</ul>{{/if}}
+      {{#if bars}}<ul class="ip-bars">{{#each bars}}<li{{#if low}} class="low"{{/if}} style="--i:{{@index}}"><span>{{n}}</span><i aria-hidden="true"><b style="width:{{attr w}}"></b></i></li>{{/each}}</ul>
+      <div class="ip-chat"><p>{{ask}}</p><p><b>FiBr</b> {{answer}}</p></div>{{/if}}
+      {{#if spark}}<svg class="ip-spark" viewBox="0 0 560 260" role="img" aria-label="{{attr actual}}, {{attr forecast}}"><g stroke="currentColor" stroke-opacity=".12"><path d="M0 60H560M0 130H560M0 200H560"/></g><path d="M270 128L560 40V170Z" fill="#E8B638" fill-opacity=".16"/><path d="M0 178L45 160 90 170 135 138 180 150 225 118 270 128" fill="none" stroke="#E8B638" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M270 128L340 118 410 104 480 98 560 84" fill="none" stroke="#E07A10" stroke-width="4" stroke-dasharray="8 9" stroke-linecap="round"/><circle cx="270" cy="128" r="7" fill="#E8B638"/><g fill="currentColor" font-size="15" font-weight="600"><text x="0" y="246">{{actual}}</text><text x="560" y="246" text-anchor="end">{{forecast}}</text></g></svg>{{/if}}
+      <p class="ip-f"><i aria-hidden="true"></i>{{by}}</p>
+    </div>{{/each}}</div>
+  </div>
+</div></section>
+
+<section class="istate" aria-labelledby="sgH"><div class="wrap">
+  <h2 class="serif split-h" id="sgH">{{r.statement}}</h2>
+  <ul>{{#each team.rules}}<li class="rv" style="transition-delay:calc({{@index}} * 80ms)"><h3>{{title}}</h3><p>{{text}}</p></li>{{/each}}</ul>
+</div></section>
+
+<section class="iband" aria-labelledby="ctH"><img src="{{base}}assets/industries/retail.svg" alt="" loading="lazy"><div class="wrap">
+  <h2 class="serif" id="ctH">{{r.ctaTitle}}</h2>
+  <p>{{r.ctaSub}}</p>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="retail-close"><span>{{r.cta}}</span></a>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <div><img src="{{base}}cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
+  <div>{{#each footer.links}}<a href="{{#if url}}{{attr url}}{{/if}}{{#if href}}{{base}}{{attr href}}{{/if}}">{{label}}</a>{{/each}}</div>
+  <div>{{footer.copyright}}</div>
+</div></footer>
+
+<script src="{{base}}assets/midas.js"></script>
+<script src="{{base}}assets/menu.js"></script>
+<script src="{{base}}assets/theme.js"></script>
+<script src="{{base}}assets/sol.js"></script>
+<script src="{{base}}assets/industries.js"></script>
+</body>
+</html>

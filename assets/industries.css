@@ -1,0 +1,125 @@
+/* Homepage industry switcher and /industries/retail/. Uses the site's own tokens, so light.css themes it too.
+   Image surfaces (switcher card, hero, closing band) stay dark in both themes: white text on them always passes. */
+[data-tabs] [hidden]{display:none!important}
+.isw:not(.ready) .isw-card~.isw-card,.iflow:not(.ready) .ipanel~.ipanel{display:none}
+
+/* ---------- homepage switcher ---------- */
+.isw{margin-top:44px}
+.isw-tabs{display:inline-flex;gap:6px;max-width:100%;padding:6px;border-radius:999px;border:1px solid var(--line2);background:rgba(232,182,56,.06);overflow-x:auto;scrollbar-width:none}
+.isw-tabs::-webkit-scrollbar{display:none}
+.isw-tabs button{flex:none;min-height:44px;padding:10px 22px;border:0;border-radius:999px;background:none;color:var(--cream);font:600 15.5px "DM Sans",sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.isw-tabs button:hover{background:rgba(232,182,56,.14)}
+.isw-tabs button[aria-selected="true"]{background:linear-gradient(90deg,#E8B638,#E8962A);color:#1C1915}
+.isw-tabs button:focus-visible{outline:3px solid var(--gold2);outline-offset:-3px;border-radius:999px}
+.isw-card{position:relative;display:flex;align-items:flex-end;min-height:560px;margin-top:24px;border-radius:32px;overflow:hidden;isolation:isolate;text-align:left;background:#0C0A08;border:1px solid rgba(232,182,56,.22)}
+.isw-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 50%;z-index:-2}
+.isw-card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,10,8,.88) 0,rgba(12,10,8,.55) 42%,transparent 72%),linear-gradient(transparent 45%,rgba(12,10,8,.7))}
+.motion .isw.ready .isw-card{animation:iswIn .6s var(--ease)}
+.motion .isw.ready .isw-card>img{animation:iswZoom 1.4s var(--ease)}
+@keyframes iswIn{from{opacity:0}}@keyframes iswZoom{from{transform:scale(1.07)}}
+.isw-body{padding:48px;max-width:680px}
+.isw-body h3{margin:0 0 14px;font-size:clamp(38px,5vw,68px);line-height:1.02;font-weight:500;color:#fff}
+.isw-body p{margin:0 0 26px;max-width:460px;color:#E0D6C6;font-size:clamp(17px,1.6vw,20px)}
+.isw-body .gold,.ihero .gold,.iband .gold{background:linear-gradient(90deg,#F0C24E,#F09A35);-webkit-background-clip:text;background-clip:text;color:transparent}
+.isw-go{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:#FBF8F3;color:#1C1915;font-weight:600}
+.isw-go i,.ist-go i{font-style:normal;transition:transform .25s var(--ease)}.isw-go:hover i,.istories a:hover .ist-go i{transform:translateX(5px)}
+@media(max-width:700px){.isw{margin-top:32px}.isw-tabs{border-radius:22px}.isw-card{min-height:500px;border-radius:24px}.isw-card>img{height:72%;object-position:75% 50%}.isw-card:before{background:linear-gradient(transparent 14%,rgba(12,10,8,.72) 38%,rgba(12,10,8,.96) 60%)}.isw-body{padding:28px 24px}}
+
+/* ---------- retail page ---------- */
+.ileft{margin-left:0;margin-right:0;text-align:left}
+.ihero{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:calc(100svh - 68px);padding:140px 0 72px;overflow:hidden;background:#0C0A08}
+.ihero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 40%;z-index:-2}
+.ihero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(12,10,8,.15) 30%,rgba(12,10,8,.78) 72%,#0C0A08)}
+.ihero .wrap,.iband .wrap{width:100%}
+.ihero .wrap{display:grid;grid-template-columns:1fr minmax(0,430px);gap:48px;align-items:end}
+.ihero .kicker{color:#F0C24E}
+.ihero h1{margin:14px 0 0 -.04em;font-size:clamp(110px,19vw,290px);line-height:.8;padding-bottom:.06em;color:#fff}
+.ihero-sub{padding-left:36px;border-left:2px solid #E8B638}
+.ihero-sub p{margin:0 0 26px;color:#fff;font-size:clamp(21px,1.9vw,27px);line-height:1.28;letter-spacing:-.01em}
+.ihero .btn-cta,.iband .btn-cta{background:linear-gradient(90deg,#E8B638,#E8962A);color:#1C1915;font-size:17px;padding:16px 32px}
+@media(max-width:900px){.ihero .wrap{grid-template-columns:1fr;gap:36px}.ihero-sub{max-width:560px;padding-left:22px}}
+@media(max-width:700px){.ihero{min-height:0;padding:270px 0 56px}.ihero-bg{height:440px;object-position:78% 40%}.ihero:before{background:linear-gradient(transparent 110px,#0C0A08 430px)}.ihero .kicker{line-height:1.5}}
+
+.itiles{padding:72px 0 0}
+.itiles-h{margin:0 0 22px;font:600 12.5px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute2)}
+.itiles ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.itiles li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:104px;padding:14px 8px;border-radius:16px;background:#1A1510;border:1px solid rgba(232,182,56,.16);color:#F4EDE2;font-size:14px;font-weight:600;text-align:center;line-height:1.25}
+.itiles li img{width:36px;height:36px;padding:8px;border-radius:10px;background:#FBF8F3;object-fit:contain}
+.itiles p{margin:18px 0 0;color:var(--mute2);font-size:15px}
+@media(max-width:1000px){.itiles ul{grid-template-columns:repeat(4,1fr)}}@media(max-width:520px){.itiles ul{grid-template-columns:1fr 1fr}}
+
+.istories{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.istories a{display:flex;flex-direction:column;height:100%}
+.ist-img{display:block;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#0C0A08}
+.ist-img img{display:block;width:100%;height:100%;object-fit:cover;object-position:76% 50%;transition:transform .7s var(--ease)}
+.istories a:hover .ist-img img{transform:scale(1.05)}
+.ist-tag{align-self:flex-start;margin:20px 0 12px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);font:600 11.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--gold2)}
+html[data-theme="light"] .ist-tag{color:#8F5A06}
+.istories h3{margin:0 0 16px;font:500 clamp(26px,2.5vw,34px)/1.12 "EB Garamond",Georgia,serif;color:var(--cream)}
+.ist-go{margin-top:auto;font-weight:600;color:var(--cream)}
+.inote{margin:26px 0 0;color:var(--mute2);font-size:14.5px}
+@media(max-width:860px){.istories{grid-template-columns:1fr;gap:40px}}
+
+.iout{padding-top:20px}
+.ipillars{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.ipillars li{padding-top:24px;border-top:2px solid var(--gold2)}
+.ipillars span{font:500 22px/1 "EB Garamond",Georgia,serif;color:var(--gold2)}
+.ipillars h3{margin:20px 0 12px;font:500 clamp(28px,2.8vw,38px)/1.08 "EB Garamond",Georgia,serif;color:var(--cream)}
+.ipillars p{margin:0;color:var(--mute2);font-size:17px}
+@media(max-width:860px){.ipillars{grid-template-columns:1fr}}
+
+.iflow{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;margin-top:56px;align-items:stretch}
+.iflow-tabs{display:flex;flex-direction:column}
+.iflow-tabs button{position:relative;display:block;width:100%;padding:20px 8px 20px 24px;border:0;border-top:1px solid var(--line2);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.iflow-tabs button:last-child{border-bottom:1px solid var(--line2)}
+.iflow-tabs button:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:3px;background:linear-gradient(var(--gold2),var(--orange));transform:scaleY(0);transition:transform .35s var(--ease)}
+.iflow-tabs button[aria-selected="true"]:before{transform:none}
+.iflow-tabs b{display:block;font:500 25px/1.15 "EB Garamond",Georgia,serif;color:var(--mute2);transition:color .25s}
+.iflow-tabs button[aria-selected="true"] b,.iflow-tabs button:hover b{color:var(--cream)}
+.iflow-tabs span{display:block;margin-top:6px;color:var(--mute2);font-size:15.5px;line-height:1.45}
+.iflow-tabs button:focus-visible{outline:3px solid var(--gold2);outline-offset:-3px}
+.iflow-panels{display:grid}
+.ipanel{grid-area:1/1;display:flex;flex-direction:column;min-height:460px;padding:28px;border-radius:28px;color:#F4EDE2;background:radial-gradient(80% 70% at 100% 0,rgba(224,122,16,.28),transparent 70%),#17120D;border:1px solid rgba(232,182,56,.22)}
+.ipanel:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.ip-h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+.ip-h b{font-size:18px}.ip-h small{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#B3A895}
+.ip-rows,.ip-bars{list-style:none;margin:auto 0;padding:0;display:grid;gap:12px}
+.ip-rows li{display:grid;grid-template-columns:1fr auto 1fr auto;gap:12px;align-items:center;padding:17px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:15px}
+.ip-rows i{font-style:normal;color:#B3A895}
+.ip-rows em{font-style:normal;font-size:13px;font-weight:600;color:#6FE0AE;text-align:right}
+.ip-rows .fl{border-color:rgba(240,180,90,.6)}.ip-rows .fl em{color:#F5BE6B}
+.ip-bars li{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;font-size:15px}
+.ip-bars i{display:block;height:22px;border-radius:7px;background:rgba(255,255,255,.07);overflow:hidden}
+.ip-bars i b{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,#D9A21B,#F0C24E);transform-origin:left}
+.ip-bars .low i b{background:#E0705F}
+.ip-chat{display:grid;gap:10px;margin:20px 0 auto;font-size:15px}
+.ip-chat p{margin:0;max-width:88%;padding:11px 16px;border-radius:16px}
+.ip-chat p:first-child{justify-self:end;background:#FBF8F3;color:#1C1915;border-bottom-right-radius:4px}
+.ip-chat p+p{background:rgba(255,255,255,.07);border:1px solid rgba(232,182,56,.35);border-bottom-left-radius:4px}.ip-chat b{color:#F0C24E}
+.ip-spark{display:block;width:100%;margin:auto 0}
+.ip-f{display:flex;align-items:center;gap:9px;margin:22px 0 0;font-size:14px;font-weight:600;color:#D8CDBB}
+.ip-f i{width:8px;height:8px;border-radius:50%;background:#6FE0AE}
+.motion .iflow.ready .ip-rows li{animation:ipRow .5s var(--ease) both;animation-delay:calc(var(--i)*90ms)}
+.motion .iflow.ready .ip-bars i b{animation:ipBar .8s var(--ease) both}
+@keyframes ipRow{from{opacity:0;transform:translateX(-14px)}}@keyframes ipBar{from{transform:scaleX(0)}}
+@media(max-width:900px){.iflow{grid-template-columns:minmax(0,1fr);gap:24px}.ipanel{min-height:420px}}
+@media(max-width:520px){.ipanel{padding:20px}.ip-rows li{grid-template-columns:1fr auto;gap:4px 10px;padding:13px 14px}.ip-rows i{display:none}.ip-rows span:nth-of-type(2){grid-row:2;color:#B3A895;font-size:14px}.ip-rows em{grid-row:1/3;grid-column:2}.ip-bars li{grid-template-columns:96px 1fr;font-size:14px}}
+
+.istate{background:var(--bg1,#14110E)}
+html[data-theme="light"] .istate{background:#F4EEE4}
+.istate h2{margin:0 0 64px;max-width:1080px;font-size:clamp(44px,7.6vw,108px);line-height:.98;color:var(--cream)}
+.istate ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.istate li{min-height:210px;display:flex;flex-direction:column;padding:26px 24px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid var(--line2)}
+html[data-theme="light"] .istate li{background:#fff}
+.istate h3{margin:0 0 auto;padding-bottom:20px;font:500 27px/1.12 "EB Garamond",Georgia,serif;color:var(--cream)}
+.istate p{margin:0;color:var(--mute2);font-size:15.5px}
+@media(max-width:1000px){.istate ul{grid-template-columns:1fr 1fr}}@media(max-width:560px){.istate ul{grid-template-columns:1fr}.istate li{min-height:0}.istate h2{margin-bottom:40px}}
+
+.iband{isolation:isolate;overflow:hidden;padding:150px 0;background:#0C0A08}
+.iband>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 40%;z-index:-2}
+.iband:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,10,8,.9),rgba(12,10,8,.6) 50%,rgba(12,10,8,.15))}
+.iband h2{margin:0 0 18px;max-width:820px;font-size:clamp(44px,7vw,96px);line-height:1;color:#fff}
+.iband p{margin:0 0 32px;max-width:480px;color:#EDE4D5;font-size:clamp(17px,1.7vw,21px)}
+@media(max-width:700px){.iband{padding:100px 0}.iband:before{background:rgba(12,10,8,.78)}section.itiles{padding-top:56px}}
+/* same trim the homepage uses, so the phone nav stays on two rows */
+@media(max-width:520px){.nav{column-gap:8px}.nav .btn-cta{padding:9px 14px}}

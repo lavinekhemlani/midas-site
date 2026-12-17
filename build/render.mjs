@@ -92,7 +92,7 @@ if (typeof process !== 'undefined' && process.versions && process.versions.node)
     /* the top nav (with the Solutions menu) is shared with the solutions pages */
     const tpl = readFileSync(root + 'index.template.html', 'utf8').replace('<!--NAV-->', readFileSync(root + 'build/partials/nav.html', 'utf8'));
     const { prodNav } = await import('./shared.mjs');
-    const content = Object.assign(JSON.parse(readFileSync(root + 'content/home.json', 'utf8')), { base: '', prod: prodNav(), sol: JSON.parse(readFileSync(root + 'content/solutions.json', 'utf8')), team: JSON.parse(readFileSync(root + 'content/teammates.json', 'utf8')), cs: JSON.parse(readFileSync(root + 'content/cases.json', 'utf8')), ig: (i => ({ ...i, items: i.items.map(x => ({ ...x, nologo: !x.logo })) }))(JSON.parse(readFileSync(root + 'content/integrations.json', 'utf8'))) });
+    const content = Object.assign(JSON.parse(readFileSync(root + 'content/home.json', 'utf8')), { base: '', prod: prodNav(), sol: JSON.parse(readFileSync(root + 'content/solutions.json', 'utf8')), team: JSON.parse(readFileSync(root + 'content/teammates.json', 'utf8')), cs: JSON.parse(readFileSync(root + 'content/cases.json', 'utf8')), ind: JSON.parse(readFileSync(root + 'content/industries.json', 'utf8')), ig: (i => ({ ...i, items: i.items.map(x => ({ ...x, nologo: !x.logo })) }))(JSON.parse(readFileSync(root + 'content/integrations.json', 'utf8'))) });
     const html = render(tpl, content);
     writeFileSync(root + 'index.html', html);
     console.log('index.html written (' + html.length + ' bytes)');
