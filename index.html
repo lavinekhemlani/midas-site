@@ -38,7 +38,6 @@
 <link rel="stylesheet" href="assets/orbit.css">
 <link rel="stylesheet" href="assets/team.css">
 <link rel="stylesheet" href="assets/cases.css">
-<link rel="stylesheet" href="assets/industries.css">
 <style>
 /* ===================================================================
    Midas homepage: dark and gold, scroll-driven.
@@ -530,6 +529,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="assets/light.css">
+<link rel="stylesheet" href="assets/industries.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -597,27 +597,26 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 
 
 
-<section class="center" id="industries" aria-labelledby="indH"><div class="wrap">
-  <span class="kicker scr">Industries</span>
-  <h2 class="serif h2 split-h" id="indH">Built for <span class="gold">your industry.</span></h2>
-  <div class="isw" data-tabs data-param="selected-industry">
+<section class="ind ind-sw" id="industries" aria-labelledby="indH"><div class="wrap">
+  <div class="in-head"><p class="in-eye">Industries</p><h2 class="in-h2" id="indH">Built for your industry.</h2></div>
+  <div data-tabs data-param="selected-industry">
     <div class="isw-tabs" role="tablist" aria-label="Choose an industry"><button type="button" role="tab" id="it-retail" data-value="retail" aria-controls="ip-retail" aria-selected="true">Retail</button><button type="button" role="tab" id="it-ecommerce" data-value="ecommerce" aria-controls="ip-ecommerce" >Ecommerce</button><button type="button" role="tab" id="it-hospitality" data-value="hospitality" aria-controls="ip-hospitality" >Hospitality</button><button type="button" role="tab" id="it-logistics" data-value="logistics" aria-controls="ip-logistics" >Logistics</button><button type="button" role="tab" id="it-manufacturing" data-value="manufacturing" aria-controls="ip-manufacturing" >Manufacturing</button></div>
-    <div class="isw-card" role="tabpanel" id="ip-retail" aria-labelledby="it-retail">
-      <img src="assets/industries/retail.svg" alt="" loading="lazy">
-      <div class="isw-body"><h3 class="serif">Every store. Every brand. <span class="gold">One set of books.</span></h3><p>Takings, suppliers and stock across the whole group, reconciled into one live view.</p><a class="isw-go" href="industries/retail/">Explore more<span class="vh">: Retail</span> <i aria-hidden="true">→</i></a></div>
-    </div><div class="isw-card" role="tabpanel" id="ip-ecommerce" aria-labelledby="it-ecommerce">
-      <img src="assets/industries/ecommerce.svg" alt="" loading="lazy">
-      <div class="isw-body"><h3 class="serif">Every order, <span class="gold">every payout, reconciled.</span></h3><p>Shopify, Stripe and the bank in one clean view.</p><a class="isw-go" href="solutions/ecommerce/">Explore more<span class="vh">: Ecommerce</span> <i aria-hidden="true">→</i></a></div>
-    </div><div class="isw-card" role="tabpanel" id="ip-hospitality" aria-labelledby="it-hospitality">
-      <img src="assets/industries/hospitality.svg" alt="" loading="lazy">
-      <div class="isw-body"><h3 class="serif">Every outlet, <span class="gold">one clear view.</span></h3><p>Outlets, suppliers and card takings in one set of books.</p><a class="isw-go" href="solutions/hospitality/">Explore more<span class="vh">: Hospitality</span> <i aria-hidden="true">→</i></a></div>
-    </div><div class="isw-card" role="tabpanel" id="ip-logistics" aria-labelledby="it-logistics">
-      <img src="assets/industries/logistics.svg" alt="" loading="lazy">
-      <div class="isw-body"><h3 class="serif">Track money like <span class="gold">you track freight.</span></h3><p>Carriers, fuel and customers, reconciled as they move.</p><a class="isw-go" href="solutions/logistics/">Explore more<span class="vh">: Logistics</span> <i aria-hidden="true">→</i></a></div>
-    </div><div class="isw-card" role="tabpanel" id="ip-manufacturing" aria-labelledby="it-manufacturing">
-      <img src="assets/industries/manufacturing.svg" alt="" loading="lazy">
-      <div class="isw-body"><h3 class="serif">From purchase order <span class="gold">to cash, in one view.</span></h3><p>Suppliers, spend and customers, reconciled as they move.</p><a class="isw-go" href="solutions/manufacturing-hardware/">Explore more<span class="vh">: Manufacturing</span> <i aria-hidden="true">→</i></a></div>
-    </div>
+    <div class="in-stack"><div class="isw-card in-img in-dark on" data-pat="retail" role="tabpanel" id="ip-retail" aria-labelledby="it-retail">
+      
+      <div class="isw-body"><h3>Every store. Every brand. One set of books.</h3><div><p>Takings, suppliers and stock across the whole group, reconciled into one live view.</p><a class="in-btn in-line" href="industries/retail/">Explore more<span class="vh">: Retail</span><i aria-hidden="true">→</i></a></div></div>
+    </div><div class="isw-card in-img in-dark" data-pat="ecommerce" role="tabpanel" id="ip-ecommerce" aria-labelledby="it-ecommerce">
+      
+      <div class="isw-body"><h3>Every order, every payout, reconciled.</h3><div><p>Shopify, Stripe and the bank in one clean view.</p><a class="in-btn in-line" href="solutions/ecommerce/">Explore more<span class="vh">: Ecommerce</span><i aria-hidden="true">→</i></a></div></div>
+    </div><div class="isw-card in-img in-dark" data-pat="hospitality" role="tabpanel" id="ip-hospitality" aria-labelledby="it-hospitality">
+      
+      <div class="isw-body"><h3>Every outlet, one clear view.</h3><div><p>Outlets, suppliers and card takings in one set of books.</p><a class="in-btn in-line" href="solutions/hospitality/">Explore more<span class="vh">: Hospitality</span><i aria-hidden="true">→</i></a></div></div>
+    </div><div class="isw-card in-img in-dark" data-pat="logistics" role="tabpanel" id="ip-logistics" aria-labelledby="it-logistics">
+      
+      <div class="isw-body"><h3>Track money like you track freight.</h3><div><p>Carriers, fuel and customers, reconciled as they move.</p><a class="in-btn in-line" href="solutions/logistics/">Explore more<span class="vh">: Logistics</span><i aria-hidden="true">→</i></a></div></div>
+    </div><div class="isw-card in-img in-dark" data-pat="manufacturing" role="tabpanel" id="ip-manufacturing" aria-labelledby="it-manufacturing">
+      
+      <div class="isw-body"><h3>From purchase order to cash, in one view.</h3><div><p>Suppliers, spend and customers, reconciled as they move.</p><a class="in-btn in-line" href="solutions/manufacturing-hardware/">Explore more<span class="vh">: Manufacturing</span><i aria-hidden="true">→</i></a></div></div>
+    </div></div>
   </div>
 </div></section>
 

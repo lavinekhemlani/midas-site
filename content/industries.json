@@ -1,16 +1,16 @@
 {
-  "_readme": "Copy for the homepage industry switcher and /industries/retail/. DRAFT copy, pending review. Wrap words in *asterisks* for gold italic. Claims stay within what the site already says: no invented customers, logos or figures. Story cards come from content/cases.json. Rebuild with `node build/render.mjs && node build/industries.mjs`.",
+  "_readme": "Copy for the homepage industry switcher and /industries/retail/. Claims stay within what the site already says: no invented customers, logos or figures. Story cards come from content/cases.json. Photos: put a path such as assets/industries/store.jpg in any photo field (switcher items, heroPhoto, stories, ctaPhoto); it is desaturated and darkened automatically. Empty shows a fine line pattern. Rebuild with `node build/render.mjs && node build/industries.mjs`.",
   "switcher": {
     "kicker": "Industries",
-    "title": "Built for *your industry.*",
+    "title": "Built for your industry.",
     "tabsLabel": "Choose an industry",
     "explore": "Explore more",
     "items": [
-      { "id": "retail", "name": "Retail", "title": "Every store. Every brand. *One set of books.*", "tagline": "Takings, suppliers and stock across the whole group, reconciled into one live view.", "href": "industries/retail/", "image": "retail", "first": true },
-      { "id": "ecommerce", "name": "Ecommerce", "title": "Every order, *every payout, reconciled.*", "tagline": "Shopify, Stripe and the bank in one clean view.", "href": "solutions/ecommerce/", "image": "ecommerce" },
-      { "id": "hospitality", "name": "Hospitality", "title": "Every outlet, *one clear view.*", "tagline": "Outlets, suppliers and card takings in one set of books.", "href": "solutions/hospitality/", "image": "hospitality" },
-      { "id": "logistics", "name": "Logistics", "title": "Track money like *you track freight.*", "tagline": "Carriers, fuel and customers, reconciled as they move.", "href": "solutions/logistics/", "image": "logistics" },
-      { "id": "manufacturing", "name": "Manufacturing", "title": "From purchase order *to cash, in one view.*", "tagline": "Suppliers, spend and customers, reconciled as they move.", "href": "solutions/manufacturing-hardware/", "image": "manufacturing" }
+      { "id": "retail", "name": "Retail", "title": "Every store. Every brand. One set of books.", "tagline": "Takings, suppliers and stock across the whole group, reconciled into one live view.", "href": "industries/retail/", "photo": "", "first": true },
+      { "id": "ecommerce", "name": "Ecommerce", "title": "Every order, every payout, reconciled.", "tagline": "Shopify, Stripe and the bank in one clean view.", "href": "solutions/ecommerce/", "photo": "" },
+      { "id": "hospitality", "name": "Hospitality", "title": "Every outlet, one clear view.", "tagline": "Outlets, suppliers and card takings in one set of books.", "href": "solutions/hospitality/", "photo": "" },
+      { "id": "logistics", "name": "Logistics", "title": "Track money like you track freight.", "tagline": "Carriers, fuel and customers, reconciled as they move.", "href": "solutions/logistics/", "photo": "" },
+      { "id": "manufacturing", "name": "Manufacturing", "title": "From purchase order to cash, in one view.", "tagline": "Suppliers, spend and customers, reconciled as they move.", "href": "solutions/manufacturing-hardware/", "photo": "" }
     ]
   },
   "retail": {
@@ -20,41 +20,47 @@
     "title": "Retail",
     "sub": "Where a retail group's hardest finance work turns into live numbers across every brand, store and country, end to end.",
     "cta": "Book a demo",
+    "cta2": "See the workflows",
+    "heroPhoto": "",
+    "ctaPhoto": "",
     "tilesTitle": "Works with what you already run",
     "tiles": ["NetSuite", "Business Central", "Excel", "Shopify", "Stripe", "Bank feeds", "WhatsApp", "Finance inbox"],
     "tilesNote": "Running an enterprise ERP or POS? Tell us which, and we will confirm the connector.",
-    "storiesTitle": "Already at work *where finance is hardest.*",
+    "storiesTitle": "Already at work where finance is hardest.",
     "stories": [
-      { "slug": "multi-entity-group", "image": "group" },
-      { "slug": "ecommerce", "image": "ecommerce" },
-      { "slug": "trading-enterprise", "image": "logistics" }
+      { "slug": "multi-entity-group", "photo": "" },
+      { "slug": "ecommerce", "photo": "" },
+      { "slug": "trading-enterprise", "photo": "" }
     ],
-    "storiesLink": "Read the case",
+    "storiesLink": "Read",
     "storiesNote": "Client names are withheld.",
-    "outcomesTitle": "What changes *for your finance team.*",
+    "outcomesTitle": "What changes for your finance team.",
     "outcomes": [
       { "title": "See the group any day", "text": "Every store, brand and entity in one P&L, with intercompany eliminated. No waiting for the slowest set of books." },
       { "title": "Find margin leaks sooner", "text": "Markdowns, freight and shrinkage show up store by store while there is still time to act." },
       { "title": "Trust every number", "text": "Each figure opens to the sale, invoice or bank line behind it, so reviews are about decisions." }
     ],
-    "flowTitle": "From the till *to the board pack.*",
-    "flowSub": "Five jobs your team does by hand today. FiBr prepares each one, and a person approves it.",
+    "flowTitle": "From the till to the board pack.",
+    "flowSub": "Six jobs your team does by hand today. FiBr prepares each one, and a person approves it.",
     "flowLabel": "Retail finance workflows",
+    "tableHeads": { "a": "Record", "b": "Matched to", "s": "Status" },
     "illustrative": "Illustrative",
     "flow": [
       { "id": "sales", "first": true, "title": "Match sales to the bank", "text": "Takings, card settlements and refunds, tied out for every store.", "panel": "Store takings", "by": "Reconciler",
         "rows": [ { "a": "Card settlement", "b": "Bank credit", "s": "Matched", "ok": true }, { "a": "Cash deposit", "b": "Bank credit", "s": "Matched", "ok": true }, { "a": "Online payout", "b": "Orders less fees", "s": "Matched", "ok": true }, { "a": "Customer refund", "b": "No match yet", "s": "Needs you", "flag": true } ] },
       { "id": "margin", "title": "Rank stores and brands by margin", "text": "One league table across the group, with the reason behind each move.", "panel": "Margin by store", "by": "Analyst",
-        "bars": [ { "n": "Mall flagship", "w": "92%" }, { "n": "High street", "w": "78%" }, { "n": "Online", "w": "70%" }, { "n": "Airport", "w": "55%" }, { "n": "Outlet", "w": "34%", "low": true } ],
-        "ask": "Why is the outlet store behind?", "answer": "Deeper markdowns this month. See the transactions behind it." },
+        "bars": [ { "n": "Mall flagship", "w": "92%" }, { "n": "High street", "w": "78%" }, { "n": "Online", "w": "70%" }, { "n": "Airport", "w": "55%" }, { "n": "Outlet", "w": "34%", "low": true } ] },
       { "id": "suppliers", "title": "Track suppliers and rebates", "text": "What you owe, when it is due, and the rebates nobody has claimed yet.", "panel": "Supplier tracker", "by": "Recorder",
         "rows": [ { "a": "Invoice by email", "b": "Purchase order", "s": "Ready to approve", "ok": true }, { "a": "Invoice on WhatsApp", "b": "Purchase order", "s": "Ready to approve", "ok": true }, { "a": "Volume rebate", "b": "Earned", "s": "Not claimed", "flag": true }, { "a": "Credit note", "b": "Supplier statement", "s": "Matched", "ok": true } ] },
       { "id": "group", "title": "Consolidate every entity", "text": "Countries, currencies and intercompany stock transfers, in one group view.", "panel": "Group consolidation", "by": "Reconciler",
         "rows": [ { "a": "Brand entities", "b": "Group ledger", "s": "Mapped", "ok": true }, { "a": "Country entities", "b": "Reporting currency", "s": "Mapped", "ok": true }, { "a": "Stock transfers", "b": "Intercompany", "s": "Eliminated", "ok": true }, { "a": "Shared costs", "b": "Intercompany", "s": "Needs you", "flag": true } ] },
-      { "id": "cash", "title": "Forecast cash by entity", "text": "A rolling view across every bank, built on reconciled numbers.", "panel": "Cash forecast", "by": "Forecaster", "spark": true, "actual": "Actual", "forecast": "Forecast" }
+      { "id": "cash", "title": "Forecast cash by entity", "text": "A rolling view across every bank, built on reconciled numbers.", "panel": "Cash forecast", "by": "Forecaster", "spark": true, "actual": "Actual", "forecast": "Forecast" },
+      { "id": "qa", "title": "Finance Q&A", "text": "Ask FiBr any question in plain English, and open the records behind the answer.", "panel": "Finance Q&A", "by": "Analyst",
+        "qa": { "q": "Why is the outlet store behind?", "a": "Deeper markdowns this month.", "label": "Sources", "sources": [ { "n": "Store ledger", "s": "Traced" }, { "n": "Markdown journal", "s": "Traced" }, { "n": "POS takings", "s": "Traced" } ] } }
     ],
-    "statement": "Your stores move every hour. *Your books should keep up.*",
-    "ctaTitle": "See your whole group *in one view.*",
-    "ctaSub": "A walkthrough on your own stores, brands and entities."
+    "statement": "Your stores move every hour. Your books should keep up.",
+    "ctaTitle": "Prove it on three brands in 30 days.",
+    "ctaSub": "A walkthrough on your own stores, brands and entities.",
+    "ctaLink2": "See all case studies"
   }
 }

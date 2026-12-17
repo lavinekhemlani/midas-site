@@ -1,5 +1,6 @@
 /* Accessible tabs for the industry switcher and the retail workflows.
-   Arrow keys, Home and End move between tabs. data-param="name" reads ?name=value on load and keeps it in step. */
+   Arrow keys, Home and End move between tabs. data-param="name" reads ?name=value on load and keeps it in step.
+   Panels crossfade in CSS through .on; visibility:hidden keeps the others out of reach of keyboard and screen readers. */
 (function () {
   document.querySelectorAll('[data-tabs]').forEach(function (box) {
     var tabs = [].slice.call(box.querySelectorAll('[role="tab"]')), param = box.dataset.param;
@@ -7,7 +8,7 @@
       tabs.forEach(function (t, k) {
         var on = k === i;
         t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
-        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on', on);
       });
       var t = tabs[i], list = t.parentNode;
       if (list.scrollWidth > list.clientWidth) list.scrollLeft = t.offsetLeft - (list.clientWidth - t.offsetWidth) / 2;
@@ -31,6 +32,11 @@
     });
     var start = 0;
     if (param) { var v = new URLSearchParams(location.search).get(param); tabs.forEach(function (t, i) { if (t.dataset.value === v) start = i; }); }
-    select(start, false); box.classList.add('ready');
+    select(start, false);
   });
+
+  /* one quiet fade as content arrives; nothing moves under reduced motion or ?static */
+  var rs = document.querySelectorAll('.in-r');
+  if (!document.documentElement.classList.contains('motion')) rs.forEach(function (e) { e.classList.add('in'); });
+  else { var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .15 }); rs.forEach(function (e) { io.observe(e); }); }
 })();

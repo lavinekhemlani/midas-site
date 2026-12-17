@@ -15,7 +15,7 @@ const find = (list, key, v, what) => { const x = list.find(i => i[key] === v); i
 
 const page = { ...r,
   tiles: r.tiles.map(n => find(ig.items, 'name', n, 'integration')),
-  stories: r.stories.map(s => ({ ...find(cs.cases, 'slug', s.slug, 'case'), image: s.image })) };
+  stories: r.stories.map(s => ({ ...find(cs.cases, 'slug', s.slug, 'case'), photo: s.photo, pat: s.slug })) };
 const tpl = read('industries.template.html').replace('<!--NAV-->', () => read('build/partials/nav.html'));
 const html = render(tpl, { nav: home.nav, footer: home.footer, prod: prodNav(), cs, sol: json('content/solutions.json'), team, base: '../../', r: page });
 mkdirSync(root + 'industries/retail', { recursive: true });
